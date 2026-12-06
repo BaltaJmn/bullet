@@ -1,4 +1,11 @@
-# Play: solicitud de acceso a produccion (ENVIADA 21-11-2026)
+# Play: solicitud de acceso a produccion (ENVIADA 21-11-2026; rechazada el 22-11, REENVIADA el 6-12-2026 a las 16:23)
+
+Segunda solicitud (6-12): el panel ya marcaba los 14 dias tras la revision del 22-11 y el formulario conservaba las respuestas del 21-11.
+Hay una cuarta pagina nueva, "Pruebas adicionales", con una pregunta: "Que has hecho de forma diferente esta vez?" (300). Respuesta enviada:
+"We kept the closed test running with the same 12 testers until the 14 full days after Google's 22 Nov review were complete; the
+dashboard now shows it. No crashes or data loss were reported in that time. We also fixed the store listing language codes so the
+production release can publish." Google dice que tarda 7 dias o menos y avisa por correo al propietario de la cuenta. Cuando la
+conceda: `python3 ci/tienda/play.py promover com.baltajmn.bullet 5 ~/AndroidStudioProjects/bullet` (sube tambien la ficha de 20 idiomas).
 
 Para el formulario de Play Console > Panel de control > "Solicitar acceso a produccion", cuando la consola
 cuente 12 testers durante 14 dias (el 20-11 contaba 12 dias). Las respuestas van en ingles. Lo marcado
