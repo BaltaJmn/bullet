@@ -1,4 +1,11 @@
-# Play: solicitud de acceso a produccion (ENVIADA 21-11-2026; rechazada el 22-11, REENVIADA el 6-12-2026 a las 16:23)
+# Play: solicitud de acceso a produccion (ENVIADA 21-11-2026; rechazada el 22-11, REENVIADA el 6-12-2026 a las 16:23; RECHAZADA otra vez el 7-12 a las 16:19)
+
+Rechazo del 7-12: correo "More testing required to access Google Play production" (15:19 UTC) y el panel dice lo mismo. Motivos que da
+Google, sin elegir uno: testers sin interaccion durante la prueba cerrada, y no seguir las buenas practicas (reunir comentarios de
+usuarios y actuar con actualizaciones de la app). Pide otros 14 dias de prueba cerrada con testers reales. El panel pone la tercera
+condicion como "12 testers como minimo y 14 dias mas a partir de la fecha de revision": la cuenta sale del 7-12, solicitud nueva no antes
+del 21-12. La prueba (canal Alpha, 1.0.2, 178 paises) tiene cuatro grupos: test4test, bobbin-testers, quilt-testers y chroma-testers.
+No reenviar antes del 21-12.
 
 Segunda solicitud (6-12): el panel ya marcaba los 14 dias tras la revision del 22-11 y el formulario conservaba las respuestas del 21-11.
 Hay una cuarta pagina nueva, "Pruebas adicionales", con una pregunta: "Que has hecho de forma diferente esta vez?" (300). Respuesta enviada:
