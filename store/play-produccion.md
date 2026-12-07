@@ -7,6 +7,9 @@ condicion como "12 testers como minimo y 14 dias mas a partir de la fecha de rev
 del 21-12. La prueba (canal Alpha, 1.0.2, 178 paises) tiene cuatro grupos: test4test, bobbin-testers, quilt-testers y chroma-testers.
 No reenviar antes del 21-12.
 
+**APARCADA hasta el 21-12 (decision del usuario, 7-12 a las 21:15).** Nada de 1.0.3, ni mensajes a testers, ni reenviar la solicitud
+hasta entonces: los testers se dedican a Drumwell y Tilewell, que piden produccion ese dia. El 21-12 se decide si se retoma Bobbin.
+
 Segunda solicitud (6-12): el panel ya marcaba los 14 dias tras la revision del 22-11 y el formulario conservaba las respuestas del 21-11.
 Hay una cuarta pagina nueva, "Pruebas adicionales", con una pregunta: "Que has hecho de forma diferente esta vez?" (300). Respuesta enviada:
 "We kept the closed test running with the same 12 testers until the 14 full days after Google's 22 Nov review were complete; the
