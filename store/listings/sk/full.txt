@@ -1,0 +1,36 @@
+Jednorazový nákup, bez účtu, bez reklám. Bobbin je digitálny bullet journal, ktorý zachováva papierovú metódu, aká je: rapid logging, tri bullety, päť stavov úlohy a ručné prenášanie, záznam po zázname.
+
+Otvorí sa na Dnes s klávesnicou hore. Napíšeš riadok, stlačíš Enter, napíšeš ďalší. Nič sa vopred nenastavuje, žiadne šablóny, žiadne nálepky: bujo aplikácia a denný plánovač, ktorý vyzerá ako tvoj zápisník. Samotná aplikácia je zatiaľ v 17 jazykoch, medzi nimi angličtina, španielčina a nemčina; slovenčina medzi nimi ešte nie je, ale táto stránka už po slovensky je.
+
+RAPID LOGGING, AKO MÁ BYŤ
+Bodka pre úlohu, koliesko pre udalosť, pomlčka pre poznámku. Napíš na začiatok riadku o, - alebo signifier a bullet sa mení, ako píšeš. Úloha je otvorená, hotová, prenesená, naplánovaná alebo zahodená a priorita, inšpirácia a preskúmať označujú, na čom záleží. Legenda vysvetľuje každý symbol.
+
+DAILY LOG, MONTHLY LOG, FUTURE LOG A REGISTER
+Dnes je Daily Log. Mesiac je Monthly Log: kalendár ako zoznam dní a úlohy mesiaca. Budúcnosť je Future Log, v blokoch mesiacov. Register uvádza každý mesiac so zápismi a každú zbierku, v poradí, v akom vznikli.
+
+RUČNÉ PRENÁŠANIE
+Nič sa nehýbe samo. Včerajšie otvorené úlohy sa dnes neobjavia, nový mesiac nekopíruje minulý a Future Log čaká na teba. Keď mesiac skončí, Revízia ukáže jednu otvorenú úlohu po druhej: preniesť ju, naplánovať, presunúť do zbierky alebo zahodiť. Úloha prenesená trikrát to povie, a to je jediný tlak, ktorý Bobbin vyvíja.
+
+PREČÍTAJ ZNOVA, NEŽ SA ROZHODNEŠ
+Každá revízia začína novým prečítaním obdobia, s miestom na krátku reflexiu. Voliteľná denná pripomienka, v predvolenom stave vypnutá, s pevným textom, ktorý nikdy necituje tvoj denník.
+
+ZBIERKY A TRACKERY
+Zbierky pre knihy, cesty alebo čokoľvek s menom. Tracker chce jedno ťuknutie denne pre každý riadok, ktorý si určíš, jedna strana na mesiac. Bobbin nevedie štatistiky návykov ani série: na to je Quilt, sesterská aplikácia, sledovanie návykov s pripomienkami a štatistikami.
+
+VIAC Z METÓDY
+Zbierka môže pokračovať v novej, obe sú prepojené. Nový zápisník ťa prevedie zbierkami a úlohami jednu po druhej, Register ten starý zbalí a nič nemaže. Napíš „zajtra“, „v piatok“ alebo „14. marca“ a návrh ponúkne naplánovanie; dátum sa číta v telefóne a nikdy sa nepoužije sám. Register berie ikonu a tému, minulé úplne prenesené mesiace sú podčiarknuté, ako na papieri. Záznamy z Purl, MoodTraker a Quilt prevezmeš jeden po druhom.
+
+TVOJ DENNÍK ZOSTÁVA V TELEFÓNE
+Žiadny účet, žiadny náš cloud, žiadna analytika. Exportuj celý denník ako zip s čitateľným Markdownom, importuj ho na inom telefóne bez straty údajov a zamkni ho odtlačkom prsta, tvárou alebo zámkom obrazovky. Zdieľaj deň, mesiac alebo zbierku ako bodkovanú stranu. S Pro voliteľná synchronizácia cez tvoj vlastný cloud, v súbore, ktorý si vyberieš, napríklad na Google Drive: bez účtu, bez nášho servera, a keď sa zmenili obe strany, najprv sa opýta.
+
+WIDGET A TABLET
+Widget Dnes s otvorenými a hotovými úlohami a udalosťami, nikdy s tvojím textom. Na tablete sa Register a Future Log otvoria ako dvojstrana, ako digitálny plánovač rozložený na stole.
+
+ZDARMA NAVŽDY
+Celá metóda a všetko z časti „Viac z metódy“, vyhľadávanie, export a import, zdieľanie, pripomienka, zámok a widget Dnes: zdarma, bez časového obmedzenia.
+
+BOBBIN PRO, JEDNA PLATBA
+Sedem ďalších obálok, linajkovaný, štvorčekovaný a prázdny papier, viac než jeden tracker, widget mesiaca, zápisník ako PDF kniha, zapisovanie z Rýchlych nastavení, widgetu Písať alebo inej aplikácie, synchronizácia cez tvoj vlastný cloud a ročný prehľad v texte. Zaplatené raz, nikdy predplatné.
+
+ČO TU NENÁJDEŠ
+Žiadna AI, ktorá zhŕňa tvoje dni, žiadne sľuby o duševnom zdraví, žiadne série, žiadne reklamy, žiadna analytika. Aplikácia na písanie a rozhodovanie, nie produktívny denník, ktorý ťa známkuje. Ak chceš jeden riadok denne, ktorý si každý rok znova prečítaš, skús Purl.

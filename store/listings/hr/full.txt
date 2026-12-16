@@ -1,0 +1,36 @@
+Jednokratna kupnja, bez računa, bez oglasa. Bobbin je digitalni bullet journal koji papirnatu metodu ostavlja onakvom kakva jest: rapid logging, tri bulleta, pet stanja zadatka i ručno prenošenje, unos po unos.
+
+Otvara se na Danas s otvorenom tipkovnicom. Napišeš redak, pritisneš Enter, napišeš sljedeći. Ništa se unaprijed ne postavlja, bez predložaka, bez naljepnica: bujo aplikacija i dnevni planer koji izgleda kao tvoja bilježnica. Sama je aplikacija zasad na 17 jezika, među njima engleskom, španjolskom i njemačkom; hrvatskog među njima još nema, ali ova stranica jest.
+
+RAPID LOGGING, ONAKAV KAKAV JEST
+Točka za zadatak, kružić za događaj, crtica za bilješku. Upiši o, - ili signifier na početak retka i bullet se mijenja dok pišeš. Zadatak je otvoren, gotov, prenesen, zakazan ili odbačen, a prioritet, inspiracija i istraži označavaju što je važno. Legenda objašnjava svaki simbol.
+
+DAILY LOG, MONTHLY LOG, FUTURE LOG I KAZALO
+Danas je Daily Log. Mjesec je Monthly Log: kalendar kao popis dana i zadaci mjeseca. Budućnost je Future Log, u blokovima mjeseci. Kazalo navodi svaki mjesec sa zapisima i svaku zbirku, redom kojim su nastajali.
+
+RUČNO PRENOŠENJE
+Ništa se ne miče samo. Jučerašnji otvoreni zadaci danas se ne pojavljuju, novi mjesec ne kopira prošli, a Future Log čeka tebe. Kad mjesec završi, Pregled prikazuje otvorene zadatke jedan po jedan: prenesi ga, zakaži, premjesti u zbirku ili odbaci. Zadatak prenesen tri puta to kaže, i to je jedini pritisak koji Bobbin vrši.
+
+PROČITAJ PONOVNO PRIJE ODLUKE
+Svaki pregled počinje ponovnim čitanjem razdoblja, s mjestom za kratku refleksiju. Neobavezan dnevni podsjetnik, prema zadanom isključen, s fiksnim tekstom koji nikad ne citira tvoj dnevnik.
+
+ZBIRKE I TRACKERI
+Zbirke za knjige, putovanja ili bilo što s imenom. Tracker traži jedan dodir dnevno za svaki redak koji sam odrediš, jedna stranica po mjesecu. Bobbin ne vodi statistiku navika ni nizove: za to postoji Quilt, sestrinska aplikacija.
+
+JOŠ OD METODE
+Zbirka se može nastaviti u novoj, obje povezane. Nova bilježnica provodi te kroz zbirke i zadatke jedno po jedno, Kazalo staru sklopi i ništa ne briše. Napiši „sutra“, „u petak“ ili „14. ožujka“ i prijedlog nudi zakazivanje; datum se čita na tvom mobitelu i nikad se ne primjenjuje sam. Kazalo prima ikonu i temu, a prošli potpuno preneseni mjeseci podcrtani su, kao na papiru. Unose iz Purla, MoodTrakera i Quilta možeš preuzeti jedan po jedan.
+
+TVOJ DNEVNIK OSTAJE NA MOBITELU
+Bez računa, bez našeg clouda, bez analitike. Izvezi cijeli dnevnik kao zip s čitljivim Markdownom, uvezi ga na drugi mobitel bez gubitka podataka i zaključaj ga otiskom prsta, licem ili zaključavanjem zaslona. Podijeli dan, mjesec ili zbirku kao točkastu stranicu. S Pro neobavezna sinkronizacija preko tvog vlastitog clouda, u datoteci koju odabereš, na primjer na Google Driveu: bez računa, bez našeg poslužitelja, a ako su se promijenile obje strane, prvo pita.
+
+WIDGET I TABLET
+Widget Danas s otvorenim i gotovim zadacima i događajima, nikad s tvojim tekstom. Na tabletu se Kazalo i Future Log otvaraju kao dvostranica, kao digitalni planer otvoren na stolu.
+
+BESPLATNO ZAUVIJEK
+Cijela metoda i sve iz dijela „Još od metode“, pretraga, izvoz i uvoz, dijeljenje, podsjetnik, zaključavanje i widget Danas: besplatno, bez vremenskog ograničenja.
+
+BOBBIN PRO, JEDNO PLAĆANJE
+Sedam dodatnih korica, linijski, kockasti i prazan papir, više od jednog trackera, widget mjeseca, bilježnica kao PDF knjiga, bilježenje iz Brzih postavki, widgeta Piši ili druge aplikacije, sinkronizacija preko tvog vlastitog clouda i godišnji pregled u tekstu. Plaćeno jednom, nikad pretplata.
+
+ŠTO OVDJE NEĆEŠ NAĆI
+Nema AI-ja koji sažima tvoje dane, nema obećanja o mentalnom zdravlju, nema nizova, nema oglasa, nema analitike. Aplikacija za pisanje i odlučivanje, a ne produktivni dnevnik koji te ocjenjuje. Ako želiš jedan redak dnevno koji ćeš svake godine ponovno čitati, probaj Purl.

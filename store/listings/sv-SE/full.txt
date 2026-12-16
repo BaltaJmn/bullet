@@ -1,0 +1,36 @@
+Engångsköp, inget konto, inga annonser. Bobbin är en digital bullet journal som låter pappersmetoden vara som den är: rapid logging, tre bullets, fem uppgiftsstatusar och migrering för hand, en post i taget.
+
+Den öppnas på Idag med tangentbordet uppe. Skriv en rad, tryck på Enter och skriv nästa. Inget att ställa in först, inga mallar, inga klistermärken: en bujo-app och dagsplanerare som ser ut som din anteckningsbok. Själva appen finns på 17 språk, men ännu inte på svenska; den här sidan gör det.
+
+RAPID LOGGING, DEN RIKTIGA
+En punkt för en uppgift, en cirkel för en händelse, ett streck för en anteckning. Skriv o, - eller en signifier först på raden så byter bulleten form medan du skriver. En uppgift är öppen, klar, migrerad, schemalagd eller struken, och prioritet, inspiration och utforska markerar det som räknas. Teckenförklaringen förklarar varje symbol.
+
+DAILY LOG, MONTHLY LOG, FUTURE LOG OCH INDEX
+Idag är Daily Log. Månad är Monthly Log: kalendern som en lista med dagar och månadens uppgifter. Framtid är Future Log, i block om månader. Indexet visar varje månad du har skrivit i och varje samling, i startordning.
+
+MIGRERING FÖR HAND
+Inget flyttar sig av sig självt. Gårdagens öppna uppgifter dyker inte upp idag, en ny månad kopierar inte den förra, och Future Log väntar på dig. När en månad är slut visar Gå igenom en öppen uppgift i taget: migrera den, schemalägg den, flytta den till en samling eller stryk den. En uppgift som migrerats tre gånger säger det, och det är den enda press Bobbin lägger på dig.
+
+LÄS IGEN INNAN DU BESLUTAR
+Varje genomgång börjar med att läsa perioden igen, med plats för en kort reflektion. En valfri daglig påminnelse, avstängd som standard, med en fast text som aldrig citerar din dagbok.
+
+SAMLINGAR OCH TRACKERS
+Samlingar för böcker, resor eller allt som har ett namn. En tracker tar ett tryck per dag för de rader du bestämmer, en sida per månad. Ingen vanestatistik och inga svitar i Bobbin: för det finns syskonappen Quilt.
+
+MER AV METODEN
+En samling kan fortsätta i en ny, länkad åt båda hållen. En ny anteckningsbok går igenom samlingar och uppgifter med dig, en i taget, och Indexet viker undan den gamla utan att radera något. Skriv "imorgon" eller "14 mars" så erbjuder ett förslag att schemalägga den; datumet läses på din telefon och tillämpas aldrig av sig självt. Indexet tar en ikon och ett tema per samling eller månad, och helt migrerade månader är understrukna, som på papper. Du kan hämta poster från Purl, MoodTraker och Quilt, en i taget.
+
+DIN DAGBOK STANNAR PÅ DIN TELEFON
+Inget konto, inget moln från oss, ingen analys. Exportera hela dagboken som en zip med läsbar Markdown, importera den på en annan telefon utan att förlora något och lås den med ditt fingeravtryck, ditt ansikte eller din skärmlåsning. Dela en dag, en månad eller en samling som en prickad sida. Med Pro valfri synkning via ditt eget moln, i en fil du väljer, till exempel på Google Drive: inget konto, ingen server från oss, och om båda sidor har ändrats frågar appen först.
+
+WIDGETAR OCH SURFPLATTA
+En Idag-widget med öppna och klara uppgifter och händelser, aldrig din text. På en surfplatta öppnas Indexet och Future Log som en uppslagen dubbelsida.
+
+GRATIS, FÖR GOTT
+Hela metoden och allt under "Mer av metoden", sök, export och import, delning, påminnelsen, låset och Idag-widgeten: gratis och utan tidsgräns.
+
+BOBBIN PRO, EN BETALNING
+Sju omslag till, linjerat, rutat och blankt papper, fler än en tracker, månadswidgeten, anteckningsboken som PDF-bok, anteckna från Snabbinställningar, Skriv-widgeten eller en annan app, synkning via ditt eget moln och årssammanfattningen som text. Betalas en gång, aldrig en prenumeration.
+
+VAD DU INTE HITTAR
+Ingen AI som sammanfattar dina dagar, inga löften om psykisk hälsa, inga svitar, inga annonser, ingen analys. En dagboksapp för att skriva och bestämma, inte för att sätta betyg på dig. Om det du vill ha är en rad om dagen att läsa igen varje år, prova Purl.

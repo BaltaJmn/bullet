@@ -1,0 +1,1 @@
+Bujo denník a plánovač s rapid loggingom a ručným prenášaním. Bez účtu.

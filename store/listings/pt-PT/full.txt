@@ -1,0 +1,36 @@
+Compra única, sem conta, sem anúncios. O Bobbin é um bullet journal digital que deixa o método do papel como ele é: rapid logging, três bullets, cinco estados de tarefa e migração à mão, entrada a entrada.
+
+Abre em Hoje com o teclado aberto. Escreves uma linha, carregas em Enter e escreves a seguinte. Nada para configurar primeiro, sem modelos nem autocolantes: um bujo e um planeador diário que parece o teu caderno.
+
+RAPID LOGGING, O VERDADEIRO
+Um ponto para uma tarefa, um círculo para um evento, um traço para uma nota. Escreve o, - ou um signifier no início da linha e o bullet muda enquanto escreves. Uma tarefa está aberta, feita, migrada, agendada ou descartada, e prioridade, inspiração e explorar marcam o que importa. A Legenda explica cada símbolo.
+
+DAILY LOG, MONTHLY LOG, FUTURE LOG E ÍNDICE
+Hoje é o Daily Log. Mês é o Monthly Log: o calendário como lista de dias e as tarefas do mês. Futuro é o Future Log, em blocos de meses. O Índice lista cada mês em que escreveste e cada coleção, pela ordem em que as começaste.
+
+MIGRAÇÃO À MÃO
+Nada se move sozinho. As tarefas abertas de ontem não aparecem hoje, um mês novo não copia o anterior e o Future Log fica à tua espera. No fim do mês, Revisar mostra uma tarefa aberta de cada vez: migra-a, agenda-a, passa-a para uma coleção ou descarta-a. Uma tarefa migrada três vezes di-lo, e é a única pressão que o Bobbin exerce.
+
+RELER ANTES DE DECIDIR
+Cada revisão começa por reler o período, com espaço para uma breve reflexão. Um lembrete diário opcional, desativado por predefinição, com um texto fixo que nunca cita o teu diário.
+
+COLEÇÕES E TRACKERS
+Coleções para livros, viagens ou qualquer coisa com nome. Um tracker pede um toque por dia nas linhas que defines, uma página por mês. O Bobbin não tem estatísticas de hábitos nem sequências: para isso existe a app irmã Quilt.
+
+MAIS DO MÉTODO
+Uma coleção pode continuar numa nova, ligada nos dois sentidos. Um caderno novo percorre contigo as coleções e as tarefas, uma a uma, e o Índice dobra o antigo sem apagar nada. Escreve "amanhã" ou "14 de março" e uma sugestão propõe agendar; a data é lida no teu telemóvel e nunca é aplicada sozinha. O Índice aceita um ícone e um tema por coleção ou mês, e os meses passados totalmente migrados ficam sublinhados, como no papel. Podes trazer entradas do Purl, do MoodTraker e do Quilt, uma a uma.
+
+O TEU DIÁRIO FICA NO TEU TELEMÓVEL
+Sem conta, sem nuvem nossa, sem análise de utilização. Exporta o diário todo num zip com Markdown legível, importa-o noutro telemóvel sem perder nada e bloqueia-o com a impressão digital, o rosto ou o bloqueio do ecrã. Partilha um dia, um mês ou uma coleção como página pontilhada. Com o Pro, sincronização opcional pela tua própria nuvem, num ficheiro que escolhes, por exemplo no Google Drive: sem conta, sem servidor nosso e, se os dois lados mudaram, a app pergunta primeiro.
+
+WIDGETS E TABLET
+Um widget de Hoje com as tarefas abertas, as feitas e os eventos, nunca o teu texto. No tablet, o Índice e o Futuro abrem em página dupla.
+
+GRÁTIS, PARA SEMPRE
+O método inteiro e tudo o que está em "Mais do método", a pesquisa, exportar e importar, partilhar, o lembrete, o bloqueio e o widget de Hoje: grátis e sem limite de tempo.
+
+BOBBIN PRO, UM SÓ PAGAMENTO
+Mais sete capas, papel pautado, quadriculado e liso, mais do que um tracker, o widget do mês, o caderno como livro em PDF, apontar pelas Definições rápidas, pelo widget Escrever ou por outra app, sincronização pela tua própria nuvem e o resumo do ano em texto. Pago uma vez, nunca uma subscrição.
+
+O QUE NÃO VAIS ENCONTRAR
+Nenhuma IA a resumir os teus dias, nenhuma promessa de saúde mental, nem sequências, nem anúncios, nem análise de utilização. Uma app de diário para escrever e decidir, não um diário de produtividade que te dá nota. Se o que queres é uma linha por dia para reler todos os anos, experimenta o Purl.

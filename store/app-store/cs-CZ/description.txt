@@ -1,0 +1,36 @@
+Jednorázový nákup, bez účtu, bez reklam. Bobbin je digitální bullet journal, který zachovává papírovou metodu, jaká je: rapid logging, tři bullety, pět stavů úkolu a ruční přenášení, záznam po záznamu.
+
+Otevře se na Dnes s klávesnicí nahoře. Napíšeš řádek, stiskneš Return, napíšeš další. Nic se předem nenastavuje, žádné šablony, žádné samolepky: bujo aplikace a denní plánovač, který vypadá jako tvůj zápisník. Samotná aplikace je zatím v 17 jazycích, mezi nimi angličtina, španělština a němčina; čeština mezi nimi ještě není, ale tahle stránka už česky je.
+
+RAPID LOGGING, JAK SE MÁ
+Tečka pro úkol, kolečko pro událost, pomlčka pro poznámku. Napiš na začátek řádku o, - nebo signifier a bullet se mění, jak píšeš. Úkol je otevřený, hotový, přenesený, naplánovaný nebo zahozený a priorita, inspirace a prozkoumat označují, na čem záleží. Legenda vysvětluje každý symbol.
+
+DAILY LOG, MONTHLY LOG, FUTURE LOG A REJSTŘÍK
+Dnes je Daily Log. Měsíc je Monthly Log: kalendář jako seznam dní a úkoly měsíce. Budoucnost je Future Log, v blocích měsíců. Rejstřík uvádí každý měsíc se zápisy a každou sbírku, v pořadí, v jakém vznikly.
+
+RUČNÍ PŘENÁŠENÍ
+Nic se nehýbe samo. Včerejší otevřené úkoly se dnes neobjeví, nový měsíc nekopíruje minulý a Future Log čeká na tebe. Když měsíc skončí, Revize ukáže jeden otevřený úkol po druhém: přenést ho, naplánovat, přesunout do sbírky nebo zahodit. Úkol přenesený třikrát to řekne, a to je jediný tlak, který Bobbin vyvíjí.
+
+PŘEČTI ZNOVU, NEŽ SE ROZHODNEŠ
+Každá revize začíná novým přečtením období, s místem na krátkou reflexi. Volitelná denní připomínka, ve výchozím stavu vypnutá, s pevným textem, který nikdy necituje tvůj deník.
+
+SBÍRKY A TRACKERY
+Sbírky pro knihy, cesty nebo cokoli se jménem. Tracker chce jedno klepnutí denně pro každý řádek, který si určíš, jedna stránka na měsíc. Bobbin nevede statistiky návyků ani série: na to je Quilt, sesterská aplikace, sledování návyků s připomínkami a statistikami.
+
+VÍC Z METODY
+Sbírka může pokračovat v nové, obě jsou propojené. Nový zápisník tě provede sbírkami a úkoly jednu po druhé, Rejstřík ten starý sbalí a nic nemaže. Napiš „zítra“, „v pátek“ nebo „14. března“ a návrh nabídne naplánování; datum se čte v telefonu a nikdy se nepoužije samo. Rejstřík bere ikonu a téma, minulé zcela přenesené měsíce jsou podtržené, jako na papíře. Záznamy z Purl, MoodTraker a Quilt převezmeš jeden po druhém.
+
+TVŮJ DENÍK ZŮSTÁVÁ V TELEFONU
+Žádný účet, žádný náš cloud, žádná analytika. Exportuj celý deník jako zip s čitelným Markdownem, importuj ho na jiném telefonu bez ztráty dat a zamkni ho přes Face ID, Touch ID nebo kód. Sdílej den, měsíc nebo sbírku jako tečkovanou stránku. S Pro volitelná synchronizace přes tvůj vlastní iCloud Drive: bez účtu, bez našeho serveru, a když se změnily obě strany, nejdřív se zeptá.
+
+WIDGETY A IPAD
+Widget Dnes s otevřenými a hotovými úkoly a událostmi, nikdy s tvým textem. Na iOS 18 ovládací prvek v Ovládacím centru, Psát v Bobbin, otevře Dnes s klávesnicí nahoře. Na iPadu se Rejstřík a Future Log otevřou jako dvoustrana, jako digitální plánovač rozevřený na stole.
+
+ZDARMA NAVŽDY
+Celá metoda a vše z části „Víc z metody“, hledání, export a import, sdílení, připomínka, zámek, widget Dnes a ovládací prvek Psát v Bobbin: zdarma, bez časového omezení.
+
+BOBBIN PRO, JEDNA PLATBA
+Sedm dalších obálek, linkovaný, čtverečkovaný a prázdný papír, víc než jeden tracker, widget měsíce a widget zamykací obrazovky, zápisník jako PDF kniha, zapisování přes Siri a Zkratky, synchronizace přes tvůj vlastní iCloud Drive a roční přehled v textu. Zaplaceno jednou, nikdy předplatné.
+
+CO TU NENAJDEŠ
+Žádná AI, která shrnuje tvé dny, žádné sliby o duševním zdraví, žádné série, žádné reklamy, žádná analytika. Aplikace na psaní a rozhodování, ne produktivní deník, který tě známkuje. Když chceš jeden řádek denně, kterou si každý rok znovu přečteš, zkus Purl.

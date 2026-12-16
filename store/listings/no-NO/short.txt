@@ -1,0 +1,1 @@
+Bujo og planlegger med rapid logging og migrering for hånd. Ingen konto.

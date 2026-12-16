@@ -1,0 +1,36 @@
+Egyszeri vásárlás, fiók nélkül, hirdetések nélkül. A Bobbin digitális bullet journal, amely úgy hagyja a papíros módszert, ahogy van: rapid logging, három bullet, öt feladatállapot és kézi átvitel, bejegyzésről bejegyzésre.
+
+A Ma nézettel nyílik meg, kinyitott billentyűzettel. Leírsz egy sort, megnyomod a Return gombot, leírod a következőt. Semmit nem kell előre beállítani, nincsenek sablonok, nincsenek matricák: bujo app és napi tervező, amely úgy néz ki, mint a jegyzetfüzeted. Maga az app egyelőre 17 nyelven érhető el, köztük angolul, spanyolul és németül; magyarul még nincs, de ez az oldal már magyar.
+
+RAPID LOGGING, AHOGY KELL
+Pont a feladatnak, kör az eseménynek, kötőjel a jegyzetnek. Írj o-t, - jelet vagy signifiert a sor elejére, és a bullet írás közben változik. A feladat nyitott, kész, átvitt, ütemezett vagy elvetett, a prioritás, az inspiráció és a felfedezés pedig azt jelöli, ami számít. A Jelmagyarázat minden szimbólumot elmagyaráz.
+
+DAILY LOG, MONTHLY LOG, FUTURE LOG ÉS TARTALOMJEGYZÉK
+A Ma a Daily Log. A Hónap a Monthly Log: a naptár napok listájaként, és a hónap feladatai. A Jövő a Future Log, hónapblokkokban. A Tartalomjegyzék minden hónapot és gyűjteményt felsorol, a kezdésük sorrendjében.
+
+KÉZI ÁTVITEL
+Semmi nem mozdul magától. A tegnapi nyitott feladatok ma nem jelennek meg, az új hónap nem másolja a régit, a Future Log pedig rád vár. Amikor egy hónap véget ér, az Áttekintés egyszerre egy nyitott feladatot mutat: vidd át, ütemezd, tedd gyűjteménybe, vagy vesd el. A háromszor átvitt feladat ezt kiírja, és ez az egyetlen nyomás, amit a Bobbin gyakorol.
+
+OLVASD ÚJRA, MIELŐTT DÖNTESZ
+Minden áttekintés az időszak újraolvasásával kezdődik, helyet hagyva egy rövid elmélkedésnek. Opcionális napi emlékeztető, alapból kikapcsolva, rögzített szöveggel, amely sosem idézi a naplódat.
+
+GYŰJTEMÉNYEK ÉS KÖVETŐK
+Gyűjtemények könyveknek, utazásoknak vagy bármi másnak, aminek neve van. A követő naponta egy koppintást kér a sorokra, amelyeket te határozol meg, havonta egy oldalon. A Bobbin nem vezet szokásstatisztikát és sorozatokat: arra ott a Quilt, a testvér app.
+
+TÖBB A MÓDSZERBŐL
+Egy gyűjtemény folytatható egy újban, mindkettő összekötve. Írd be: „holnap“, „pénteken“ vagy „március 14.“, és egy javaslat felkínálja az ütemezést; sosem alkalmazza magától. A Purl, a MoodTraker és a Quilt bejegyzéseit egyenként átveheted.
+
+A NAPLÓD A TELEFONODON MARAD
+Nincs fiók, nincs saját felhőnk, nincs analitika. Exportáld a teljes naplót zipben, olvasható Markdownnal, importáld másik telefonra veszteség nélkül, és zárold Face ID-val, Touch ID-val vagy kóddal. Oszd meg a napot, a hónapot vagy a gyűjteményt pontozott oldalként. Pro-val opcionális szinkron a saját iCloud Drive-odon át: fiók és saját szerver nélkül, és ha mindkét oldal változott, először rákérdez.
+
+WIDGETEK ÉS IPAD
+Mai widget nyitott és kész feladatokkal és eseményekkel, sosem a te szövegeddel. iOS 18-on az Írás a Bobbinban vezérlő a Ma nézetet nyitja kinyitott billentyűzettel. iPaden a Tartalomjegyzék és a Future Log kétoldalasan nyílik meg.
+
+INGYENES, VÉGLEG
+A teljes módszer és minden a „Több a módszerből“ részből, a keresés, az export és import, a megosztás, az emlékeztető, a zárolás, a Mai widget és az Írás a Bobbinban vezérlő: ingyenes, időkorlát nélkül.
+
+BOBBIN PRO, EGYSZERI FIZETÉS
+Hét további borító, vonalas, kockás és üres papír, több mint egy követő, havi widget és zárolási képernyős widget, a jegyzetfüzet PDF-könyvként, jegyzetelés Sirivel és Parancsokkal, szinkron a saját iCloud Drive-odon át és éves összefoglaló szövegben. Egyszer fizetsz, sosem előfizetés.
+
+AMIT ITT NEM FOGSZ TALÁLNI
+Nincs MI, amely összefoglalja a napjaidat, nincsenek ígéretek a mentális egészségről, nincsenek sorozatok, nincs hirdetés, nincs analitika. Egy app íráshoz és döntéshez, nem pedig produktivitási napló, amely osztályoz. Ha napi egy sort szeretnél, amit minden évben újraolvasol, próbáld ki a Purlt.

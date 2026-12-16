@@ -1,0 +1,36 @@
+Kertaosto, ei tiliä, ei mainoksia. Bobbin on digitaalinen bullet journal, joka jättää paperimenetelmän sellaiseksi kuin se on: rapid logging, kolme bulletia, viisi tehtävän tilaa ja siirto käsin, merkintä kerrallaan.
+
+Se avautuu Tänään-näkymään näppäimistö valmiina. Kirjoita rivi, paina Enteriä ja kirjoita seuraava. Ei asetuksia, ei pohjia, ei tarroja: bujo-sovellus ja päiväsuunnittelija, joka näyttää muistikirjaltasi. Itse sovellus on 17 kielellä, mutta ei vielä suomeksi; tämä sivu on.
+
+RAPID LOGGING, OIKEA SELLAINEN
+Piste tehtävälle, ympyrä tapahtumalle, viiva muistiinpanolle. Kirjoita o, - tai signifier rivin alkuun, niin bullet vaihtuu kirjoittaessasi. Tehtävä on avoin, tehty, siirretty, ajoitettu tai hylätty, ja prioriteetti, inspiraatio ja tutki merkitsevät sen, mikä on tärkeää. Selite kertoo jokaisen symbolin.
+
+DAILY LOG, MONTHLY LOG, FUTURE LOG JA HAKEMISTO
+Tänään on Daily Log. Kuukausi on Monthly Log: kalenteri päivien listana ja kuukauden tehtävät. Tulevat on Future Log, kuukausien lohkoina. Hakemisto listaa jokaisen kuukauden ja kokoelman aloitusjärjestyksessä.
+
+SIIRTO KÄSIN
+Mikään ei siirry itsestään. Eilisen avoimet tehtävät eivät ilmesty tähän päivään, uusi kuukausi ei kopioi edellistä, ja Future Log odottaa sinua. Kun kuukausi päättyy, Käy läpi näyttää yhden avoimen tehtävän kerrallaan: siirrä se, ajoita se, vie se kokoelmaan tai hylkää se. Kolmesti siirretty tehtävä kertoo sen, ja se on ainoa paine, jonka Bobbin asettaa.
+
+LUE UUDELLEEN ENNEN PÄÄTTÄMISTÄ
+Jokainen läpikäynti alkaa jakson uudelleenlukemisella ja jättää tilaa lyhyelle pohdinnalle. Valinnainen päivittäinen muistutus, oletuksena pois päältä, kiinteällä tekstillä, joka ei koskaan lainaa päiväkirjaasi.
+
+KOKOELMAT JA SEURANNAT
+Kokoelmia kirjoille, matkoille tai mille tahansa nimetylle. Seuranta ottaa yhden napautuksen päivässä riveille, jotka itse määrität, yksi sivu kuukaudessa. Bobbinissa ei ole tottumustilastoja eikä putkia: niitä varten on sisarsovellus Quilt.
+
+LISÄÄ MENETELMÄSTÄ
+Kokoelma voi jatkua uudessa, linkitettynä molempiin suuntiin. Uusi muistikirja käy kokoelmat ja tehtävät läpi kanssasi yksi kerrallaan, ja Hakemisto taittaa vanhan kokoon mitään poistamatta. Kirjoita "huomenna" tai "14. maaliskuuta", niin ehdotus tarjoutuu ajoittamaan sen; päivämäärä luetaan puhelimellasi, eikä sitä koskaan käytetä itsestään. Hakemisto saa kuvakkeen ja teeman kokoelmaa tai kuukautta kohden, ja kokonaan siirretyt kuukaudet alleviivataan, kuten paperilla. Voit tuoda merkintöjä Purlista, MoodTrakerista ja Quiltista yksi kerrallaan.
+
+PÄIVÄKIRJASI PYSYY PUHELIMESSASI
+Ei tiliä, ei meidän pilveämme, ei analytiikkaa. Vie koko päiväkirja zip-tiedostona luettavana Markdownina, tuo se toiseen puhelimeen mitään menettämättä ja lukitse se sormenjäljellä, kasvoilla tai näytön lukituksella. Jaa päivä, kuukausi tai kokoelma pisteviivasivuna. Prolla valinnainen synkronointi oman pilvesi kautta, valitsemassasi tiedostossa, esimerkiksi Google Drivessa: ei tiliä, ei meidän palvelinta, ja jos molemmat puolet ovat muuttuneet, sovellus kysyy ensin.
+
+WIDGETIT JA TABLETTI
+Tänään-widget avoimista ja tehdyistä tehtävistä sekä tapahtumista, ei koskaan tekstiäsi. Tabletilla Hakemisto ja Future Log aukeavat kaksisivuisena aukeamana.
+
+MAKSUTON, IKUISESTI
+Koko menetelmä, myös "Lisää menetelmästä", haku, vienti ja tuonti, jakaminen, muistutus, lukitus ja Tänään-widget: maksutta ja ilman aikarajaa.
+
+BOBBIN PRO, YKSI MAKSU
+Seitsemän kantta lisää, viivoitettu, ruudutettu ja tyhjä paperi, useita seurantoja, kuukausiwidget, muistikirja PDF-kirjana, muistiinpanot Pika-asetuksista, Kirjoita-widgetistä tai toisesta sovelluksesta, synkronointi oman pilvesi kautta ja vuosiyhteenveto tekstinä. Maksetaan kerran, ei koskaan tilausta.
+
+MITÄ ET LÖYDÄ
+Ei tekoälyä, joka tiivistää päiväsi, ei lupauksia mielenterveydestä, ei putkia, ei mainoksia, ei analytiikkaa. Jos haluat yhden rivin päivässä luettavaksi joka vuosi, kokeile Purlia.

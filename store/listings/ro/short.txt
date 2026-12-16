@@ -1,0 +1,1 @@
+Bujo și planificator cu rapid logging și migrare de mână. Fără cont.
