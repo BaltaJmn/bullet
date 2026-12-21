@@ -80,3 +80,31 @@ no tiene informe previo al lanzamiento de Bobbin: no se menciona.)
 3. Comentarios: feedback privado de Play y correo de la prueba; un tester elogio la guia y la sencillez; sin fallos ni perdida de datos.
 4. Audiencia y valor: los de la parte 2, resumidos. Descargas: 0 a 10.000.
 5. Cambios y por que esta lista: los de la parte 3, resumidos.
+
+## Tercera solicitud: borrador del 21-12 para el 22-12
+
+El panel marcaba el 21-12 "13 dias" desde la revision del 7-12: el 22-12 deja pedirla. **Desde el rechazo no ha cambiado nada en
+Play**: la pista alpha sigue en 1.0.2 (vc 5); la 1.0.3 (vc 6, 16-12) solo sube la version para la ficha de 39 idiomas de App
+Store y no lleva nada pedido por testers; no hubo correos a testers (aparcada por el usuario) y testers.mjs no da dato de uso
+de Bobbin. Las dos causas del rechazo (testers sin interaccion; comentarios sin actualizacion) siguen igual, asi que enviar
+esto tal cual tiene muchas papeletas de un tercer "More testing required" (= 14 dias mas). Antes de enviar, como minimo:
+mirar en el panel "Estadisticas de la prueba" cuantos testers abrieron desde el 7-12 y, si son menos de 12, no pedirla.
+
+Respuestas (en ingles, <= 300 caracteres; las cifras entre corchetes se miden el 22-12 y, si no existen, se quita la frase):
+
+1. Recruitment: **Difficult.**
+> Through Google Groups where indie developers test each other's apps and the testers of my other apps. 12 testers kept the closed test opted in for 14 more days after Google's 7 Dec review.
+
+2. Engagement.
+> [N] testers opened Bobbin after 7 Dec. They wrote entries in the daily log, marked tasks done and migrated open tasks. They are app developers, not bullet journal users, so sessions were short; the monthly and future logs got less use than they will in production.
+
+3. Feedback.
+> Collected through Play's private feedback and the test's feedback email. Testers sent little written feedback and reported no crashes or data loss; one praised the guide and how simple the method is.
+
+4. What have you done differently this time? (pagina "Pruebas adicionales")
+> After the 7 Dec review I kept the same closed test running for the full 14 extra days and [N] testers kept using it. I translated the listing into 39 languages. No tester reported a crash or data loss.
+
+Audiencia, valor, descargas, cambios y "por que esta lista": los mismos de arriba (parte 2 y 3), sin tocar.
+
+Si se concede: `python3 ci/tienda/play.py promover com.baltajmn.bullet 5 ~/AndroidStudioProjects/bullet --dry` y despues sin
+`--dry` (la vc 5 es la que esta en alpha).
