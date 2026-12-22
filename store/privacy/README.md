@@ -60,7 +60,9 @@ Escrita contra `docs/tecnico.md`, no contra una plantilla:
 - La notificación del recordatorio es un texto fijo que no cita el diario (`docs/tecnico.md` 6.12).
 - La valoración la pide el sistema (`StoreReview`), una vez, sin enviar nada.
 - La copia del sistema: `data_extraction_rules.xml` y `backup_rules.xml` de `docs/tecnico.md` 8.2.
-- Cero SDK de analítica, publicidad o informes de fallos en el árbol de dependencias.
+- AdMob y UMP son los únicos SDK de publicidad (desde la 1.1.0, `docs/tecnico.md` 6.20). Ninguno de analítica ni de
+  informes de fallos. Sin ATT.
+- `config.json` es el interruptor de los anuncios y `app-ads.txt` lo que lee AdMob: los dos se publican con la política.
 
 **Si cambia cualquiera de esas cosas, esta política deja de ser cierta.** Un SDK nuevo, un
 `Purchases.logIn()`, un permiso más, texto del diario en `widget.json`, la captura desde fuera de
