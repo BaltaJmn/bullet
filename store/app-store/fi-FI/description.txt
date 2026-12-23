@@ -1,4 +1,4 @@
-Kertaosto, ei tiliä, ei mainoksia. Bobbin on digitaalinen bullet journal, joka jättää paperimenetelmän sellaiseksi kuin se on: rapid logging, kolme bulletia, viisi tehtävän tilaa ja siirto käsin, merkintä kerrallaan.
+Kertaosto, ei tiliä. Bobbin on digitaalinen bullet journal, joka jättää paperimenetelmän sellaiseksi kuin se on: rapid logging, kolme bulletia, viisi tehtävän tilaa ja siirto käsin, merkintä kerrallaan.
 
 Se avautuu Tänään-näkymään näppäimistö valmiina. Kirjoita rivi, paina Returnia ja kirjoita seuraava. Ei asetuksia, ei pohjia, ei tarroja: bujo-sovellus ja päiväsuunnittelija, joka näyttää muistikirjaltasi. Itse sovellus on 17 kielellä, mutta ei vielä suomeksi; tämä sivu on.
 
@@ -21,7 +21,7 @@ LISÄÄ MENETELMÄSTÄ
 Kokoelma voi jatkua uudessa, linkitettynä molempiin suuntiin. Uusi muistikirja käy kokoelmat ja tehtävät läpi kanssasi yksi kerrallaan, ja Hakemisto taittaa vanhan kokoon mitään poistamatta. Kirjoita "huomenna" tai "14. maaliskuuta", niin ehdotus tarjoutuu ajoittamaan sen; päivämäärä luetaan puhelimellasi, eikä sitä koskaan käytetä itsestään. Hakemisto saa kuvakkeen ja teeman kokoelmaa tai kuukautta kohden, ja kokonaan siirretyt kuukaudet alleviivataan, kuten paperilla. Voit tuoda merkintöjä Purlista, MoodTrakerista ja Quiltista yksi kerrallaan.
 
 PÄIVÄKIRJASI PYSYY PUHELIMESSASI
-Ei tiliä, ei meidän pilveämme, ei analytiikkaa. Vie koko päiväkirja zip-tiedostona luettavana Markdownina, tuo se toiseen puhelimeen mitään menettämättä ja lukitse se Face ID:llä, Touch ID:llä tai pääsykoodillasi. Jaa päivä, kuukausi tai kokoelma pisteviivasivuna. Prolla valinnainen synkronointi oman iCloud Drivesi kautta: ei tiliä, ei meidän palvelinta, ja jos molemmat puolet ovat muuttuneet, sovellus kysyy ensin.
+Ei tiliä, ei meidän pilveämme. Vie koko päiväkirja zip-tiedostona luettavana Markdownina, tuo se toiseen puhelimeen mitään menettämättä ja lukitse se Face ID:llä, Touch ID:llä tai pääsykoodillasi. Jaa päivä, kuukausi tai kokoelma pisteviivasivuna. Prolla valinnainen synkronointi oman iCloud Drivesi kautta: ei tiliä, ei meidän palvelinta, ja jos molemmat puolet ovat muuttuneet, sovellus kysyy ensin.
 
 WIDGETIT JA IPAD
 Tänään-widget avoimista ja tehdyistä tehtävistä sekä tapahtumista, ei koskaan tekstiäsi. iOS 18:ssa Ohjauskeskuksen säädin Kirjoita Bobbiniin avaa Tänään-näkymän näppäimistö valmiina. iPadilla Hakemisto ja Future Log aukeavat kaksisivuisena aukeamana.
@@ -30,7 +30,7 @@ MAKSUTON, IKUISESTI
 Koko menetelmä, myös "Lisää menetelmästä", haku, vienti ja tuonti, jakaminen, muistutus, lukitus, Tänään-widget ja Kirjoita Bobbiniin -säädin: maksutta ja ilman aikarajaa.
 
 BOBBIN PRO, YKSI MAKSU
-Seitsemän kantta lisää, viivoitettu, ruudutettu ja tyhjä paperi, useita seurantoja, kuukausiwidget ja lukitusnäytön widget, muistikirja PDF-kirjana, muistiinpanot Sirillä ja Pikakomennoilla, synkronointi oman iCloud Drivesi kautta ja vuosiyhteenveto tekstinä. Maksetaan kerran, ei koskaan tilausta.
+Seitsemän kantta lisää, viivoitettu, ruudutettu ja tyhjä paperi, useita seurantoja, kuukausiwidget ja lukitusnäytön widget, muistikirja PDF-kirjana, muistiinpanot Sirillä ja Pikakomennoilla, synkronointi oman iCloud Drivesi kautta ja vuosiyhteenveto tekstinä. Maksetaan kerran, ei koskaan tilausta. Ilmaisversio näyttää pienen mainosbannerin ensimmäisen viikon jälkeen; Pro poistaa sen.
 
 MITÄ ET LÖYDÄ
-Ei tekoälyä, joka tiivistää päiväsi, ei lupauksia mielenterveydestä, ei putkia, ei mainoksia, ei analytiikkaa. Jos haluat yhden rivin päivässä luettavaksi joka vuosi, kokeile Purlia.
+Ei tekoälyä, joka tiivistää päiväsi, ei lupauksia mielenterveydestä, ei putkia.

@@ -1,4 +1,4 @@
-Achat unique, sans compte, sans publicité. Bobbin est un bullet journal numérique qui garde la méthode papier telle qu'elle est : rapid logging, trois bullets, cinq états de tâche et migration à la main, entrée par entrée.
+Achat unique, sans compte. Bobbin est un bullet journal numérique qui garde la méthode papier telle qu'elle est : rapid logging, trois bullets, cinq états de tâche et migration à la main, entrée par entrée.
 
 Il s'ouvre sur Aujourd'hui avec le clavier levé. Tu écris une ligne, tu appuies sur Entrée et tu écris la suivante. Rien à configurer avant, ni modèles ni autocollants : un bujo et un agenda minimaliste qui ressemble à ton carnet.
 
@@ -21,7 +21,7 @@ PLUS DE MÉTHODE
 Une collection peut se poursuivre dans une nouvelle, les deux reliées. Un nouveau carnet te fait repasser collections et tâches une à une, et l'Index replie l'ancien sans effacer. La note de réflexion peut offrir une question. Écris "demain" ou "14 mars" et une suggestion propose de planifier ; la date est lue sur ton téléphone et ne s'applique jamais seule. L'Index prend une icône et un thème par collection ou mois, avec un filtre par thème, et les mois passés entièrement migrés sont soulignés, comme sur papier. Tu peux reprendre des entrées de Purl, MoodTraker et Quilt, une à une.
 
 TON JOURNAL RESTE SUR TON TÉLÉPHONE
-Pas de compte, pas de cloud à nous, pas d'analytique. Exporte tout le journal dans un zip avec du Markdown lisible, importe-le sur un autre téléphone sans rien perdre et verrouille-le avec ton empreinte, ton visage ou le verrouillage de l'écran. Partage un jour, un mois ou une collection comme une page pointillée. Avec Pro, synchronisation facultative via ton propre cloud, dans un fichier que tu choisis, par exemple sur Google Drive ; si les deux côtés ont changé, l'app demande d'abord.
+Pas de compte, pas de cloud à nous. Exporte tout le journal dans un zip avec du Markdown lisible, importe-le sur un autre téléphone sans rien perdre et verrouille-le avec ton empreinte, ton visage ou le verrouillage de l'écran. Partage un jour, un mois ou une collection comme une page pointillée. Avec Pro, synchronisation facultative via ton propre cloud, dans un fichier que tu choisis, par exemple sur Google Drive ; si les deux côtés ont changé, l'app demande d'abord.
 
 WIDGET ET TABLETTE
 Un widget Aujourd'hui avec les tâches ouvertes et faites et les événements, jamais ton texte. Sur tablette, l'Index et le Futur s'ouvrent en double page.
@@ -30,7 +30,7 @@ GRATUIT, POUR DE BON
 Toute la méthode, "Plus de méthode" compris, la recherche, l'export et l'import, le partage, le rappel, le verrouillage et le widget Aujourd'hui : gratuits et sans limite de temps.
 
 BOBBIN PRO, UN SEUL PAIEMENT
-Sept couvertures de plus, papier ligné, quadrillé et uni, plus d'un suivi, le widget du mois, le carnet en livre PDF, noter depuis les réglages rapides, le widget ou une autre app, la synchronisation via ton propre cloud et le bilan de l'année. Payé une fois, jamais un abonnement.
+Sept couvertures de plus, papier ligné, quadrillé et uni, plus d'un suivi, le widget du mois, le carnet en livre PDF, noter depuis les réglages rapides, le widget ou une autre app, la synchronisation via ton propre cloud et le bilan de l'année. Payé une fois, jamais un abonnement. La version gratuite affiche une petite bannière publicitaire après la première semaine ; Pro la retire.
 
 CE QUE TU NE TROUVERAS PAS
-Aucune IA qui résume tes journées, aucune promesse de santé mentale, ni séries, ni publicité, ni analytique. Si tu veux une ligne par jour à relire chaque année, essaie Purl.
+Aucune IA qui résume tes journées, aucune promesse de santé mentale, ni séries.

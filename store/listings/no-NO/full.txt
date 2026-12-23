@@ -1,4 +1,4 @@
-Engangskjøp, ingen konto, ingen reklame. Bobbin er en digital bullet journal som lar papirmetoden være som den er: rapid logging, tre bullets, fem oppgavestatuser og migrering for hånd, én oppføring om gangen.
+Engangskjøp, ingen konto. Bobbin er en digital bullet journal som lar papirmetoden være som den er: rapid logging, tre bullets, fem oppgavestatuser og migrering for hånd, én oppføring om gangen.
 
 Den åpner på I dag med tastaturet oppe. Skriv en linje, trykk Enter og skriv den neste. Ingenting å sette opp først, ingen maler, ingen klistremerker: en bujo-app og dagsplanlegger som ser ut som notatboken din. Selve appen finnes på 17 språk, men ennå ikke på norsk; denne siden gjør det.
 
@@ -21,7 +21,7 @@ MER AV METODEN
 En samling kan fortsette i en ny, lenket begge veier. En ny notatbok tar deg gjennom samlinger og oppgaver én etter én, og Indeksen bretter den gamle sammen uten å slette noe. Skriv "i morgen" eller "14. mars", så tilbyr et forslag å planlegge den; datoen leses på telefonen din og brukes aldri av seg selv. Indeksen tar ikon og tema per samling eller måned, og ferdig migrerte måneder er understreket, som på papir. Du kan hente oppføringer fra Purl, MoodTraker og Quilt, én og én.
 
 DAGBOKEN DIN BLIR PÅ TELEFONEN DIN
-Ingen konto, ingen sky fra oss, ingen analyse. Eksporter hele dagboken som en zip med lesbar Markdown, importer den på en annen telefon uten å miste noe, og lås den med fingeravtrykket, ansiktet eller skjermlåsen din. Del en dag, en måned eller en samling som en prikket side. Med Pro valgfri synkronisering via din egen sky, i en fil du velger, for eksempel på Google Drive: ingen konto, ingen server fra oss, og hvis begge sider er endret, spør appen først.
+Ingen konto, ingen sky fra oss. Eksporter hele dagboken som en zip med lesbar Markdown, importer den på en annen telefon uten å miste noe, og lås den med fingeravtrykket, ansiktet eller skjermlåsen din. Del en dag, en måned eller en samling som en prikket side. Med Pro valgfri synkronisering via din egen sky, i en fil du velger, for eksempel på Google Drive: ingen konto, ingen server fra oss, og hvis begge sider er endret, spør appen først.
 
 WIDGETER OG NETTBRETT
 En I dag-widget med åpne oppgaver, utførte oppgaver og hendelser, aldri teksten din. På nettbrett åpner Indeksen og Future Log seg som en oppslått tosiders side.
@@ -30,7 +30,7 @@ GRATIS, FOR ALLTID
 Hele metoden og alt under "Mer av metoden", søk, eksport og import, deling, påminnelsen, låsen og I dag-widgeten: gratis og uten tidsgrense.
 
 BOBBIN PRO, ÉN BETALING
-Sju omslag til, linjert, rutet og blankt papir, mer enn én tracker, månedswidgeten, notatboken som PDF-bok, notering fra Hurtiginnstillinger, Skriv-widgeten eller en annen app, synkronisering via din egen sky og årsoppsummeringen som tekst. Betalt én gang, aldri et abonnement.
+Sju omslag til, linjert, rutet og blankt papir, mer enn én tracker, månedswidgeten, notatboken som PDF-bok, notering fra Hurtiginnstillinger, Skriv-widgeten eller en annen app, synkronisering via din egen sky og årsoppsummeringen som tekst. Betalt én gang, aldri et abonnement. Gratisversjonen viser et lite reklamebanner etter den første uken; Pro fjerner det.
 
 HVA DU IKKE FINNER
-Ingen AI som oppsummerer dagene dine, ingen løfter om psykisk helse, ingen rekker, ingen reklame, ingen analyse. En dagbokapp for å skrive og bestemme, ikke for å gi deg karakterer. Vil du ha én linje om dagen å lese på nytt hvert år, prøv Purl.
+Ingen AI som oppsummerer dagene dine, ingen løfter om psykisk helse, ingen rekker. En dagbokapp for å skrive og bestemme, ikke for å gi deg karakterer. Vil du ha én linje om dagen å lese på nytt hvert år, prøv Purl.

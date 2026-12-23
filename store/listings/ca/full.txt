@@ -1,4 +1,4 @@
-Compra única, sense compte i sense anuncis. Bobbin és un diari bullet journal per al mòbil que respecta el mètode de paper: rapid logging, tres bullets, cinc estats de tasca i migració a mà, entrada per entrada.
+Compra única, sense compte. Bobbin és un diari bullet journal per al mòbil que respecta el mètode de paper: rapid logging, tres bullets, cinc estats de tasca i migració a mà, entrada per entrada.
 
 S'obre a Avui amb el teclat a punt. Escrius una línia, prems Retorn i escrius la següent. Res per configurar abans, sense plantilles ni adhesius: bujo en català i una agenda minimalista que s'assembla al teu quadern.
 
@@ -21,7 +21,7 @@ MÉS DEL MÈTODE
 Una col·lecció pot continuar en una de nova, enllaçades en els dos sentits. Un quadern nou repassa amb tu col·leccions i tasques, una a una, i l'Índex plega el vell sense esborrar res. La nota de reflexió pot oferir una pregunta. Escriu "demà", "el divendres" o "14 de març" i un suggeriment proposa programar-la; la data es llegeix al teu telèfon i mai s'aplica sola. L'Índex admet una icona i un tema per col·lecció o mes, amb filtre per tema, i els mesos passats ja migrats del tot se subratllen, com en paper. Pots portar entrades de Purl, MoodTraker i Quilt, una a una.
 
 EL TEU DIARI ES QUEDA AL TEU TELÈFON
-Un diari personal sense compte, sense núvol nostre i sense analítica. Exporta el diari sencer en un zip amb Markdown llegible, importa'l en un altre telèfon sense perdre res i bloqueja'l amb Face ID, Touch ID o el teu codi. Comparteix un dia, un mes o una col·lecció com a pàgina de punts. Amb Pro, sincronització opcional pel teu propi iCloud Drive: sense compte, sense servidor nostre i, si han canviat els dos costats, et pregunta abans.
+Un diari personal sense compte i sense núvol nostre. Exporta el diari sencer en un zip amb Markdown llegible, importa'l en un altre telèfon sense perdre res i bloqueja'l amb Face ID, Touch ID o el teu codi. Comparteix un dia, un mes o una col·lecció com a pàgina de punts. Amb Pro, sincronització opcional pel teu propi iCloud Drive: sense compte, sense servidor nostre i, si han canviat els dos costats, et pregunta abans.
 
 WIDGETS I IPAD
 Un widget d'Avui amb les tasques obertes, les fetes i els esdeveniments, mai el teu text. A iOS 18, un control del Centre de control, Escriure a Bobbin, obre Avui amb el teclat a punt. A l'iPad, l'Índex i el Futur s'obren a doble pàgina, com un quadern obert.
@@ -30,7 +30,7 @@ GRATUÏT, PER SEMPRE
 El mètode sencer i tot el de "Més del mètode", la cerca, exportar i importar, compartir, el recordatori, el bloqueig, el widget d'Avui i el control Escriure a Bobbin: gratuït i sense límit de temps.
 
 BOBBIN PRO, UN SOL PAGAMENT
-Set cobertes més, paper pautat, quadrícula i llis, més d'un seguiment, el widget del mes i el de pantalla de bloqueig, el quadern com a llibre en PDF, anotar amb Siri i Dreceres, sincronitzar pel teu propi iCloud Drive i el resum de l'any en text. Un pagament, una sola vegada, mai una subscripció.
+Set cobertes més, paper pautat, quadrícula i llis, més d'un seguiment, el widget del mes i el de pantalla de bloqueig, el quadern com a llibre en PDF, anotar amb Siri i Dreceres, sincronitzar pel teu propi iCloud Drive i el resum de l'any en text. Un pagament, una sola vegada, mai una subscripció. La versió gratuïta mostra un petit bàner d'anuncis després de la primera setmana; Pro el treu.
 
 EL QUE NO TROBARÀS
-Cap IA resumint els teus dies, cap promesa de salut mental, ni ratxes, ni anuncis, ni analítica. Si el que busques és una línia al dia per rellegir cada any, prova Purl.
+Cap IA resumint els teus dies, cap promesa de salut mental, ni ratxes.

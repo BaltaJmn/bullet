@@ -1,4 +1,4 @@
-Achat unique, sans compte, sans publicité. Bobbin est un bullet journal numérique qui respecte la méthode papier telle quelle : rapid logging, trois bullets, cinq états de tâche et migration à la main, une entrée à la fois.
+Achat unique, sans compte. Bobbin est un bullet journal numérique qui respecte la méthode papier telle quelle : rapid logging, trois bullets, cinq états de tâche et migration à la main, une entrée à la fois.
 
 Il s'ouvre sur Aujourd'hui, clavier déjà affiché. Tu écris une ligne, tu appuies sur Retour et tu écris la suivante. Sans réglages, gabarits ni autocollants : un bujo et un agenda quotidien qui ressemble à ton carnet.
 
@@ -21,7 +21,7 @@ PLUS DE MÉTHODE
 Une collection peut se poursuivre dans une nouvelle, liée dans les deux sens. Un nouveau carnet repasse avec toi collections et tâches, une par une, et l'Index replie l'ancien sans rien effacer. Écris "demain" ou "14 mars" et une suggestion offre de planifier ; la date est lue sur ton téléphone, jamais appliquée seule. L'Index accepte une icône et un thème par collection ou par mois, et les mois migrés sont soulignés, comme sur papier. Reprends des entrées de Purl, MoodTraker et Quilt, une par une.
 
 TON JOURNAL RESTE SUR TON TÉLÉPHONE
-Pas de compte, pas de nuage à nous, pas d'analytique. Exporte tout le journal en zip avec du Markdown lisible, importe-le sur un autre téléphone sans rien perdre et verrouille-le avec Face ID, Touch ID ou ton code. Partage un jour, un mois ou une collection en page pointillée. Avec Pro, synchronisation facultative par ton propre iCloud Drive ; si les deux côtés ont changé, l'app demande d'abord.
+Pas de compte, pas de nuage à nous. Exporte tout le journal en zip avec du Markdown lisible, importe-le sur un autre téléphone sans rien perdre et verrouille-le avec Face ID, Touch ID ou ton code. Partage un jour, un mois ou une collection en page pointillée. Avec Pro, synchronisation facultative par ton propre iCloud Drive ; si les deux côtés ont changé, l'app demande d'abord.
 
 WIDGETS ET IPAD
 Un widget Aujourd'hui avec les tâches ouvertes et faites et les événements, jamais ton texte. Sous iOS 18, la commande Écrire dans Bobbin du Centre de contrôle ouvre Aujourd'hui, clavier affiché. Sur iPad, l'Index et le Futur s'ouvrent en double page.
@@ -30,7 +30,7 @@ GRATUIT, POUR DE BON
 Toute la méthode, "Plus de méthode" compris, la recherche, l'export et l'import, le partage, le rappel, le verrouillage, le widget Aujourd'hui et la commande Écrire dans Bobbin : gratuits et sans limite de temps.
 
 BOBBIN PRO, UN SEUL PAIEMENT
-Sept couvertures de plus, papier ligné, quadrillé et uni, plus d'un suivi, le widget du mois et celui de l'écran verrouillé, le carnet en livre PDF, la prise de notes avec Siri et Raccourcis, la synchronisation par ton propre iCloud Drive et le bilan de l'année en texte. Payé une fois, jamais d'abonnement.
+Sept couvertures de plus, papier ligné, quadrillé et uni, plus d'un suivi, le widget du mois et celui de l'écran verrouillé, le carnet en livre PDF, la prise de notes avec Siri et Raccourcis, la synchronisation par ton propre iCloud Drive et le bilan de l'année en texte. Payé une fois, jamais d'abonnement. La version gratuite affiche une petite bannière publicitaire après la première semaine; Pro la retire.
 
 CE QUE TU NE TROUVERAS PAS
-Aucune IA qui résume tes journées, aucune promesse de santé mentale, ni séries, ni publicité, ni analytique. Une app de journal pour écrire et décider, pas pour te noter. Si tu veux une ligne par jour à relire chaque année, essaie Purl.
+Aucune IA qui résume tes journées, aucune promesse de santé mentale, ni séries. Une app de journal pour écrire et décider, pas pour te noter.

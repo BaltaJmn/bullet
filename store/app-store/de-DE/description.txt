@@ -1,4 +1,4 @@
-Einmalkauf, ohne Konto, ohne Werbung. Bobbin ist ein digitales Bullet Journal, das die Papiermethode so lässt, wie sie ist: rapid logging, drei Bullets, fünf Aufgabenzustände und Migration von Hand, Eintrag für Eintrag.
+Einmalkauf, ohne Konto. Bobbin ist ein digitales Bullet Journal, das die Papiermethode so lässt, wie sie ist: rapid logging, drei Bullets, fünf Aufgabenzustände und Migration von Hand, Eintrag für Eintrag.
 
 Es öffnet in Heute mit der Tastatur oben. Du schreibst eine Zeile, drückst Return und schreibst die nächste. Nichts vorher einzurichten, keine Vorlagen, keine Sticker: ein Bujo und minimalistischer Planer, der aussieht wie dein Notizbuch.
 
@@ -21,7 +21,7 @@ MEHR VON DER METHODE
 Sammlungen lassen sich in neuen fortsetzen, beide verknüpft. Ein neues Notizbuch geht mit dir Sammlungen und Aufgaben durch; der Index klappt das alte weg, ohne zu löschen. Die Reflexion kann eine Frage anbieten. Schreib "morgen" oder "14. März": Ein Vorschlag bietet das Einplanen an, nie von selbst; gelesen wird nur auf deinem Handy. Der Index trägt je Sammlung oder Monat Symbol und Thema, mit Themenfilter; vergangene, ganz migrierte Monate sind unterstrichen. Einträge aus Purl, MoodTraker und Quilt übernimmst du einzeln.
 
 DEIN JOURNAL BLEIBT AUF DEINEM HANDY
-Kein Konto, keine Cloud von uns, keine Analyse. Exportiere das ganze Journal als Zip mit lesbarem Markdown, importiere es auf einem anderen Handy, ohne etwas zu verlieren, und sperre es mit Face ID, Touch ID oder Code. Teile einen Tag, einen Monat oder eine Sammlung als gepunktete Seite. Mit Pro optional Sync über dein eigenes iCloud Drive; ändern sich beide Seiten, fragt die App zuerst.
+Kein Konto, keine Cloud von uns. Exportiere das ganze Journal als Zip mit lesbarem Markdown, importiere es auf einem anderen Handy, ohne etwas zu verlieren, und sperre es mit Face ID, Touch ID oder Code. Teile einen Tag, einen Monat oder eine Sammlung als gepunktete Seite. Mit Pro optional Sync über dein eigenes iCloud Drive; ändern sich beide Seiten, fragt die App zuerst.
 
 WIDGETS UND IPAD
 Ein Heute-Widget mit offenen und erledigten Aufgaben und Ereignissen, nie mit deinem Text. Auf dem iPad öffnen sich Index und Zukunft als Doppelseite.
@@ -30,7 +30,7 @@ KOSTENLOS, FÜR IMMER
 Die ganze Methode samt "Mehr von der Methode", die Suche, Export und Import, Teilen, die Erinnerung, die Sperre, das Heute-Widget und, ab iOS 18, "In Bobbin schreiben" im Kontrollzentrum: kostenlos und ohne Zeitlimit.
 
 BOBBIN PRO, EINE ZAHLUNG
-Sieben weitere Umschläge, liniertes, kariertes und blankes Papier, mehr als ein Tracker, das Monats- und das Sperrbildschirm-Widget, das Notizbuch als PDF-Buch, Notieren mit Siri und Kurzbefehlen, Sync über dein eigenes iCloud Drive und der Jahresrückblick. Einmal bezahlt, nie ein Abo.
+Sieben weitere Umschläge, liniertes, kariertes und blankes Papier, mehr als ein Tracker, das Monats- und das Sperrbildschirm-Widget, das Notizbuch als PDF-Buch, Notieren mit Siri und Kurzbefehlen, Sync über dein eigenes iCloud Drive und der Jahresrückblick. Einmal bezahlt, nie ein Abo. Die kostenlose Version zeigt nach der ersten Woche ein kleines Werbebanner; Pro entfernt es.
 
 WAS DU HIER NICHT FINDEST
-Keine KI, die deine Tage zusammenfasst, keine Versprechen für die psychische Gesundheit, keine Serien, keine Werbung, keine Analyse. Wenn du eine Zeile am Tag willst, die du jedes Jahr wieder liest, probier Purl.
+Keine KI, die deine Tage zusammenfasst, keine Versprechen für die psychische Gesundheit, keine Serien.

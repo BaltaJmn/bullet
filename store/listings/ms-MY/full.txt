@@ -1,4 +1,4 @@
-Bayaran sekali, tanpa akaun, tanpa iklan. Bobbin ialah bullet journal digital yang mengekalkan kaedah kertas: rapid logging, tiga bullet, lima keadaan tugas dan pemindahan dengan tangan, satu catatan demi satu.
+Bayaran sekali, tanpa akaun. Bobbin ialah bullet journal digital yang mengekalkan kaedah kertas: rapid logging, tiga bullet, lima keadaan tugas dan pemindahan dengan tangan, satu catatan demi satu.
 
 Ia dibuka pada Hari Ini dengan papan kekunci sudah naik. Tulis satu baris, tekan Enter, tulis baris seterusnya. Tiada templat, tiada pelekat: bujo dan perancang harian seperti buku nota anda. Aplikasinya sendiri ada dalam bahasa Inggeris, Sepanyol, Portugis, Jerman, Perancis, Itali, Belanda, Poland, Rusia, Turki, Indonesia, Jepun, Korea, Arab, Cina (Ringkas), Hindi dan Vietnam; belum ada bahasa Melayu, tetapi halaman ini sudah.
 
@@ -21,7 +21,7 @@ LEBIH BANYAK DARIPADA KAEDAH
 Satu koleksi boleh bersambung ke koleksi baharu, dipaut dua hala. Buku nota baharu membimbing anda melalui koleksi dan tugas satu-satu, dan Indeks melipat yang lama tanpa memadam apa-apa. Indeks menerima ikon dan tema bagi setiap koleksi atau bulan. Catatan daripada Purl, MoodTraker dan Quilt boleh dibawa masuk satu demi satu.
 
 JURNAL ANDA KEKAL DALAM TELEFON
-Tiada akaun, tiada awan kami, tiada analitik. Eksport seluruh jurnal sebagai zip dengan Markdown yang boleh dibaca, import pada telefon lain tanpa kehilangan apa-apa, dan kunci dengan cap jari, wajah atau kunci skrin. Dengan Pro: penyegerakan pilihan melalui awan anda sendiri, contohnya Google Drive, tanpa pelayan kami, dan jika kedua-dua belah berubah, ia bertanya dahulu.
+Tiada akaun, tiada awan kami. Eksport seluruh jurnal sebagai zip dengan Markdown yang boleh dibaca, import pada telefon lain tanpa kehilangan apa-apa, dan kunci dengan cap jari, wajah atau kunci skrin. Dengan Pro: penyegerakan pilihan melalui awan anda sendiri, contohnya Google Drive, tanpa pelayan kami, dan jika kedua-dua belah berubah, ia bertanya dahulu.
 
 WIDGET DAN TABLET
 Widget Hari Ini dengan tugas terbuka, tugas siap dan acara, tidak pernah teks anda. Pada tablet, Indeks dan Future Log terbuka sebagai hamparan dua halaman.
@@ -30,7 +30,7 @@ PERCUMA, SELAMANYA
 Seluruh kaedah dan semua di bawah "Lebih banyak daripada kaedah", carian, eksport dan import, perkongsian, peringatan, kunci dan widget Hari Ini: percuma, tanpa had masa.
 
 BOBBIN PRO, SEKALI BAYAR
-Tujuh kulit lagi, kertas bergaris, berkotak dan kosong, lebih daripada satu penjejak, widget bulan, buku nota sebagai buku PDF, mencatat dari Tetapan Pantas, widget Tulis atau aplikasi lain, penyegerakan melalui awan anda sendiri dan ringkasan tahun dalam teks. Dibayar sekali, bukan langganan.
+Tujuh kulit lagi, kertas bergaris, berkotak dan kosong, lebih daripada satu penjejak, widget bulan, buku nota sebagai buku PDF, mencatat dari Tetapan Pantas, widget Tulis atau aplikasi lain, penyegerakan melalui awan anda sendiri dan ringkasan tahun dalam teks. Dibayar sekali, bukan langganan. Versi percuma memaparkan sepanduk iklan kecil selepas minggu pertama; Pro membuangnya.
 
 APA YANG TIDAK AKAN ANDA JUMPA
-Tiada AI merumus hari anda, tiada janji kesihatan mental, tiada rentetan hari, tiada iklan, tiada analitik. Aplikasi untuk menulis dan memutuskan, bukan jurnal produktiviti yang menilai anda. Jika anda mahu satu baris sehari untuk dibaca semula setiap tahun, cuba Purl.
+Tiada AI merumus hari anda, tiada janji kesihatan mental, tiada rentetan hari. Aplikasi untuk menulis dan memutuskan, bukan jurnal produktiviti yang menilai anda. Jika anda mahu satu baris sehari untuk dibaca semula setiap tahun, cuba Purl.

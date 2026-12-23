@@ -1,4 +1,4 @@
-Tek seferlik satın alım, hesap yok, reklam yok. Bobbin, kağıt yöntemini olduğu gibi koruyan dijital bir bullet journal: rapid logging, üç bullet, beş görev durumu ve elle aktarma, kayıt kayıt.
+Tek seferlik satın alım, hesap yok. Bobbin, kağıt yöntemini olduğu gibi koruyan dijital bir bullet journal: rapid logging, üç bullet, beş görev durumu ve elle aktarma, kayıt kayıt.
 
 Bugün sayfasında klavye açık olarak açılır. Bir satır yaz, Return'e bas, bir sonrakini yaz. Önce ayar yok, şablon yok, çıkartma yok: defterine benzeyen bir bujo uygulaması ve günlük planlayıcı.
 
@@ -21,7 +21,7 @@ YÖNTEMDEN DAHA FAZLASI
 Bir koleksiyon, iki yönde bağlı olarak yenisinde devam edebilir. Yeni defter, koleksiyonları ve görevleri seninle tek tek gözden geçirir; Dizin eskisini hiçbir şeyi silmeden bir kenara alır. Düşünce notu bir soru önerebilir. "Yarın", "cuma" ya da "14 Mart" yaz, bir öneri planlamayı teklif eder; tarih telefonunda okunur, asla kendiliğinden uygulanmaz. Dizin her koleksiyon ya da ay için simge ve tema alır, temaya göre filtre de vardır; tamamen aktarılmış geçmiş aylar kağıttaki gibi altı çizilir. Purl, MoodTraker ve Quilt'ten kayıtları tek tek getirebilirsin.
 
 GÜNLÜĞÜN TELEFONUNDA KALIR
-Hesap yok, bize ait bulut yok, analitik yok. Tüm günlüğü okunabilir Markdown'lı bir zip olarak dışa aktar, hiçbir şey kaybetmeden başka telefona içe aktar, Face ID, Touch ID ya da şifrenle kilitle. Bir günü, ayı ya da koleksiyonu noktalı sayfa olarak paylaş. Pro ile isteğe bağlı eşitleme, kendi iCloud Drive'ında: hesap yok, bize ait sunucu yok, iki taraf da değiştiyse önce sorar.
+Hesap yok, bize ait bulut yok. Tüm günlüğü okunabilir Markdown'lı bir zip olarak dışa aktar, hiçbir şey kaybetmeden başka telefona içe aktar, Face ID, Touch ID ya da şifrenle kilitle. Bir günü, ayı ya da koleksiyonu noktalı sayfa olarak paylaş. Pro ile isteğe bağlı eşitleme, kendi iCloud Drive'ında: hesap yok, bize ait sunucu yok, iki taraf da değiştiyse önce sorar.
 
 WIDGET'LAR VE IPAD
 Açık görevleri, yapılanları ve etkinlikleri gösteren, metnini asla göstermeyen bir Bugün widget'ı. iOS 18'de Denetim Merkezi'ndeki Bobbin'e yaz denetimi, Bugün'ü klavye açık olarak açar. iPad'de Dizin ve Gelecek, açık duran dijital bir planlayıcı gibi çift sayfa olarak açılır.
@@ -30,7 +30,7 @@ SONSUZA DEK ÜCRETSİZ
 Yöntemin tamamı ve "Yöntemden daha fazlası" altındaki her şey, arama, dışa ve içe aktarma, paylaşma, hatırlatıcı, kilit, Bugün widget'ı ve Bobbin'e yaz denetimi: ücretsiz, süre sınırı yok.
 
 BOBBIN PRO, TEK ÖDEME
-Yedi kapak daha, çizgili, kareli ve düz kağıt, birden fazla çizelge, ay widget'ı ve kilit ekranı widget'ı, PDF kitap olarak defter, Siri ve Kısayollar ile not alma, kendi iCloud Drive'ınla eşitleme ve metin olarak yıl özeti. Bir kez ödenir, asla abonelik değil.
+Yedi kapak daha, çizgili, kareli ve düz kağıt, birden fazla çizelge, ay widget'ı ve kilit ekranı widget'ı, PDF kitap olarak defter, Siri ve Kısayollar ile not alma, kendi iCloud Drive'ınla eşitleme ve metin olarak yıl özeti. Bir kez ödenir, asla abonelik değil. Ücretsiz sürüm ilk haftadan sonra küçük bir reklam bandı gösterir; Pro bunu kaldırır.
 
 BULAMAYACAKLARIN
-Günlerini özetleyen yapay zekâ yok, ruh sağlığı vaadi yok, seri yok, reklam yok, analitik yok. Yazmak ve karar vermek için bir günlük uygulaması; seni notlandıran bir verimlilik günlüğü değil. Günde bir satır yazıp her yıl tekrar okumak istiyorsan Purl'u dene.
+Günlerini özetleyen yapay zekâ yok, ruh sağlığı vaadi yok, seri yok. Yazmak ve karar vermek için bir günlük uygulaması; seni notlandıran bir verimlilik günlüğü değil. Günde bir satır yazıp her yıl tekrar okumak istiyorsan Purl'u dene.

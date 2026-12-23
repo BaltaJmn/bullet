@@ -1,4 +1,4 @@
-Engangskøb, ingen konto, ingen reklamer. Bobbin er en digital bullet journal, der lader papirmetoden være, som den er: rapid logging, tre bullets, fem opgavestatusser og migrering i hånden, post for post.
+Engangskøb, ingen konto. Bobbin er en digital bullet journal, der lader papirmetoden være, som den er: rapid logging, tre bullets, fem opgavestatusser og migrering i hånden, post for post.
 
 Den åbner på I dag med tastaturet oppe. Skriv en linje, tryk Retur og skriv den næste. Intet at sætte op først, ingen skabeloner, ingen klistermærker: en bujo-app og dagsplanlægger, der ligner din notesbog. Selve appen findes på 17 sprog, men endnu ikke på dansk; denne side gør.
 
@@ -21,7 +21,7 @@ MERE AF METODEN
 En samling kan fortsætte i en ny, linket begge veje. En ny notesbog tager dig gennem samlinger og opgaver én for én, og Indekset folder den gamle væk uden at slette noget. Skriv "i morgen" eller "14. marts", og et forslag tilbyder at planlægge den; datoen læses på din telefon og bruges aldrig af sig selv. Indekset tager ikon og tema pr. samling eller måned, og færdigmigrerede måneder er understreget, som på papir. Du kan hente poster fra Purl, MoodTraker og Quilt, én ad gangen.
 
 DIN DAGBOG BLIVER PÅ DIN TELEFON
-Ingen konto, ingen sky fra os, ingen analyse. Eksportér hele dagbogen som en zip med læsbar Markdown, importér den på en anden telefon uden at miste noget, og lås den med Face ID, Touch ID eller din kode. Del en dag, en måned eller en samling som en prikket side. Med Pro valgfri synkronisering via dit eget iCloud Drive: ingen konto, ingen server fra os, og hvis begge sider er ændret, spørger appen først.
+Ingen konto, ingen sky fra os. Eksportér hele dagbogen som en zip med læsbar Markdown, importér den på en anden telefon uden at miste noget, og lås den med Face ID, Touch ID eller din kode. Del en dag, en måned eller en samling som en prikket side. Med Pro valgfri synkronisering via dit eget iCloud Drive: ingen konto, ingen server fra os, og hvis begge sider er ændret, spørger appen først.
 
 WIDGETS OG IPAD
 En I dag-widget med åbne opgaver, udførte opgaver og begivenheder, aldrig din tekst. På iOS 18 åbner en kontrol i Kontrolcenter, Skriv i Bobbin, I dag med tastaturet oppe. På iPad åbner Indekset og Future Log som opslag med to sider.
@@ -30,7 +30,7 @@ GRATIS, FOR ALTID
 Hele metoden og alt under "Mere af metoden", søgning, eksport og import, deling, påmindelsen, låsen, I dag-widgetten og kontrollen Skriv i Bobbin: gratis og uden tidsgrænse.
 
 BOBBIN PRO, ÉN BETALING
-Syv omslag mere, linjeret, ternet og blankt papir, mere end én tracker, månedswidgetten og låseskærmswidgetten, notesbogen som PDF-bog, noter med Siri og Genveje, synkronisering via dit eget iCloud Drive og årsoversigten som tekst. Betalt én gang, aldrig et abonnement.
+Syv omslag mere, linjeret, ternet og blankt papir, mere end én tracker, månedswidgetten og låseskærmswidgetten, notesbogen som PDF-bog, noter med Siri og Genveje, synkronisering via dit eget iCloud Drive og årsoversigten som tekst. Betalt én gang, aldrig et abonnement. Gratisversionen viser et lille reklamebanner efter den første uge; Pro fjerner det.
 
 HVAD DU IKKE FINDER
-Ingen AI, der opsummerer dine dage, ingen løfter om mental sundhed, ingen striber, ingen reklamer, ingen analyse. En dagbogsapp til at skrive og beslutte, ikke en produktivitetsdagbog, der giver dig karakterer. Hvis du vil have én linje om dagen at læse igen hvert år, så prøv Purl.
+Ingen AI, der opsummerer dine dage, ingen løfter om mental sundhed, ingen striber. En dagbogsapp til at skrive og beslutte, ikke en produktivitetsdagbog, der giver dig karakterer. Hvis du vil have én linje om dagen at læse igen hvert år, så prøv Purl.

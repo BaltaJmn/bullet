@@ -1,4 +1,4 @@
-Eenmalige aankoop, geen account, geen advertenties. Bobbin is een digitale bullet journal die de papieren methode intact laat: rapid logging, drie bullets, vijf taakstatussen en migratie met de hand, item voor item.
+Eenmalige aankoop, geen account. Bobbin is een digitale bullet journal die de papieren methode intact laat: rapid logging, drie bullets, vijf taakstatussen en migratie met de hand, item voor item.
 
 De app opent in Vandaag met het toetsenbord open. Schrijf een regel, druk op Enter, schrijf de volgende. Niets om eerst in te stellen, geen sjablonen, geen stickers: een bujo-app en dagplanner die op je notitieboek lijkt.
 
@@ -21,7 +21,7 @@ MEER VAN DE METHODE
 Een collectie kan doorlopen in een nieuwe, aan beide kanten gekoppeld. Een nieuw notitieboek loopt collecties en taken een voor een met je langs en de Index klapt het oude in, zonder iets te verwijderen. De reflectienotitie kan een vraag voorstellen. Schrijf "morgen", "vrijdag" of "14 maart" en een suggestie stelt voor het in te plannen; de datum wordt op je telefoon gelezen en nooit vanzelf toegepast. Elke collectie of maand krijgt een pictogram en thema, met filter; volledig gemigreerde maanden zijn onderstreept. Items uit Purl, MoodTraker en Quilt neem je een voor een over.
 
 JE DAGBOEK BLIJFT OP JE TELEFOON
-Geen account, geen cloud van ons, geen analytics. Exporteer het dagboek als zip met leesbare Markdown, importeer het op een andere telefoon zonder verlies en vergrendel het met vingerafdruk, gezicht of schermvergrendeling. Deel een dag, maand of collectie als gestippelde pagina. Met Pro optioneel synchroniseren via je eigen cloud, in een bestand dat je kiest, bijvoorbeeld Google Drive; bij wijzigingen aan beide kanten vraagt de app eerst.
+Geen account, geen cloud van ons. Exporteer het dagboek als zip met leesbare Markdown, importeer het op een andere telefoon zonder verlies en vergrendel het met vingerafdruk, gezicht of schermvergrendeling. Deel een dag, maand of collectie als gestippelde pagina. Met Pro optioneel synchroniseren via je eigen cloud, in een bestand dat je kiest, bijvoorbeeld Google Drive; bij wijzigingen aan beide kanten vraagt de app eerst.
 
 WIDGET EN TABLET
 Een Vandaag-widget met open taken, voltooide taken en gebeurtenissen, nooit je tekst. Op een tablet openen Index en Future Log als dubbele pagina.
@@ -30,7 +30,7 @@ GRATIS, VOOR ALTIJD
 De hele methode en alles onder "Meer van de methode", zoeken, exporteren en importeren, delen, de herinnering, de vergrendeling en de Vandaag-widget: gratis en zonder tijdslimiet.
 
 BOBBIN PRO, ÉÉN BETALING
-Zeven extra omslagen, gelinieerd, geruit en blanco papier, meer dan één tracker, de maandwidget, het notitieboek als PDF-boek, noteren via Snelle instellingen, de Schrijven-widget of een andere app, synchroniseren via je eigen cloud en het jaaroverzicht in tekst. Eén keer betalen, nooit een abonnement.
+Zeven extra omslagen, gelinieerd, geruit en blanco papier, meer dan één tracker, de maandwidget, het notitieboek als PDF-boek, noteren via Snelle instellingen, de Schrijven-widget of een andere app, synchroniseren via je eigen cloud en het jaaroverzicht in tekst. Eén keer betalen, nooit een abonnement. De gratis versie toont na de eerste week een kleine advertentiebanner; Pro haalt die weg.
 
 WAT JE HIER NIET VINDT
-Geen AI die je dagen samenvat, geen beloftes over geestelijke gezondheid, geen streaks, geen advertenties, geen analytics. Wil je één regel per dag om elk jaar opnieuw te lezen, probeer dan Purl.
+Geen AI die je dagen samenvat, geen beloftes over geestelijke gezondheid, geen streaks. Wil je één regel per dag om elk jaar opnieuw te lezen, probeer dan Purl.

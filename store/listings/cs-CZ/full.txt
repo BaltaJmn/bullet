@@ -1,4 +1,4 @@
-Jednorázový nákup, bez účtu, bez reklam. Bobbin je digitální bullet journal, který zachovává papírovou metodu, jaká je: rapid logging, tři bullety, pět stavů úkolu a ruční přenášení, záznam po záznamu.
+Jednorázový nákup, bez účtu. Bobbin je digitální bullet journal, který zachovává papírovou metodu, jaká je: rapid logging, tři bullety, pět stavů úkolu a ruční přenášení, záznam po záznamu.
 
 Otevře se na Dnes s klávesnicí nahoře. Napíšeš řádek, stiskneš Enter, napíšeš další. Nic se předem nenastavuje, žádné šablony, žádné samolepky: bujo aplikace a denní plánovač, který vypadá jako tvůj zápisník. Samotná aplikace je zatím v 17 jazycích, mezi nimi angličtina, španělština a němčina; čeština mezi nimi ještě není, ale tahle stránka už česky je.
 
@@ -21,7 +21,7 @@ VÍC Z METODY
 Sbírka může pokračovat v nové, obě jsou propojené. Nový zápisník tě provede sbírkami a úkoly jednu po druhé, Rejstřík ten starý sbalí a nic nemaže. Napiš „zítra“, „v pátek“ nebo „14. března“ a návrh nabídne naplánování; datum se čte v telefonu a nikdy se nepoužije samo. Rejstřík bere ikonu a téma, minulé zcela přenesené měsíce jsou podtržené, jako na papíře. Záznamy z Purl, MoodTraker a Quilt převezmeš jeden po druhém.
 
 TVŮJ DENÍK ZŮSTÁVÁ V TELEFONU
-Žádný účet, žádný náš cloud, žádná analytika. Exportuj celý deník jako zip s čitelným Markdownem, importuj ho na jiném telefonu bez ztráty dat a zamkni ho otiskem prstu, obličejem nebo zámkem obrazovky. Sdílej den, měsíc nebo sbírku jako tečkovanou stránku. S Pro volitelná synchronizace přes tvůj vlastní cloud, v souboru, který si vybereš, například na Google Drive: bez účtu, bez našeho serveru, a když se změnily obě strany, nejdřív se zeptá.
+Žádný účet, žádný náš cloud. Exportuj celý deník jako zip s čitelným Markdownem, importuj ho na jiném telefonu bez ztráty dat a zamkni ho otiskem prstu, obličejem nebo zámkem obrazovky. Sdílej den, měsíc nebo sbírku jako tečkovanou stránku. S Pro volitelná synchronizace přes tvůj vlastní cloud, v souboru, který si vybereš, například na Google Drive: bez účtu, bez našeho serveru, a když se změnily obě strany, nejdřív se zeptá.
 
 WIDGET A TABLET
 Widget Dnes s otevřenými a hotovými úkoly a událostmi, nikdy s tvým textem. Na tabletu se Rejstřík a Future Log otevřou jako dvoustrana, jako digitální plánovač rozevřený na stole.
@@ -30,7 +30,7 @@ ZDARMA NAVŽDY
 Celá metoda a vše z části „Víc z metody“, hledání, export a import, sdílení, připomínka, zámek a widget Dnes: zdarma, bez časového omezení.
 
 BOBBIN PRO, JEDNA PLATBA
-Sedm dalších obálek, linkovaný, čtverečkovaný a prázdný papír, víc než jeden tracker, widget měsíce, zápisník jako PDF kniha, zapisování z Rychlého nastavení, widgetu Psát nebo jiné aplikace, synchronizace přes tvůj vlastní cloud a roční přehled v textu. Zaplaceno jednou, nikdy předplatné.
+Sedm dalších obálek, linkovaný, čtverečkovaný a prázdný papír, víc než jeden tracker, widget měsíce, zápisník jako PDF kniha, zapisování z Rychlého nastavení, widgetu Psát nebo jiné aplikace, synchronizace přes tvůj vlastní cloud a roční přehled v textu. Zaplaceno jednou, nikdy předplatné. Bezplatná verze po prvním týdnu zobrazuje malý reklamní banner; Pro ho odstraní.
 
 CO TU NENAJDEŠ
-Žádná AI, která shrnuje tvé dny, žádné sliby o duševním zdraví, žádné série, žádné reklamy, žádná analytika. Aplikace na psaní a rozhodování, ne produktivní deník, který tě známkuje. Když chceš jeden řádek denně, kterou si každý rok znovu přečteš, zkus Purl.
+Žádná AI, která shrnuje tvé dny, žádné sliby o duševním zdraví, žádné série. Aplikace na psaní a rozhodování, ne produktivní deník, který tě známkuje. Když chceš jeden řádek denně, kterou si každý rok znovu přečteš, zkus Purl.
