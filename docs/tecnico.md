@@ -1622,6 +1622,39 @@ vacío.
 
 ---
 
+### 6.20 Anuncios y puertas del muro
+
+Decisión del autor del 22-12-2026. Un banner de 320 x 50 de AdMob entre la página y las pestañas
+(`ads/Ads.kt`, `AdTray`), y ningún otro formato.
+
+- Lo ve quien cumple todo a la vez (`showsAds`): sin Pro, instalado hace siete días o más al arrancar, con algo
+  escrito, el interruptor encendido y sin haber usado Bobbin antes de esta versión (`PREF_ADS_EXEMPT`, que se decide
+  una vez en el primer arranque: con la guía ya vista, exento para siempre).
+- Interruptor: `https://bullet.baltajmn.dev/config.json` (`store/privacy/config.json`). `{"ads": false}` lo apaga
+  sin sacar versión. Sin red o con un fichero roto, encendido; hasta la primera respuesta, nada.
+- Presupuesto del día: el formulario de consentimiento espera a un arranque en que hoy no haya salido ni Pro ni la
+  valoración, y el día que empieza (`PREF_ADS_DAY`) no salen ninguno de los dos.
+- Consentimiento con UMP donde la ley lo pide (EEE, Reino Unido, Suiza), con su fila en Ajustes. **Sin ATT**: anuncios
+  sin el identificador de publicidad en iPhone. Contenido G.
+- Con el teclado arriba, un diálogo, una hoja u otra pantalla encima, el anuncio sale de la vista. La vista es una sola
+  por arranque: abrir y cerrar el teclado no pide otro anuncio. Tampoco sale con menos de 600 dp de alto.
+- "Quitar anuncios", encima del banner, abre el muro con los anuncios como primer motivo.
+- Depuración, TestFlight, App Review y Test Lab usan los bloques de prueba de Google: tocar los propios cierra la
+  cuenta. En el simulador, el argumento `-banner` enseña la franja sin esperar la semana ni pedir consentimiento.
+
+| | App | Bloque |
+|---|---|---|
+| iOS | `ca-app-pub-1605179202100483~4628741491` | `/8184843123` |
+| Android | `ca-app-pub-1605179202100483~2533574547` | `/3371500143` |
+
+Puertas del muro (`Paywall.show(from)`): cada vez que se abre, RevenueCat recibe un identificador fijo y corto como
+impresión y en el atributo `pro_last_origin`, nunca nada del diario. Son `welcome`, `settings`, `look`, `tracker`,
+`book`, `book_settings`, `sync`, `year`, `year_notebook`, `list`, `card`, `card_month`, `ads` y `link`.
+
+`welcome` sale una sola vez por instalación nueva, al acabar o saltar la guía, y solo si la tienda ha dado precio en
+dos segundos; al cerrarlo, Hoy queda con el teclado arriba como siempre. Motivo: de las cuatro primeras compras, tres
+llegaron en las tres primeras horas, cuando nada en la app enseñaba Pro.
+
 ## 7. Puentes con cada plataforma
 
 Cada `expect` y su contrato. Todo lo que se ve fuera de la app lee y escribe por `BobbinRepository`,
@@ -1768,8 +1801,8 @@ object BobbinBridge {
 </manifest>
 ```
 
-- `INTERNET` es solo para RevenueCat: la única conexión de la app (SPEC §4). Nada de analítica,
-  informes de fallos ni red propia.
+- `INTERNET` es para RevenueCat, el interruptor de anuncios y AdMob (6.20). Nada de informes de fallos. El SDK de
+  AdMob añade `AD_ID` y los permisos de `ACCESS_ADSERVICES_*`.
 - `POST_NOTIFICATIONS` se pide en el momento de 6.12, nunca al arrancar.
 - **Sin `SCHEDULE_EXACT_ALARM` ni `USE_EXACT_ALARM`**: alarmas inexactas (6.12, 6.13).
 - `@style/Theme.Bobbin` en `res/values/themes.xml` hereda de `android:Theme.Material.Light.NoActionBar`

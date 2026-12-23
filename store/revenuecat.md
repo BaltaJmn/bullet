@@ -24,6 +24,7 @@ MoodTraker o Purl y sirven tal cual: `../line/store/revenuecat.md`.
 
 Qué abre el pago hoy (v1.0, v1.1 y v1.2, todo ya en `main`), y solo esto (SPEC §7):
 
+- **Sin el banner** de la versión gratis (desde la 1.1.0, `docs/tecnico.md` 6.20).
 - **Siete portadas**: todas menos `sage`.
 - **Tres papeles**: rayado, cuadrícula y liso; todos menos `dotted`.
 - **Seguimientos a partir del segundo** (`FREE_TRACKER_LIMIT = 1`, cuenta los que existen ahora).

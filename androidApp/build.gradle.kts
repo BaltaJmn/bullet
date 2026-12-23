@@ -38,8 +38,8 @@ android {
         applicationId = "com.baltajmn.bullet"
         minSdk = libs.versions.android.minSdk.get().toInt()
         targetSdk = libs.versions.android.targetSdk.get().toInt()
-        versionCode = 6
-        versionName = "1.0.3"
+        versionCode = 7
+        versionName = "1.1.0"
     }
     packaging {
         resources {

@@ -112,7 +112,7 @@ fun ReceiveSheet(packet: ListPacket, onDone: (String) -> Unit, onClose: () -> Un
                 }
                 ReceiveOutcome.NeedsPro -> {
                     onClose()
-                    Paywall.show()
+                    Paywall.show("list")
                 }
             }
             working = false

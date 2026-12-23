@@ -8,10 +8,11 @@ el mismo commit este fichero, `privacy/index.html` y `iosApp/iosApp/PrivacyInfo.
 Hechos de partida, todos de `docs/tecnico.md`:
 
 - El diario (entradas, colecciones, seguimientos, ajustes) vive en `journal.json`, en `filesDir` en
-  Android y en `Application Support` en iOS. No hay servidor, ni cuenta, ni analítica, ni publicidad,
+  Android y en `Application Support` en iOS. No hay servidor, ni cuenta,
   ni informes de fallos.
-- Lo único que sale del teléfono es lo de **RevenueCat**: un identificador anónimo de instalación
-  (se configura sin `appUserID`), el historial de compras y datos técnicos del dispositivo.
+- De **RevenueCat** salen un identificador anónimo de instalación (se configura sin `appUserID`), el historial
+  de compras, datos técnicos del dispositivo y qué puerta abrió el muro. De **AdMob**, en la versión gratis desde el
+  octavo día (1.1.0): IP, ubicación aproximada, datos del dispositivo, interacción con el anuncio y diagnóstico.
 - Los widgets leen `widget.json`, que lleva números, fechas, booleanos y el id de la portada, nunca
   texto del diario (4.2).
 - La notificación del recordatorio es un texto fijo que no cita el diario (6.12).
@@ -82,7 +83,7 @@ destino suyo. También es **inferencia**, con la misma salvedad que la copia del
 | ¿Los usuarios pueden interactuar o intercambiar contenido? | No. Una página se comparte con la hoja del sistema, fuera de la app |
 | ¿Comparte la ubicación del usuario? | No |
 | ¿Permite comprar bienes digitales? | Sí |
-| ¿Contiene anuncios? | No |
+| ¿Contiene anuncios? | Sí |
 | ¿Acceso sin restricciones a internet? | No |
 
 Resultado esperado: PEGI 3, ESRB Everyone, USK 0, el más bajo de cada sistema. Enviar el cuestionario
@@ -94,7 +95,8 @@ acepta los términos de uso de IARC.
 |---|---|
 | Grupos de edad | 13-15, 16-17, 18 y más |
 | ¿Atrae a menores de 13? | No |
-| Anuncios | No contiene anuncios |
+| Anuncios | **Sí, contiene anuncios** (desde la 1.1.0) |
+| ID de publicidad | **Sí**, finalidad: publicidad o marketing (lo añade el SDK de AdMob) |
 | Datos de inicio de sesión (antes "Acceso a la app") | **Sí**, aunque no haya cuentas: la redacción de 2026 cuenta como restringido cualquier pago, y el revisor no compra con cuentas personales. Se le deja un código promocional de `bullet_pro` con las instrucciones de abajo. Play no deja empezar *Público objetivo* sin esta sección |
 | App de noticias | No |
 | Salud | No tiene funciones de salud. Es un diario y una agenda |
@@ -173,7 +175,16 @@ Textos de la ficha: `listings/<idioma>/`. Notas de versión: `whatsnew/`. Gráfi
 | ¿Recoges datos de esta app? | Sí |
 | Compras > Historial de compras | Recogido. Finalidad: funcionalidad de la app. **No** vinculado a la identidad. **No** usado para rastreo |
 | Identificadores > ID de usuario | Recogido. Funcionalidad de la app. No vinculado. No rastreo |
+| Ubicación > Ubicación aproximada | Publicidad de terceros y análisis. No vinculado. No rastreo |
+| Identificadores > ID del dispositivo | Publicidad de terceros y análisis. No vinculado. No rastreo |
+| Datos de uso > Interacción con el producto | Análisis y publicidad de terceros. No vinculado. No rastreo |
+| Datos de uso > Datos de publicidad | Publicidad de terceros y análisis. No vinculado. No rastreo |
+| Diagnóstico > Datos de fallos | Funcionalidad, análisis y publicidad de terceros. No vinculado. No rastreo |
+| Diagnóstico > Datos de rendimiento | Análisis y publicidad de terceros. No vinculado. No rastreo |
 | El resto de tipos | No recogidos |
+
+Las filas de AdMob se publican en App Store Connect al enviar la 1.1.0, no antes: la etiqueta es de la app entera. En
+Play, *Seguridad de los datos* lleva lo mismo, recogido y compartido, con el ID de publicidad.
 
 Es exactamente lo que dice `PrivacyInfo.xcprivacy` (`docs/tecnico.md` 8.3). Si el informe de
 privacidad de Xcode sobre el primer archivo añade algo, se añade en los dos sitios.
@@ -191,12 +202,12 @@ URL de la política: `https://bullet.baltajmn.dev/`.
 |---|---|
 | Categoría principal | **Estilo de vida** |
 | Categoría secundaria | Productividad |
-| Clasificación por edad | Cuestionario de 2025: **ninguno** en todos los contenidos; **no** en contenido generado por usuarios, mensajería, publicidad, acceso web sin restricciones, temas médicos o de bienestar, concursos y apuestas. Resultado esperado **4+** |
+| Clasificación por edad | Cuestionario de 2025: **ninguno** en todos los contenidos; **no** en contenido generado por usuarios, mensajería, acceso web sin restricciones, temas médicos o de bienestar, concursos y apuestas. **Sí** en publicidad (desde la 1.1.0). Resultado esperado **4+** |
 | Derechos de contenido | No contiene ni accede a contenido de terceros |
 | Cumplimiento de exportación | No pregunta: `ITSAppUsesNonExemptEncryption = false` en el `Info.plist`. La única criptografía es el HTTPS del sistema |
 | Copyright | `2026 Baltasar Jiménez` |
 | URL de soporte | `https://bullet.baltajmn.dev/` (lleva el correo de contacto) |
-| URL de marketing | Vacía |
+| URL de marketing | `https://bullet.baltajmn.dev/` (AdMob busca ahí `app-ads.txt`; desde la 1.1.0) |
 | Inicio de sesión para la revisión | No hace falta: la app no tiene cuentas |
 | Publicación | Manual, para salir el mismo día que Play |
 
@@ -233,13 +244,14 @@ Not needed: Bobbin has no accounts and no sign-in.
 5. External services
 - Apple In-App Purchase and RevenueCat (revenuecat.com), to validate the purchase. RevenueCat receives the purchase and an anonymous app user ID.
 - Optional sync (Pro) writes one file to the user's own iCloud Drive container; we have no access to it.
-No analytics, no ads, no AI services, no server of ours. The journal leaves the device only in that iCloud Drive file and in exports the user makes.
+- Google AdMob, new in 1.1.0: free users see one small banner above the tab bar, starting on the eighth day after installing, so a fresh install shows none. Consent form (Google UMP) where the law requires it. The app does not track and does not ask for App Tracking Transparency; no advertising identifier is used. TestFlight and App Review builds use Google test ads. Pro removes the banner, and people who already used Bobbin before 1.1.0 never see it.
+No AI services, no server of ours. The journal is never sent to RevenueCat or Google; it leaves the device only in that iCloud Drive file and in exports the user makes.
 
 6. Regions and other
 Same everywhere; all countries but mainland China; 17 languages. No regulated industry, no third-party content, and nothing a user writes is shown to anyone else.
 
 7. In-App Purchase
-Bobbin Pro is a one-time non-consumable purchase (bullet_pro, 4.99 EUR); there is no subscription. It unlocks seven more covers, three papers, trackers past the first, the month widget and the lock screen widget, the notebook as a PDF book, "Note in Bobbin" in Siri and Shortcuts, iCloud Drive sync and the year summary. The whole method, export and import, sharing, the reminder, the lock and the Today widget are free. Pro opens from Settings > Bobbin Pro, from choosing a Pro cover or paper, from creating a second tracker, from a Pro widget, from a "See Pro" card on Today, from receiving a list beyond the free limit and from the Pro rows in Settings. Restore purchase is in Settings and in the purchase dialog. The dialog shows the price on its buy button (Retry appears if the store does not answer) and links to the Terms of Use (Apple's standard EULA) and the privacy policy.
+Bobbin Pro is a one-time non-consumable purchase (bullet_pro); there is no subscription. It unlocks seven more covers, three papers, trackers past the first, the month widget and the lock screen widget, the notebook as a PDF book, "Note in Bobbin" in Siri and Shortcuts, iCloud Drive sync and the year summary, and removes the ad banner. The whole method, export and import, sharing, the reminder, the lock and the Today widget are free. Pro opens once when the first-run guide ends (Not now closes it), from Settings > Bobbin Pro, from "Remove ads" above the banner, from choosing a Pro cover or paper, from creating a second tracker, from a Pro widget, from a "See Pro" card on Today, from receiving a list beyond the free limit and from the Pro rows in Settings. Restore purchase is in Settings and in the purchase dialog. The dialog shows the price on its buy button (Retry appears if the store does not answer) and links to the Terms of Use (Apple's standard EULA) and the privacy policy.
 ```
 
 Datos de contacto de la revisión: los mismos de las hermanas, copiados de su ficha en App Store
@@ -264,7 +276,7 @@ Adults and teenagers from 13 up who keep, or want to keep, a bullet journal: peo
 **Describe cómo aporta valor**
 
 ```
-Planner apps move unfinished tasks by themselves and bury the method. Bobbin keeps the paper method: three bullets, five task states, and a monthly review that migrates one task at a time. The whole method, search, export, the lock and the reminder are free. No account, no ads, no analytics.
+Planner apps move unfinished tasks by themselves and bury the method. Bobbin keeps the paper method: three bullets, five task states, and a monthly review that migrates one task at a time. The whole method, search, export, the lock and the reminder are free, and there is no account.
 ```
 
 **Descargas esperadas el primer año**: entre 0 y 10.000.

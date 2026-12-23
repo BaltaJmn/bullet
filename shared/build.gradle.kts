@@ -74,6 +74,8 @@ kotlin {
             implementation(libs.glance.appwidget)
             implementation(libs.androidx.biometric)
             implementation(libs.play.review)
+            implementation(libs.play.services.ads)
+            implementation(libs.user.messaging.platform)
             implementation(libs.androidx.fragment)
             implementation(libs.compose.uiToolingPreview)
             implementation(libs.compose.uiTooling)

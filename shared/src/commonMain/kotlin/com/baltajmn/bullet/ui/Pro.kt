@@ -27,6 +27,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
+import com.baltajmn.bullet.ads.Ads
 import com.baltajmn.bullet.billing.Billing
 import com.baltajmn.bullet.billing.PurchaseOutcome
 import com.baltajmn.bullet.data.AppInfo
@@ -43,17 +44,28 @@ import kotlinx.coroutines.launch
 
 /**
  * The only paywall (docs/pantallas.md 15.1, docs/tecnico.md 6.16): opened by a real limit, the Settings
- * row or `bobbin://pro`, never at start-up nor after some number of uses. It is a dialog over whatever
+ * row, `bobbin://pro`, and once on a new install when the guide ends; never after some number of uses. It is a dialog over whatever
  * opened it, not a screen of the stack, so closing it leaves that screen exactly as it was.
  */
 object Paywall {
     var open by mutableStateOf(false)
         private set
     private var onPro: (() -> Unit)? = null
+    private var onClosed: (() -> Unit)? = null
 
-    /** [onPro] is the limit that opened it, carried out once the purchase goes through. */
-    fun show(onPro: () -> Unit = {}) {
+    /** The door it was opened by: "ads" puts the ads first. */
+    var from = ""
+        private set
+
+    /**
+     * [from] is a short fixed id of the door, for [Billing.paywallSeen]. [onPro] is the limit that opened it,
+     * carried out once the purchase goes through; [onClosed] runs when it closes, bought or not.
+     */
+    fun show(from: String, onClosed: () -> Unit = {}, onPro: () -> Unit = {}) {
+        this.from = from
         this.onPro = onPro
+        this.onClosed = onClosed
+        Billing.paywallSeen(from)
         open = true
         Offers.proTouched()
     }
@@ -61,14 +73,17 @@ object Paywall {
     internal fun close(bought: Boolean) {
         open = false
         val then = onPro
+        val closed = onClosed
         onPro = null
+        onClosed = null
         if (bought) then?.invoke()
+        closed?.invoke()
     }
 }
 
 /** Runs [action] with Pro, or opens the paywall and runs it once bought (docs/tecnico.md 6.16). */
-fun proOr(action: () -> Unit) {
-    if (BobbinRepository.isPro) action() else Paywall.show(action)
+fun proOr(from: String, action: () -> Unit) {
+    if (BobbinRepository.isPro) action() else Paywall.show(from, onPro = action)
 }
 
 @Composable
@@ -105,8 +120,10 @@ fun ProDialog() {
         text = {
             Column(Modifier.verticalScroll(rememberScrollState())) {
                 // Six reasons at most; the rest wait behind one row so the buy button below stays in view.
-                val reasons = listOfNotNull(S.proBook, S.proTrackers, S.proMonthWidget, S.proSync, S.proCapture(onIos), S.proCovers) to
-                    listOfNotNull(S.proPapers, S.proLockWidget.takeIf { onIos }, S.proWriteOutside.takeIf { !onIos }, S.proYearSummary)
+                val noAds = if (Ads.proRemovesThem) listOf(S.proNoAds) else emptyList()
+                val reasons = (noAds.takeIf { Paywall.from == "ads" }.orEmpty() + listOf(S.proBook, S.proTrackers, S.proMonthWidget, S.proSync, S.proCovers) +
+                    noAds.takeIf { Paywall.from != "ads" }.orEmpty()) to
+                    listOfNotNull(S.proCapture(onIos), S.proPapers, S.proLockWidget.takeIf { onIos }, S.proWriteOutside.takeIf { !onIos }, S.proYearSummary)
                 (if (more) reasons.first + reasons.second else reasons.first).forEach { line ->
                     Row(Modifier.heightIn(min = 32.dp), verticalAlignment = Alignment.CenterVertically) {
                         BulletGlyph(Bullet.NOTE, TaskStatus.OPEN)
@@ -132,7 +149,8 @@ fun ProDialog() {
             Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.End, verticalArrangement = Arrangement.spacedBy(0.dp)) {
                 val target = pack
                 if (target != null && price != null) {
-                    DialogAction(if (busy) S.working else S.buy(price), enabled = !busy) {
+                    PrimaryButton(if (busy) S.working else S.buy(price), block = true, onClick = buy@{
+                        if (busy) return@buy
                         busy = true
                         note = null
                         scope.launch {
@@ -147,7 +165,7 @@ fun ProDialog() {
                                 }
                             }
                         }
-                    }
+                    })
                 } else if (!loading) {
                     // No price: the sentence above says why, and this asks the store again instead of leaving no button at all.
                     DialogAction(if (retrying) S.working else S.retry, enabled = !busy && !retrying) {

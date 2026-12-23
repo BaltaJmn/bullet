@@ -132,7 +132,7 @@ fun askReviewIfDue(goodMoment: Boolean, today: LocalDate, overlayOpen: Boolean) 
         lastAskVersion = runCatching { Prefs.string(PREF_REVIEW_VERSION) }.getOrNull(),
         version = version,
         lastProTouchMs = storedMs(PREF_PRO_TOUCH_MS),
-        proShownToday = Offers.proShownThisSession || storedDay(PREF_PRO_SEEN_DAY) == today,
+        proShownToday = Offers.proShownThisSession || storedDay(PREF_PRO_SEEN_DAY) == today || storedDay(PREF_ADS_DAY) == today,
         overlayOpen = overlayOpen || Sync.conflict != null,
         recentError = BobbinRepository.saveFailed || BobbinRepository.corrupt || Offers.errorNow(now),
         quiet = Offers.quiet,
@@ -231,7 +231,7 @@ fun bookCardDue(isPro: Boolean, today: LocalDate, journal: Journal, nowMs: Long 
     val ask = storedDay(PREF_REVIEW_ASK_DAY)
     // A card on screen stays until answered, except on a day the rating was asked for.
     Offers.sessionCard?.let { return@runCatching it.takeIf { ask != today } }
-    if (Offers.quiet || Offers.proShownThisSession) return@runCatching null
+    if (Offers.quiet || Offers.proShownThisSession || storedDay(PREF_ADS_DAY) == today) return@runCatching null
     val done = Prefs.bool(PREF_BOOK_CARD_DONE)
     val shown = storedDay(PREF_BOOK_CARD_DAY)
     if (shouldShowBookCard(isPro, done, storedDay(PREF_FIRST_MONTH_DAY), ask, shown, today)) return@runCatching BookCardKind.MONTH

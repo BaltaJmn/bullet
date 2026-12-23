@@ -166,7 +166,7 @@ fun IndexScreen(
                 }
             } else {
                 AddRow(S.newTracker, pro = locked) {
-                    if (locked) Paywall.show { adding = CollectionKind.TRACKER } else adding = CollectionKind.TRACKER
+                    if (locked) Paywall.show("tracker") { adding = CollectionKind.TRACKER } else adding = CollectionKind.TRACKER
                 }
             }
         }
@@ -174,7 +174,7 @@ fun IndexScreen(
         // The book, as the last row after the ones that create (docs/pantallas.md 23.6).
         if (FilePicker.available && all.isNotEmpty()) {
             Column(Modifier.padding(start = HEAD_START, end = 12.dp, top = 16.dp)) {
-                AddRow(S.bookAction, glyph = Glyph.BOOK, pro = !BobbinRepository.isPro) { proOr { makingBook = true } }
+                AddRow(S.bookAction, glyph = Glyph.BOOK, pro = !BobbinRepository.isPro) { proOr("book") { makingBook = true } }
             }
         }
 

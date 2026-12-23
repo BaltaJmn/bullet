@@ -30,9 +30,13 @@ struct iOSApp: App {
     @Environment(\.scenePhase) private var scenePhase
     @Environment(\.colorScheme) private var colorScheme
 
+    /// AdMob (Ads.swift): shared calls back in here.
+    private let ads = Ads()
+
     init() {
         // WidgetCenter is Swift's; Kotlin writes widget.json and asks through here.
         BobbinBridge.shared.reloadWidgets = { WidgetCenter.shared.reloadAllTimelines() }
+        IosAds.shared.plug(bridge: ads, forced: Ads.forced)
     }
 
     var body: some Scene {

@@ -36,6 +36,7 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalFocusManager
+import androidx.compose.ui.platform.LocalWindowInfo
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
@@ -56,6 +57,8 @@ import com.baltajmn.bullet.data.RATING_WAIT_MS
 import com.baltajmn.bullet.data.askReviewIfDue
 import com.baltajmn.bullet.data.noteFirstLaunch
 import com.baltajmn.bullet.data.Prefs
+import com.baltajmn.bullet.ads.AdTray
+import com.baltajmn.bullet.ads.Ads
 import com.baltajmn.bullet.data.Reminders
 import com.baltajmn.bullet.data.Route
 import com.baltajmn.bullet.data.syncWidgets
@@ -121,6 +124,7 @@ import com.baltajmn.bullet.ui.theme.coverSoft
 import com.baltajmn.bullet.ui.theme.page
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withTimeoutOrNull
 import kotlin.time.Duration
 import kotlin.time.Duration.Companion.minutes
 import kotlin.time.Duration.Companion.seconds
@@ -140,6 +144,11 @@ private val TABS = listOf(Screen.TODAY, Screen.MONTH, Screen.FUTURE, Screen.INDE
 /** A minute in the background. Short enough to protect, long enough to answer the door (docs/tecnico.md 6.15). */
 val RELOCK_AFTER = 60.seconds
 
+/** How long the end of the guide waits for the price before it gives up on showing Pro. */
+private val WELCOME_WAIT = 2.seconds
+
+private val AD_MIN_HEIGHT = 600.dp
+
 /** Whether coming back after [away] asks again. Stepping out to the permission dialog or a share sheet does not. */
 fun relocks(lockOn: Boolean, away: Duration?): Boolean = lockOn && away != null && away >= RELOCK_AFTER
 
@@ -150,6 +159,7 @@ fun App() {
         noteFirstLaunch()
         Offers.begin()
         BobbinRepository.ensureLoaded()
+        Ads.decide()
         Billing.configure()
         Sync.start()
     }
@@ -209,11 +219,23 @@ fun App() {
         Sync.later()
     }
     // A purchase or a refund on another device (docs/tecnico.md 6.16). A failure keeps the known Pro.
-    LaunchedEffect(proCheck) { Billing.refresh() }
+    LaunchedEffect(proCheck) {
+        Billing.refresh()
+        Ads.refreshSwitch()
+    }
     // The day the reminder offer was shown on (docs/pantallas.md 6.3): it goes with the answer, with
     // the day, or with the process, and `reminderOffered` makes sure it never comes back.
     var reminderOfferOn by remember { mutableStateOf<LocalDate?>(null) }
     var focusToday by remember { mutableStateOf(0) }
+    // Once per new install, when the guide ends: whoever buys does it in the first minutes, and until now had to
+    // go looking for it. Only with a price at hand; a store that is slow or away leaves Hoy with its keyboard.
+    var welcome by remember { mutableStateOf(false) }
+    LaunchedEffect(welcome) {
+        if (!welcome) return@LaunchedEffect
+        val pack = withTimeoutOrNull(WELCOME_WAIT) { Billing.proPackage() }
+        welcome = false
+        if (pack != null && !Paywall.open) Paywall.show("welcome", onClosed = { focusToday++ }) else focusToday++
+    }
 
     var tab by remember { mutableStateOf(Screen.TODAY) }
     // At most one screen open above the tab bar (docs/pantallas.md 3): each one owns its own
@@ -298,7 +320,7 @@ fun App() {
                 closeOverlay()
                 tab = Screen.TODAY
                 viewedDay = now
-                Paywall.show()
+                Paywall.show("link")
             }
             "receive" -> when (val read = readPacket(link.payload.orEmpty())) {
                 is PacketRead.Ok -> receiving = read.packet
@@ -400,7 +422,7 @@ fun App() {
                             onReminderOffer = { reminderOfferOn = it },
                             focusSignal = focusToday,
                             // Under the guide the keyboard would come up behind it.
-                            autoFocus = overlay != Screen.GUIDE,
+                            autoFocus = overlay != Screen.GUIDE && !welcome && !(Paywall.open && Paywall.from == "welcome"),
                             weekMode = weekMode,
                             onWeekModeChange = { weekMode = it },
                             viewedWeek = viewedWeek,
@@ -440,7 +462,12 @@ fun App() {
                     }
                 }
                 // The composer takes the bottom while writing (docs/pantallas.md 5.1).
-                if (WindowInsets.ime.getBottom(LocalDensity.current) == 0) TabBar(active = tab, onSelect = { tab = it })
+                if (!imeUp) {
+                    // On a phone lying down the strip would take half the page.
+                    val tall = with(LocalDensity.current) { LocalWindowInfo.current.containerSize.height.toDp() } >= AD_MIN_HEIGHT
+                    if (tall) AdTray(calm)
+                    TabBar(active = tab, onSelect = { tab = it })
+                }
             }
 
             val dismiss = { closeOverlay() }
@@ -456,7 +483,7 @@ fun App() {
                         onClose = { reviewNotebook = false; overlay = Screen.SETTINGS },
                     ) {
                         // The year summary as the last step of a new notebook (docs/pantallas.md 23.8).
-                        LinkText(S.yearSummaryRow, { proOr { reviewNotebook = false; reviewYear = true } })
+                        LinkText(S.yearSummaryRow, { proOr("year_notebook") { reviewNotebook = false; reviewYear = true } })
                     }
                     screen == Screen.REVIEW && reviewYear -> YearSummaryScreen(today = today, onClose = { reviewYear = false; overlay = Screen.SETTINGS })
                     screen == Screen.REVIEW && sibling != null -> SiblingReviewScreen(sibling, today, onClose = { reviewSibling = null; overlay = Screen.SETTINGS })
@@ -472,13 +499,14 @@ fun App() {
                         onKey = { overlay = Screen.KEY },
                         onGuide = { overlay = Screen.GUIDE },
                         onNotebook = { reviewNotebook = true; overlay = Screen.REVIEW },
-                        onYearSummary = { proOr { reviewYear = true; overlay = Screen.REVIEW } },
+                        onYearSummary = { proOr("year") { reviewYear = true; overlay = Screen.REVIEW } },
                         onSibling = { reviewSibling = it; overlay = Screen.REVIEW },
                         onList = { receiving = it },
                     )
                     screen == Screen.GUIDE -> GuideScreen(today) {
+                        val firstTime = runCatching { !Prefs.bool(PREF_GUIDE_SEEN) }.getOrDefault(false)
                         showToday()
-                        focusToday++
+                        if (firstTime && !BobbinRepository.isPro) welcome = true else focusToday++
                     }
                     screen == Screen.SEARCH -> SearchScreen(
                         today = today,

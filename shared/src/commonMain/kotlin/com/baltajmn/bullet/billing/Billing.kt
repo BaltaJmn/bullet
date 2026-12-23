@@ -8,6 +8,7 @@ import com.revenuecat.purchases.kmp.ktx.awaitCustomerInfo
 import com.revenuecat.purchases.kmp.ktx.awaitOfferings
 import com.revenuecat.purchases.kmp.ktx.awaitPurchase
 import com.revenuecat.purchases.kmp.ktx.awaitRestore
+import com.revenuecat.purchases.kmp.models.CustomPaywallImpressionParams
 import com.revenuecat.purchases.kmp.models.Package
 import com.revenuecat.purchases.kmp.models.PurchasesTransactionException
 
@@ -45,6 +46,15 @@ object Billing {
         if (!configured) return
         runCatching { Purchases.sharedInstance.awaitCustomerInfo() }
             .onSuccess { BobbinRepository.updatePro(it.entitlements[ENTITLEMENT]?.isActive == true) }
+    }
+
+    /** Which door opened the paywall, a short fixed id and nothing from the diary: without it nobody knows what sells. */
+    fun paywallSeen(from: String) {
+        if (!configured) return
+        runCatching {
+            Purchases.sharedInstance.setAttributes(mapOf("pro_last_origin" to from))
+            Purchases.sharedInstance.trackCustomPaywallImpression(CustomPaywallImpressionParams(paywallId = from))
+        }
     }
 
     /** What to sell, or null while offline or before the dashboard is filled in. */

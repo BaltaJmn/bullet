@@ -53,8 +53,8 @@ día que se abre la siguiente sesión.
 
 ## Contratos que no se rompen
 
-- **El diario no sale del teléfono.** Ni analítica, ni informes de fallos, ni servidor, ni red salvo
-  RevenueCat. Cualquier cambio a eso toca en el mismo commit `store/privacy/index.html`,
+- **El diario no sale del teléfono.** Ni informes de fallos, ni servidor, ni red salvo RevenueCat y, en la
+  versión gratis, el banner de AdMob (`docs/tecnico.md` 6.20). La ficha nunca dice "sin anuncios" ni "sin analítica". Cualquier cambio a eso toca en el mismo commit `store/privacy/index.html`,
   `store/formularios.md` y `PrivacyInfo.xcprivacy`.
 - **La migración es una decisión por tarea.** No existe `migrateAll` ni ninguna función de
   `model/Migration.kt` que acepte una lista. Migrar, programar y descartar nunca borran ni reescriben

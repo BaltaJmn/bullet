@@ -64,3 +64,9 @@ const val PREF_OFFERS_INIT = "offersInit"
 
 /** ISO day (logical) a Pro surface was last shown: the rating never shares it. */
 const val PREF_PRO_SEEN_DAY = "proSeenDay"
+
+/** Whether this install is free of ads for good ("true"/"false"), decided on the first launch of the version with ads (docs/tecnico.md 6.20). */
+const val PREF_ADS_EXEMPT = "adsExempt"
+
+/** The day the ad consent was first asked for: no Pro card and no rating that day. */
+const val PREF_ADS_DAY = "adsDay"

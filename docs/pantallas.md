@@ -969,8 +969,8 @@ texto en `Body`, botones de texto en `primary`. Ningún botón destructivo en ro
 
 ### 15.1 `ProDialog`
 
-(`ui/Pro.kt`, #48.) Solo al chocar con un límite de `docs/tecnico.md` 6.16 o desde la fila de
-Ajustes. Nunca al arrancar ni tras un número de usos.
+(`ui/Pro.kt`, #48.) Al chocar con un límite de `docs/tecnico.md` 6.16, desde la fila de Ajustes,
+desde "Quitar anuncios" y una vez por instalación nueva al acabar la guía (6.20). Nunca tras un número de usos.
 
 ```
 Bobbin Pro
@@ -998,7 +998,8 @@ Condiciones de uso            Política de privacidad
   `proCapture` (Anotar desde Ajustes rápidos en Android; desde Siri y Atajos en iOS); v1.2 `proSync` y
   `proYearSummary`.
 - Debajo, en `Secondary`, `proFree` (El método entero es gratis, y lo seguirá siendo.).
-- Botones apilados a la derecha, uno por fila: `buy(precio)` (Comprar por 4,99 EUR) con el precio que
+- Botones apilados, uno por fila: `buy(precio)` (Comprar por 4,99 EUR) es el botón lleno a todo el ancho
+  (`PrimaryButton`), los demás son texto a la derecha para que comprar no pese lo mismo que cerrar. Lleva el precio que
   devuelve la tienda, nunca uno escrito en el código; `restore` (Restaurar), siempre, también con Pro;
   `notNow` (Ahora no).
 - Bajo el texto, una fila con dos enlaces, `termsRow` (Condiciones de uso) y `privacyRow` (Política de privacidad); si no caben en una línea, el

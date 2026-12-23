@@ -140,7 +140,7 @@ decidir.** Copiar el texto al migrar es legítimo; migrar sin que el usuario dec
    fusión silenciosa (#69).
 3. **Suscripción obligatoria y facturación agresiva** (TickTick, Notion, Reflectly). Compra única y
    reparto gratis/Pro generoso (#2); paywall solo al chocar con un límite (#48); "compra única, sin
-   cuenta, sin anuncios" en la primera frase de la ficha (#57).
+   cuenta" en la primera frase de la ficha (#57).
 4. **Datos atrapados** (Daylio, Diaro). Exportar a JSON y a Markdown legible con los símbolos del
    método, gratis desde el primer día (#44); importar (#45); libro en PDF (#68).
 5. **Apps que traicionan el método** (Companion, apps sobrecargadas). Modelo de migración sin traspaso
@@ -155,7 +155,7 @@ decidir.** Copiar el texto al migrar es legítimo; migrar sin que el usuario dec
 7. **Lentitud y onboarding eterno** (Notion). Campo enfocado al arrancar (#21); una guía de cuatro
    pasos que no pide nada y se salta con un toque, clave de símbolos opcional (#31); nada obligatorio
    en Ajustes (#32); rendimiento medido con miles de entradas (#55).
-8. **Publicidad en el plan gratis** (Daylio, May). Sin anuncios en ningún plan (#2), declarado en los
+8. **Publicidad en el plan gratis** (Daylio, May). Un solo banner, desde el octavo día y nunca a pantalla completa (§7, regla 5), declarado en los
    formularios (#59).
 9. **Android olvidado** (la oficial, NotePlan, Tiimo, Hejour, Jott). Android desde la v1.0, con el
    mismo cuidado que iOS, y doble página en tableta y plegable (#80).
@@ -176,7 +176,7 @@ categoría) lo atacan #1 y #57 ("Bullet Journal" en el nombre de tienda y catego
 1. **El método entero, gratis.** Lo que la app oficial describe, Bobbin lo hace.
 2. **La migración es tuya.** Nada se mueve solo: ni ayer a hoy, ni un mes al siguiente, ni el Future
    Log al mes que llega.
-3. **Compra única, sin cuenta, sin anuncios.** En una categoría donde un año de suscripción cuesta más
+3. **Compra única, sin cuenta.** En una categoría donde un año de suscripción cuesta más
    que toda la app.
 4. **Android e iOS con el mismo cuidado.** La oficial y buena parte del nicho no están en las dos.
 5. **Escribir cuesta cero toques extra**: la app abre en Hoy con el teclado arriba (la primera vez,
@@ -499,7 +499,7 @@ Material 3 Expressive (ver abajo).
 ### Explícitamente fuera de alcance
 
 Cuentas de usuario, redes sociales con servidor (perfiles, seguidores, feed), IA generativa, audio o
-vídeo, anuncios, analítica e informes de fallos. Cada uno añade coste recurrente, permiso invasivo o
+vídeo, analítica del diario e informes de fallos. (Los anuncios estaban aquí hasta el 22-12-2026: §7, regla 5.) Cada uno añade coste recurrente, permiso invasivo o
 red, y ninguno hace el método más fiel. Y cualquier plataforma que no sea Android o iOS. Lo social que
 sí entra es enviar: lo que el usuario elige, a quien elige y por el canal que elige, sin que pase por
 nosotros (§6, #75).
@@ -520,8 +520,9 @@ forma de fallo tres meses después.
 2. **Ninguna pantalla exige configurar nada antes de escribir.** La app abre en Hoy con el campo
    enfocado y el teclado arriba; todo ajuste tiene valor por defecto; los estados vacíos invitan a
    escribir, nunca a abrir Ajustes (#21, #31, #32).
-3. **Nada sale del teléfono salvo lo de RevenueCat.** Sin cuenta, sin servidor, sin analítica, sin
-   informes de fallos. La única conexión es la de la compra, y la sincronización de v1.2 va a la nube
+3. **Nada del diario sale del teléfono.** Sin cuenta, sin servidor, sin informes de fallos. Las conexiones
+   son la de la compra (RevenueCat, con la puerta que abrió el muro) y, en la versión gratis, la del banner
+   de AdMob (`docs/tecnico.md` 6.20), y la sincronización de v1.2 va a la nube
    del propio usuario (#59, #69). Lo que el usuario envía en v1.3 (una imagen, un texto, una lista como
    fichero) sale por la hoja de compartir del sistema, cuando él lo pide y por el canal que él elige: la
    app no se conecta a nada para eso (#75).
@@ -806,8 +807,8 @@ El mercado ya trata "sin suscripción" como argumento de venta (Things 3, las op
 de BujoFlow y Diarium).
 
 **Decisión: una compra única no consumible como único producto de pago.** Producto `bullet_pro` en
-RevenueCat, entitlement `pro`, las dos tiendas de una vez. **Sin suscripción, sin consumibles y sin
-anuncios, en ningún plan y en ninguna versión.**
+RevenueCat, entitlement `pro`, las dos tiendas de una vez. **Sin suscripción y sin consumibles.**
+**Decisión del autor, 22-12-2026:** la versión gratis lleva un banner de AdMob y Pro lo quita (regla 5).
 
 ### El eje del paywall
 
@@ -958,7 +959,9 @@ Small Business Program en Apple y el primer millón en Google.
 4. **El estado de compra nunca bloquea contenido.** Se guarda en local el último derecho conocido tras
    cada consulta a RevenueCat; sin red o con el servicio caído, se conserva. Ninguna pantalla espera a
    RevenueCat para pintarse. Y borrar el diario desde Ajustes no borra el derecho Pro (#33).
-5. **Nada de anuncios.**
+5. **Un banner en la versión gratis, y nada más** (decisión del autor, 22-12-2026; antes, "nada de anuncios"). Desde el
+   octavo día, nunca a quien ya usaba Bobbin, sin pedir rastreo, y Pro lo quita (`docs/tecnico.md` 6.20).
+   Ningún intersticial: taparía lo que alguien está escribiendo.
 6. **RevenueCat KMP**, un producto no consumible, las dos tiendas de una vez (#47).
 7. **Small Business Program de Apple solicitado antes de subir la primera build a revisión**: 15 % en
    vez de 30 %. Si la cuenta no está inscrita cuando llegan las primeras ventas, esas se cobran al
@@ -1108,7 +1111,7 @@ Palabras clave:
 Los textos definitivos de las dos fichas, en los diecisiete idiomas, van en `store/listings/` (Play) y
 `store/app-store/` (App Store), con sus topes comprobados (#57). Las reglas que no cambian por idioma:
 
-- La **primera frase** de la descripción dice compra única, sin cuenta y sin anuncios.
+- La **primera frase** de la descripción dice compra única y sin cuenta. Nunca "sin anuncios" ni "sin analítica".
 - El ángulo es el método: rapid logging real, migración a mano, nada se mueve solo. **Ni una promesa
   de salud mental ni de productividad milagrosa**: convierte la app en producto de bienestar a ojos
   de la revisión y no mueve la conversión.
@@ -1128,12 +1131,12 @@ de que el código esté listo. Las respuestas completas van en `store/formulario
 |---|---|
 | **Trader status del DSA** | Obligatorio en la UE desde el 17/02/2025. Apple retira las apps que no lo declaran y publica la dirección del trader en la ficha. Si la cuenta ya lo declaró por una hermana, se hereda (#7) |
 | **Manifiesto de privacidad de iOS** | `PrivacyInfo.xcprivacy` desde el primer archivo: sin seguimiento, los tipos de datos de RevenueCat y las razones de API de motivo obligatorio que usen nuestro código y los runtimes de Kotlin y Compose. RevenueCat trae el suyo. Se parte del de Purl. Sin manifiesto, rechazo automático `ITMS-91053` / `ITMS-91061` en la primera subida |
-| **App Privacy y Data Safety** | Con RevenueCat dentro se declaran historial de compras e identificadores: obligatorio, no compartido, sin seguimiento. **El texto del diario no sale del dispositivo**, y eso se dice en los dos formularios y en la política. Sin anuncios en ningún plan, declarado (#59) |
+| **App Privacy y Data Safety** | Con RevenueCat dentro se declaran historial de compras e identificadores: obligatorio, no compartido, sin seguimiento. **El texto del diario no sale del dispositivo**, y eso se dice en los dos formularios y en la política. Con el banner (22-12-2026) se declaran también los datos de AdMob (`store/formularios.md`) |
 | **Clasificación por edad** | Cuestionario de Apple con franjas 4+, 9+, 13+, 16+ y 18+: todo "no", resultado esperado 4+. El usuario escribe lo que quiere pero no lo comparte con nadie: no es contenido generado por usuarios a efectos de moderación. IARC: la clasificación más baja de cada sistema. En Play, público objetivo a partir de 13 para no entrar en la política de Familias |
 | **Copia automática del sistema** | Android: Auto Backup sube hasta 25 MB por app al Drive del usuario; el diario es texto y cabe de sobra. `journal.json` entra; `widget.json` y la cuarentena, no. La nube se configura con `disableIfNoEncryptionCapabilities="true"`: solo sube si va cifrada de extremo a extremo, que en Android 9+ exige bloqueo de pantalla. Por debajo de Android 12, `fullBackupContent` con `requireFlags="clientSideEncryption"`. iOS: la copia de iCloud del dispositivo incluye Application Support. Se comprueba reinstalando en dispositivo real antes de prometerlo en la ficha (#46) |
 | **Data Safety y la copia del sistema** | Google no declara lo que va cifrado de extremo a extremo y solo pueden leer emisor y receptor. Con la nube solo cifrada, la copia del sistema entra en esa excepción. **Es una inferencia sobre la definición**, porque la ayuda de Play no menciona la copia del sistema: se deja escrita en `store/` con su fuente y se revisa si Google publica algo concreto |
 | **Prueba cerrada de Google** | 12 probadores durante 14 días continuos, **por app**, más hasta 7 días de revisión del acceso a producción. Si el número baja de 12 hay que recuperarlo y volver a sostenerlo. Es el camino crítico del calendario, y por eso arranca con el andamiaje vacío (#10), no al final. Primero los probadores de Quilt y Purl. El intercambio recíproco entre desarrolladores arrastra el riesgo de asociación de cuentas que documenta `HabitTracker/store/testers.md` |
-| **La corrección de honestidad** | Con RevenueCat dentro, "sin red" no es cierto. El mensaje es "sin cuenta y sin analítica; la única conexión que hace la app es la de la compra" |
+| **La corrección de honestidad** | Con RevenueCat dentro, "sin red" no es cierto. El mensaje es "sin cuenta, y el diario no sale de tu teléfono" |
 | **Cumplimiento de exportación** | `ITSAppUsesNonExemptEncryption = NO`: la única criptografía es el HTTPS del sistema que usa RevenueCat |
 | **Permisos** | Notificaciones, solo cuando el usuario enciende el recordatorio. Biometría con `NSFaceIDUsageDescription` en iOS. Ninguna alarma exacta, ni ubicación, ni contactos, ni fotos |
 | **iPad** | La app es universal como sus hermanas, así que App Store exige capturas de iPad además de las de iPhone (#58) |

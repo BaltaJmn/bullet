@@ -50,6 +50,9 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import com.baltajmn.bullet.model.Journal
+import com.baltajmn.bullet.ads.Ads
+import com.baltajmn.bullet.ads.REPORT_AD_URL
+import com.baltajmn.bullet.ads.rememberAdPrivacyOptions
 import com.baltajmn.bullet.billing.Billing
 import com.baltajmn.bullet.data.readBackup
 import com.baltajmn.bullet.data.merge
@@ -266,7 +269,7 @@ fun SettingsScreen(
             SettingsRow(title = S.newNotebookRow, subtitle = S.newNotebookSub, onClick = onNotebook)
             SettingsRow(title = S.yearSummaryRow, subtitle = S.yearSummarySub, onClick = onYearSummary, trailing = { if (!BobbinRepository.isPro) ProChip() })
             if (FilePicker.available) {
-                SettingsRow(title = S.bookRow, subtitle = S.bookSub, onClick = { proOr { makingBook = true } }, trailing = { if (!BobbinRepository.isPro) ProChip() })
+                SettingsRow(title = S.bookRow, subtitle = S.bookSub, onClick = { proOr("book_settings") { makingBook = true } }, trailing = { if (!BobbinRepository.isPro) ProChip() })
             }
 
             if (FilePicker.available) {
@@ -314,11 +317,11 @@ fun SettingsScreen(
                 SettingsRow(
                     title = S.syncRow,
                     subtitle = syncSubtitle(),
-                    onClick = { if (Sync.on) Sync.turnOff() else proOr(::startSync) },
+                    onClick = { if (Sync.on) Sync.turnOff() else proOr("sync", ::startSync) },
                     trailing = {
                         Switch(
                             checked = Sync.on,
-                            onCheckedChange = { on -> if (on) proOr(::startSync) else Sync.turnOff() },
+                            onCheckedChange = { on -> if (on) proOr("sync", ::startSync) else Sync.turnOff() },
                             colors = switchColors(),
                         )
                     },
@@ -330,7 +333,7 @@ fun SettingsScreen(
             SettingsRow(
                 title = S.proRow,
                 subtitle = if (isPro) S.proOwned else S.proSubtitle,
-                onClick = if (isPro) null else ({ Paywall.show() }),
+                onClick = if (isPro) null else ({ Paywall.show("settings") }),
             )
             // Always, with Pro too: both stores ask for it to be reachable without buying first.
             SettingsRow(
@@ -363,6 +366,11 @@ fun SettingsScreen(
             SettingsSection(S.sectionAbout)
             SettingsRow(title = S.rateRow, subtitle = null, onClick = { AppInfo.open(RATE_URL) })
             SettingsRow(title = S.privacyRow, subtitle = null, onClick = { AppInfo.open(PRIVACY_URL) })
+            if (Ads.on) {
+                val adPrivacy = rememberAdPrivacyOptions()
+                if (Ads.privacyOptions) SettingsRow(title = S.adPrivacyRow, subtitle = null, onClick = adPrivacy)
+                SettingsRow(title = S.reportAdRow, subtitle = null, onClick = { AppInfo.open(REPORT_AD_URL) })
+            }
             SettingsRow(title = S.version(AppInfo.version), subtitle = null, onClick = null)
 
             // On its own at the end, after 2u, in onBackground and never in red (docs/pantallas.md 14).
@@ -580,7 +588,7 @@ private fun NotebookLook(settings: Settings) {
             TextAction(S.useThis) {
                 val c = cover
                 val p = paper
-                Paywall.show { BobbinRepository.settings { it.copy(cover = c.id, paper = p.id) } }
+                Paywall.show("look") { BobbinRepository.settings { it.copy(cover = c.id, paper = p.id) } }
             }
         }
     }

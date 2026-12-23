@@ -282,7 +282,7 @@ internal fun Notices(
             if (early) S.bookCardEarlyTitle else S.bookCardTitle,
             if (early) S.bookCardEarlyBody else S.bookCardBody,
             listOf(
-                S.seePro to { Offers.cardAnswered(); Paywall.show() },
+                S.seePro to { Offers.cardAnswered(); Paywall.show(if (early) "card" else "card_month") },
                 S.notNow to { Offers.cardAnswered() },
             ),
         )

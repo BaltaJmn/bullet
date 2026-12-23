@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
-    <!-- Only for RevenueCat: the one connection the app makes (docs/tecnico.md 8.1). -->
+    <!-- RevenueCat, the ads switch and AdMob (docs/tecnico.md 6.20, 8.1). Never the diary. -->
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
@@ -107,6 +107,11 @@
             </intent-filter>
             <meta-data android:name="android.appwidget.provider" android:resource="@xml/month_widget_info" />
         </receiver>
+
+        <!-- AdMob: el ID de la app. El bloque esta en ads/Ads.android.kt. -->
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="ca-app-pub-1605179202100483~2533574547" />
 
         <!-- La hoja de compartir solo puede leer las paginas por aqui: nada mas sale de la cache. -->
         <provider

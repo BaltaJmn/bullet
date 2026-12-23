@@ -44,12 +44,14 @@ class ProTest {
         assertFalse(Paywall.open)
         assertEquals("pro", parseLink("bobbin://pro")?.screen)
         var bought = false
-        Paywall.show { bought = true }
+        var closed = 0
+        Paywall.show("settings", onClosed = { closed++ }) { bought = true }
         assertTrue(Paywall.open)
         Paywall.close(bought = false)
         assertFalse(Paywall.open)
         // Closing without buying leaves the limit that opened it exactly where it was.
         assertFalse(bought)
+        assertEquals(1, closed)
     }
 
     /** #47: with no answer from the store (no network, no key), the last known Pro stays. */
