@@ -1,2 +1,3 @@
 "CFBundleDisplayName" = "Bobbin";
 "NSFaceIDUsageDescription" = "锁定开启时，用 Face ID 打开你的手账。";
+"NSPhotoLibraryAddUsageDescription" = "仅在你要求时，将你分享的图片保存到照片。";

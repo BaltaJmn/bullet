@@ -1,2 +1,3 @@
 "CFBundleDisplayName" = "Bobbin";
 "NSFaceIDUsageDescription" = "To open your journal with Face ID when the lock is on.";
+"NSPhotoLibraryAddUsageDescription" = "Saves the picture you share to your Photos, only when you ask.";

@@ -1,2 +1,3 @@
 "CFBundleDisplayName" = "Bobbin";
 "NSFaceIDUsageDescription" = "Om je dagboek met Face ID te openen als de vergrendeling aan staat.";
+"NSPhotoLibraryAddUsageDescription" = "Bewaart de afbeelding die je deelt in je foto's, alleen als jij dat vraagt.";

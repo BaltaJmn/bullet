@@ -1,2 +1,3 @@
 "CFBundleDisplayName" = "Bobbin";
 "NSFaceIDUsageDescription" = "लॉक चालू होने पर Face ID से आपका जर्नल खोलने के लिए।";
+"NSPhotoLibraryAddUsageDescription" = "आप जो तस्वीर शेयर करते हैं, उसे सिर्फ़ आपके कहने पर फ़ोटो में सेव करता है।";

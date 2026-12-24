@@ -1,2 +1,3 @@
 "CFBundleDisplayName" = "Bobbin";
 "NSFaceIDUsageDescription" = "ロックがオンのとき、Face IDでジャーナルを開くために使います。";
+"NSPhotoLibraryAddUsageDescription" = "共有する画像を、あなたが選んだときだけ写真に保存します。";

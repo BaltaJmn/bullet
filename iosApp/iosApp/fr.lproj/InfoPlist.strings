@@ -1,2 +1,3 @@
 "CFBundleDisplayName" = "Bobbin";
 "NSFaceIDUsageDescription" = "Pour ouvrir ton journal avec Face ID quand le verrouillage est actif.";
+"NSPhotoLibraryAddUsageDescription" = "Enregistre dans tes photos l'image que tu partages, seulement si tu le demandes.";

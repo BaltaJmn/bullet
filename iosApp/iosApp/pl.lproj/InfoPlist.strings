@@ -1,2 +1,3 @@
 "CFBundleDisplayName" = "Bobbin";
 "NSFaceIDUsageDescription" = "Aby otworzyć dziennik za pomocą Face ID, gdy blokada jest włączona.";
+"NSPhotoLibraryAddUsageDescription" = "Zapisuje udostępniany obraz w Zdjęciach, tylko gdy o to poprosisz.";

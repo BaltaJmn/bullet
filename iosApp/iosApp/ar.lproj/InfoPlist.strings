@@ -1,2 +1,3 @@
 "CFBundleDisplayName" = "Bobbin";
 "NSFaceIDUsageDescription" = "لفتح يومياتك باستخدام Face ID عندما يكون القفل مفعّلًا.";
+"NSPhotoLibraryAddUsageDescription" = "لحفظ الصورة التي تشاركها في صورك، فقط عندما تطلب ذلك.";

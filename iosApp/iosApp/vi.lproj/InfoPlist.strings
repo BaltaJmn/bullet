@@ -1,2 +1,3 @@
 "CFBundleDisplayName" = "Bobbin";
 "NSFaceIDUsageDescription" = "Để mở nhật ký bằng Face ID khi khóa đang bật.";
+"NSPhotoLibraryAddUsageDescription" = "Lưu hình bạn chia sẻ vào Ảnh, chỉ khi bạn yêu cầu.";

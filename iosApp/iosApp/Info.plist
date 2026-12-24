@@ -9,6 +9,9 @@
 	<key>CFBundleDisplayName</key>
 	<string>Bobbin</string>
 	<!-- Sin esta clave LocalAuthentication no puede usar Face ID. Traducciones en <lang>.lproj. -->
+	<!-- Guardar en Fotos la imagen que se comparte: sin esta clave iOS quita "Guardar imagen" de la hoja de compartir. -->
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Saves the picture you share to your Photos, only when you ask.</string>
 	<key>NSFaceIDUsageDescription</key>
 	<string>To open your journal with Face ID when the lock is on.</string>
 	<!-- La app no usa cifrado propio, solo HTTPS del sistema. Sin esta clave App Store Connect

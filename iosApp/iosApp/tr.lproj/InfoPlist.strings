@@ -1,2 +1,3 @@
 "CFBundleDisplayName" = "Bobbin";
 "NSFaceIDUsageDescription" = "Kilit etkinken günlüğünü Face ID ile açmak için.";
+"NSPhotoLibraryAddUsageDescription" = "Paylaştığınız görseli yalnızca siz istediğinizde Fotoğraflar'a kaydeder.";

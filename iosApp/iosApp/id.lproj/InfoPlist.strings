@@ -1,2 +1,3 @@
 "CFBundleDisplayName" = "Bobbin";
 "NSFaceIDUsageDescription" = "Untuk membuka jurnalmu dengan Face ID saat kunci aktif.";
+"NSPhotoLibraryAddUsageDescription" = "Menyimpan gambar yang kamu bagikan ke Foto, hanya saat kamu memintanya.";

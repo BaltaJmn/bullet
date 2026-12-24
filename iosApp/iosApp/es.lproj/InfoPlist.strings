@@ -1,2 +1,3 @@
 "CFBundleDisplayName" = "Bobbin";
 "NSFaceIDUsageDescription" = "Para abrir tu diario con Face ID cuando el bloqueo está puesto.";
+"NSPhotoLibraryAddUsageDescription" = "Guarda en tus fotos la imagen que compartes, solo cuando tú lo pides.";
