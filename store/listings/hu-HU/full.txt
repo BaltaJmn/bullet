@@ -18,7 +18,7 @@ GYŰJTEMÉNYEK ÉS KÖVETŐK
 Gyűjtemények könyveknek, utazásoknak vagy bármi másnak, aminek neve van. A követő naponta egy koppintást kér a sorokra, amelyeket te határozol meg, havonta egy oldalon. A Bobbin nem vezet szokásstatisztikát és sorozatokat: arra ott a Quilt, a testvér app.
 
 TÖBB A MÓDSZERBŐL
-Egy gyűjtemény folytatható egy újban, mindkettő összekötve. Írd be: "holnap", "pénteken" vagy "március 14.", és egy javaslat felkínálja az ütemezést; sosem alkalmazza magától. A Purl, a MoodTraker és a Quilt bejegyzéseit egyenként átveheted.
+Egy gyűjtemény folytatható egy újban, mindkettő összekötve. Írd be: "holnap", "pénteken" vagy "március 14.", és egy javaslat felkínálja az ütemezést; sosem alkalmazza magától. A MoodTraker és a Quilt bejegyzéseit egyenként átveheted.
 
 A NAPLÓD A TELEFONODON MARAD
 Nincs fiók, nincs saját felhőnk. Exportáld a teljes naplót zipben, olvasható Markdownnal, importáld másik telefonra veszteség nélkül, és zárold ujjlenyomattal, arccal vagy képernyőzárral. Oszd meg a napot, a hónapot vagy a gyűjteményt pontozott oldalként. Pro-val opcionális szinkron a saját felhődön át, például Google Drive-on: fiók és saját szerver nélkül, és ha mindkét oldal változott, először rákérdez.

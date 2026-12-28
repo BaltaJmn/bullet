@@ -18,7 +18,7 @@ COLEÇÕES E TRACKERS
 Coleções para livros, viagens ou qualquer coisa com nome. Um tracker pede um toque por dia nas linhas que defines, uma página por mês. O Bobbin não tem estatísticas de hábitos nem sequências: para isso existe a app irmã Quilt.
 
 MAIS DO MÉTODO
-Uma coleção pode continuar numa nova, ligada nos dois sentidos. Um caderno novo percorre contigo as coleções e as tarefas, uma a uma, e o Índice dobra o antigo sem apagar nada. Escreve "amanhã" ou "14 de março" e uma sugestão propõe agendar; a data é lida no teu telemóvel e nunca é aplicada sozinha. O Índice aceita um ícone e um tema por coleção ou mês, e os meses passados totalmente migrados ficam sublinhados, como no papel. Podes trazer entradas do Purl, do MoodTraker e do Quilt, uma a uma.
+Uma coleção pode continuar numa nova, ligada nos dois sentidos. Um caderno novo percorre contigo as coleções e as tarefas, uma a uma, e o Índice dobra o antigo sem apagar nada. Escreve "amanhã" ou "14 de março" e uma sugestão propõe agendar; a data é lida no teu telemóvel e nunca é aplicada sozinha. O Índice aceita um ícone e um tema por coleção ou mês, e os meses passados totalmente migrados ficam sublinhados, como no papel. Podes trazer entradas do MoodTraker e do Quilt, uma a uma.
 
 O TEU DIÁRIO FICA NO TEU TELEMÓVEL
 Sem conta, sem nuvem nossa. Exporta o diário todo num zip com Markdown legível, importa-o noutro telemóvel sem perder nada e bloqueia-o com a impressão digital, o rosto ou o bloqueio do ecrã. Partilha um dia, um mês ou uma coleção como página pontilhada. Com o Pro, sincronização opcional pela tua própria nuvem, num ficheiro que escolhes, por exemplo no Google Drive: sem conta, sem servidor nosso e, se os dois lados mudaram, a app pergunta primeiro.

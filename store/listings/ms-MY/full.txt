@@ -18,7 +18,7 @@ KOLEKSI DAN PENJEJAK
 Koleksi untuk buku, perjalanan atau apa-apa yang ada nama. Penjejak: satu ketikan sehari untuk baris yang anda tentukan, satu halaman sebulan. Tiada statistik tabiat dan tiada rentetan hari: untuk itu ada Quilt, aplikasi saudaranya.
 
 LEBIH BANYAK DARIPADA KAEDAH
-Satu koleksi boleh bersambung ke koleksi baharu, dipaut dua hala. Buku nota baharu membimbing anda melalui koleksi dan tugas satu-satu, dan Indeks melipat yang lama tanpa memadam apa-apa. Indeks menerima ikon dan tema bagi setiap koleksi atau bulan. Catatan daripada Purl, MoodTraker dan Quilt boleh dibawa masuk satu demi satu.
+Satu koleksi boleh bersambung ke koleksi baharu, dipaut dua hala. Buku nota baharu membimbing anda melalui koleksi dan tugas satu-satu, dan Indeks melipat yang lama tanpa memadam apa-apa. Indeks menerima ikon dan tema bagi setiap koleksi atau bulan. Catatan daripada MoodTraker dan Quilt boleh dibawa masuk satu demi satu.
 
 JURNAL ANDA KEKAL DALAM TELEFON
 Tiada akaun, tiada awan kami. Eksport seluruh jurnal sebagai zip dengan Markdown yang boleh dibaca, import pada telefon lain tanpa kehilangan apa-apa, dan kunci dengan cap jari, wajah atau kunci skrin. Dengan Pro: penyegerakan pilihan melalui awan anda sendiri, contohnya Google Drive, tanpa pelayan kami, dan jika kedua-dua belah berubah, ia bertanya dahulu.

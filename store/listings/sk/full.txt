@@ -18,7 +18,7 @@ ZBIERKY A TRACKERY
 Zbierky pre knihy, cesty alebo čokoľvek s menom. Tracker chce jedno ťuknutie denne pre každý riadok, ktorý si určíš, jedna strana na mesiac. Bobbin nevedie štatistiky návykov ani série: na to je Quilt, sesterská aplikácia, sledovanie návykov s pripomienkami a štatistikami.
 
 VIAC Z METÓDY
-Zbierka môže pokračovať v novej, obe sú prepojené. Nový zápisník ťa prevedie zbierkami a úlohami jednu po druhej, Register ten starý zbalí a nič nemaže. Napíš "zajtra", "v piatok" alebo "14. marca" a návrh ponúkne naplánovanie; dátum sa číta v telefóne a nikdy sa nepoužije sám. Register berie ikonu a tému, minulé úplne prenesené mesiace sú podčiarknuté, ako na papieri. Záznamy z Purl, MoodTraker a Quilt prevezmeš jeden po druhom.
+Zbierka môže pokračovať v novej, obe sú prepojené. Nový zápisník ťa prevedie zbierkami a úlohami jednu po druhej, Register ten starý zbalí a nič nemaže. Napíš "zajtra", "v piatok" alebo "14. marca" a návrh ponúkne naplánovanie; dátum sa číta v telefóne a nikdy sa nepoužije sám. Register berie ikonu a tému, minulé úplne prenesené mesiace sú podčiarknuté, ako na papieri. Záznamy z MoodTraker a Quilt prevezmeš jeden po druhom.
 
 TVOJ DENNÍK ZOSTÁVA V TELEFÓNE
 Žiadny účet, žiadny náš cloud. Exportuj celý denník ako zip s čitateľným Markdownom, importuj ho na inom telefóne bez straty údajov a zamkni ho odtlačkom prsta, tvárou alebo zámkom obrazovky. Zdieľaj deň, mesiac alebo zbierku ako bodkovanú stranu. S Pro voliteľná synchronizácia cez tvoj vlastný cloud, v súbore, ktorý si vyberieš, napríklad na Google Drive: bez účtu, bez nášho servera, a keď sa zmenili obe strany, najprv sa opýta.

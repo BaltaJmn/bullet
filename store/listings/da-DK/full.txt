@@ -18,7 +18,7 @@ SAMLINGER OG TRACKERE
 Samlinger til bøger, rejser eller alt med et navn. En tracker tager ét tryk om dagen for de rækker, du selv bestemmer, én side pr. måned. Ingen vanestatistik og ingen striber i Bobbin: til det findes søsterappen Quilt.
 
 MERE AF METODEN
-En samling kan fortsætte i en ny, linket begge veje. En ny notesbog tager dig gennem samlinger og opgaver én for én, og Indekset folder den gamle væk uden at slette noget. Skriv "i morgen" eller "14. marts", og et forslag tilbyder at planlægge den; datoen læses på din telefon og bruges aldrig af sig selv. Indekset tager ikon og tema pr. samling eller måned, og færdigmigrerede måneder er understreget, som på papir. Du kan hente poster fra Purl, MoodTraker og Quilt, én ad gangen.
+En samling kan fortsætte i en ny, linket begge veje. En ny notesbog tager dig gennem samlinger og opgaver én for én, og Indekset folder den gamle væk uden at slette noget. Skriv "i morgen" eller "14. marts", og et forslag tilbyder at planlægge den; datoen læses på din telefon og bruges aldrig af sig selv. Indekset tager ikon og tema pr. samling eller måned, og færdigmigrerede måneder er understreget, som på papir. Du kan hente poster fra MoodTraker og Quilt, én ad gangen.
 
 DIN DAGBOG BLIVER PÅ DIN TELEFON
 Ingen konto, ingen sky fra os. Eksportér hele dagbogen som en zip med læsbar Markdown, importér den på en anden telefon uden at miste noget, og lås den med dit fingeraftryk, dit ansigt eller din skærmlås. Del en dag, en måned eller en samling som en prikket side. Med Pro valgfri synkronisering via din egen sky, i en fil du vælger, for eksempel på Google Drive: ingen konto, ingen server fra os, og hvis begge sider er ændret, spørger appen først.
