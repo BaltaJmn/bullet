@@ -1,1 +1,1 @@
-Bujo and day planner with rapid logging and hand migration. No account.
+Digital bujo and day planner: rapid logging and migration by hand. No account.

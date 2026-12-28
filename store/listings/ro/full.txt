@@ -18,7 +18,7 @@ COLECȚII ȘI TRACKERE
 Colecții pentru cărți, călătorii sau orice are un nume. Un tracker cere o atingere pe zi pentru rândurile pe care le definești, o pagină pe lună. Bobbin nu ține statistici de obiceiuri și nici serii: pentru asta există Quilt, aplicația soră.
 
 MAI MULT DIN METODĂ
-O colecție poate continua într-una nouă, legate între ele. Scrie „mâine“, „vineri“ sau „14 martie“ și o sugestie se oferă să programeze, niciodată singură. Poți prelua intrări din Purl, MoodTraker și Quilt, una câte una.
+O colecție poate continua într-una nouă, legate între ele. Scrie "mâine", "vineri" sau "14 martie" și o sugestie se oferă să programeze, niciodată singură. Poți prelua intrări din Purl, MoodTraker și Quilt, una câte una.
 
 JURNALUL TĂU RĂMÂNE PE TELEFON
 Fără cont, fără cloud al nostru. Exportă tot jurnalul ca zip cu Markdown lizibil, importă-l pe alt telefon fără să pierzi nimic și blochează-l cu amprenta, cu fața sau cu blocarea ecranului. Partajează o zi, o lună sau o colecție ca pagină punctată. Cu Pro, sincronizare opțională prin propriul tău cloud, într-un fișier pe care îl alegi, de exemplu în Google Drive: fără cont, fără server al nostru, iar dacă s-au schimbat ambele părți, întreabă mai întâi.
@@ -27,10 +27,10 @@ WIDGET ȘI TABLETĂ
 Un widget Azi cu sarcinile deschise, cele făcute și evenimentele, niciodată cu textul tău. Pe tabletă, Indexul și Future Log se deschid ca o dublă pagină.
 
 GRATUIT, PE VIAȚĂ
-Toată metoda și tot ce este la „Mai mult din metodă“, căutarea, exportul și importul, partajarea, memento-ul, blocarea și widgetul Azi: gratuit, fără limită de timp.
+Toată metoda și tot ce este la "Mai mult din metodă", căutarea, exportul și importul, partajarea, memento-ul, blocarea și widgetul Azi: gratuit, fără limită de timp.
 
 BOBBIN PRO, O SINGURĂ PLATĂ
 Încă șapte coperți, hârtie liniată, cu pătrățele și albă, mai mult de un tracker, widgetul lunii, caietul ca o carte PDF, notare din Setări rapide, din widgetul Scrie sau din altă aplicație, sincronizare prin propriul tău cloud și rezumatul anului în text. Plătit o dată, niciodată abonament. Versiunea gratuită afișează un mic banner publicitar după prima săptămână; Pro îl elimină.
 
 CE NU VEI GĂSI AICI
-Nicio inteligență artificială care să-ți rezume zilele, nicio promisiune despre sănătatea mintală, nicio serie. O aplicație pentru scris și decis, nu un jurnal de productivitate care te notează. Dacă vrei o linie pe zi pe care s-o recitești în fiecare an, încearcă Purl.
+Nicio inteligență artificială care să-ți rezume zilele, nicio promisiune despre sănătatea mintală, nicio serie. O aplicație pentru scris și decis, nu un jurnal de productivitate care te notează.

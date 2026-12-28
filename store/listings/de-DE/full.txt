@@ -1,36 +1,48 @@
-Einmalkauf, ohne Konto. Bobbin ist ein digitales Bullet Journal, das die Papiermethode so lässt, wie sie ist: rapid logging, drei Bullets, fünf Aufgabenzustände und Migration von Hand, Eintrag für Eintrag.
+Bullet Journal auf dem Handy, so wie die Methode auf Papier gedacht ist: den Tag in kurzen Zeilen notieren und am Monatsende entscheiden, welche Aufgaben deine Zeit noch wert sind.
 
-Es öffnet in Heute mit der Tastatur oben. Du schreibst eine Zeile, drückst Enter und schreibst die nächste. Nichts vorher einzurichten, keine Vorlagen, keine Sticker: ein Bujo und minimalistischer Planer, der aussieht wie dein Notizbuch.
+FÜR WEN
+Für alle, die ihr Bujo aus Papier mögen, es aber nicht immer dabeihaben. Für alle, die einen digitalen Planer voller Vorlagen und Sticker probiert haben und eigentlich nur schreiben wollten. Und für den Einstieg: Eine Legende in der App erklärt jedes Zeichen.
 
-RAPID LOGGING, WIE ES GEMEINT IST
-Ein Punkt für eine Aufgabe, ein Kreis für ein Ereignis, ein Strich für eine Notiz. Tippe o, - oder einen Signifier an den Anfang der Zeile, und das Bullet ändert sich beim Schreiben. Eine Aufgabe ist offen, erledigt, migriert, eingeplant oder verworfen, und Priorität, Inspiration und Erkunden markieren, was zählt. Die Legende erklärt jedes Symbol.
+SO GEHT ES
+1. Die App öffnet sich auf Heute, die Tastatur ist schon da. Zeile schreiben, Enter, nächste Zeile. Vorher ist nichts einzurichten.
+2. Ein Punkt ist eine Aufgabe, ein Kreis ein Termin, ein Strich eine Notiz. Tippe o oder - an den Zeilenanfang, und das Zeichen wechselt beim Schreiben.
+3. Eine Aufgabe ist offen, erledigt, übertragen, geplant oder verworfen. Zusatzzeichen markieren Wichtiges, Ideen und Dinge zum Nachforschen.
+4. Die Monatsübersicht zeigt den Monat als Liste von Tagen, die Zukunftsübersicht hält das Spätere fest, der Index führt alle Monate und Sammlungen.
+5. Am Monatsende zeigt die Durchsicht eine offene Aufgabe nach der anderen: übertragen, planen, in eine Sammlung verschieben oder streichen.
 
-DAILY LOG, MONTHLY LOG, FUTURE LOG UND INDEX
-Heute ist das Daily Log. Monat ist das Monthly Log: der Kalender als Liste von Tagen und die Aufgaben des Monats. Zukunft ist das Future Log, in Monatsblöcken. Der Index zeigt jeden Monat, in dem du geschrieben hast, und jede Sammlung, nach Beginn geordnet.
+Nichts wandert von selbst. Offene Aufgaben von gestern springen nicht ins Heute, und ein neuer Monat kopiert nicht den alten. Diese kleine Entscheidung ist der Sinn eines Bullet Journals.
 
-MIGRATION VON HAND
-Nichts bewegt sich von selbst. Die offenen Aufgaben von gestern tauchen heute nicht auf, ein neuer Monat kopiert den alten nicht, und das Future Log wartet auf dich. Am Monatsende zeigt Durchsehen eine offene Aufgabe nach der anderen: migrieren, einplanen, in eine Sammlung verschieben oder verwerfen. Eine dreimal migrierte Aufgabe sagt es, und das ist der einzige Druck, den Bobbin macht.
+GRATIS
+- Die ganze Methode: Rapid Logging, Tages-, Monats- und Zukunftsübersicht, Index, Sammlungen und Migration.
+- Ein Tracker, Suche, Export und Import, eine Seite teilen, tägliche Erinnerung zum Nachdenken und App-Sperre.
+- Ein Heute-Widget mit Zahlen, nie mit deinem Text.
+- Schreibst du "morgen" oder "14. März", schlägt die App vor, den Eintrag einzuplanen.
+Die Gratisversion zeigt nach der ersten Woche ein kleines Werbebanner; Pro entfernt es.
 
-NACHLESEN, BEVOR DU ENTSCHEIDEST
-Jedes Durchsehen beginnt mit dem Nachlesen des Zeitraums, mit Platz für eine kurze Reflexion. Eine optionale tägliche Erinnerung, standardmäßig aus, mit einem festen Text, der nie aus deinem Journal zitiert.
+BOBBIN PRO, EINMAL ZAHLEN
+Keine Werbung, sieben weitere Einbände, liniertes, kariertes und leeres Papier, mehrere Tracker, Monats-Widget, dein Notizbuch als PDF-Buch, Notieren aus den Schnelleinstellungen, per Widget oder aus anderen Apps, optionaler Abgleich über deine eigene Cloud und eine Jahreszusammenfassung als Text. Einmal bezahlt, kein Abo.
 
-SAMMLUNGEN UND TRACKER
-Sammlungen für Bücher, Reisen oder alles mit einem Namen. Ein Tracker nimmt einen Tipp pro Tag für die Zeilen, die du festlegst, eine Seite pro Monat. Bobbin führt keine Gewohnheitsstatistik: Dafür gibt es Quilt, die Schwester-App.
+DEIN NOTIZBUCH BLEIBT DEINS
+Ohne Konto. Das Journal liegt auf deinem Handy. Exportiere alles als Zip mit lesbarem Markdown, importiere es auf einem neuen Handy ohne Verlust und sperre es mit Fingerabdruck, Gesicht oder Displaysperre.
 
-MEHR VON DER METHODE
-Sammlungen lassen sich in neuen fortsetzen, beide verknüpft. Ein neues Notizbuch geht mit dir Sammlungen und Aufgaben durch; der Index klappt das alte weg, ohne zu löschen. Die Reflexion kann eine Frage anbieten. Schreib "morgen" oder "14. März": Ein Vorschlag bietet das Einplanen an, nie von selbst; gelesen wird nur auf deinem Handy. Der Index trägt je Sammlung oder Monat Symbol und Thema, mit Themenfilter; vergangene, ganz migrierte Monate sind unterstrichen. Einträge aus Purl, MoodTraker und Quilt übernimmst du einzeln.
+PLANER, TAGEBUCH UND AUFGABENLISTE
+Nutze es als Tagesplaner für Arbeit und Studium, als ruhiges Tagebuch für Notizen und Gedanken oder mit Sammlungen für Bücher, Reisen und Projekte. Auf dem Tablet öffnen sich Index und Zukunft als Doppelseite.
 
-DEIN JOURNAL BLEIBT AUF DEINEM HANDY
-Kein Konto, keine Cloud von uns. Exportiere das ganze Journal als Zip mit lesbarem Markdown, importiere es auf einem anderen Handy, ohne etwas zu verlieren, und sperre es mit Fingerabdruck, Gesicht oder Bildschirmsperre. Teile einen Tag, einen Monat oder eine Sammlung als gepunktete Seite. Mit Pro optional Sync über deine eigene Cloud, in einer Datei deiner Wahl; ändern sich beide Seiten, fragt die App zuerst.
+HÄUFIGE FRAGEN
+Muss ich die Bullet-Journal-Methode kennen?
+Nein. Schreib einfach los; die Legende erklärt die Zeichen.
 
-WIDGET UND TABLET
-Ein Heute-Widget mit offenen und erledigten Aufgaben und Ereignissen, nie mit deinem Text. Auf dem Tablet öffnen sich Index und Zukunft als Doppelseite.
+Ist es ein Abo?
+Nein. Pro ist eine einmalige Zahlung.
 
-KOSTENLOS, FÜR IMMER
-Die ganze Methode samt "Mehr von der Methode", die Suche, Export und Import, Teilen, die Erinnerung, die Sperre und das Heute-Widget: kostenlos und ohne Zeitlimit.
+Gibt es Serien oder Bewertungen?
+Nein. Nur deine Einträge und deine Entscheidungen.
 
-BOBBIN PRO, EINE ZAHLUNG
-Sieben weitere Umschläge, liniertes, kariertes und blankes Papier, mehr als ein Tracker, das Monats-Widget, das Notizbuch als PDF-Buch, Notieren aus den Schnelleinstellungen, dem Widget oder einer anderen App, Sync über deine eigene Cloud und der Jahresrückblick. Einmal bezahlt, nie ein Abo. Die kostenlose Version zeigt nach der ersten Woche ein kleines Werbebanner; Pro entfernt es.
+Kann ich das Handy wechseln?
+Ja, mit Export und Import. Mit Pro auch per Abgleich über eine Datei in deiner Cloud.
 
-WAS DU HIER NICHT FINDEST
-Keine KI, die deine Tage zusammenfasst, keine Versprechen für die psychische Gesundheit, keine Serien.
+Geht es ohne Internet?
+Ja. Schreiben kannst du überall.
+
+KONTAKT
+Vorschläge oder Fehler? Schreib an die E-Mail des Entwicklers auf dieser Seite. Jede Nachricht wird gelesen.

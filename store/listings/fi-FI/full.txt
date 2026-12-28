@@ -33,4 +33,4 @@ BOBBIN PRO, YKSI MAKSU
 Seitsemän kantta lisää, viivoitettu, ruudutettu ja tyhjä paperi, useita seurantoja, kuukausiwidget, muistikirja PDF-kirjana, muistiinpanot Pika-asetuksista, Kirjoita-widgetistä tai toisesta sovelluksesta, synkronointi oman pilvesi kautta ja vuosiyhteenveto tekstinä. Maksetaan kerran, ei koskaan tilausta. Ilmaisversio näyttää pienen mainosbannerin ensimmäisen viikon jälkeen; Pro poistaa sen.
 
 MITÄ ET LÖYDÄ
-Ei tekoälyä, joka tiivistää päiväsi, ei lupauksia mielenterveydestä, ei putkia. Jos haluat yhden rivin päivässä luettavaksi joka vuosi, kokeile Purlia.
+Ei tekoälyä, joka tiivistää päiväsi, ei lupauksia mielenterveydestä, ei putkia.

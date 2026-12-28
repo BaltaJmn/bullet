@@ -18,7 +18,7 @@ ZBIRKE I TRACKERI
 Zbirke za knjige, putovanja ili bilo što s imenom. Tracker traži jedan dodir dnevno za svaki redak koji sam odrediš, jedna stranica po mjesecu. Bobbin ne vodi statistiku navika ni nizove: za to postoji Quilt, sestrinska aplikacija.
 
 JOŠ OD METODE
-Zbirka se može nastaviti u novoj, obje povezane. Nova bilježnica provodi te kroz zbirke i zadatke jedno po jedno, Kazalo staru sklopi i ništa ne briše. Napiši „sutra“, „u petak“ ili „14. ožujka“ i prijedlog nudi zakazivanje; datum se čita na tvom mobitelu i nikad se ne primjenjuje sam. Kazalo prima ikonu i temu, a prošli potpuno preneseni mjeseci podcrtani su, kao na papiru. Unose iz Purla, MoodTrakera i Quilta možeš preuzeti jedan po jedan.
+Zbirka se može nastaviti u novoj, obje povezane. Nova bilježnica provodi te kroz zbirke i zadatke jedno po jedno, Kazalo staru sklopi i ništa ne briše. Napiši "sutra", "u petak" ili "14. ožujka" i prijedlog nudi zakazivanje; datum se čita na tvom mobitelu i nikad se ne primjenjuje sam. Kazalo prima ikonu i temu, a prošli potpuno preneseni mjeseci podcrtani su, kao na papiru. Unose iz Purla, MoodTrakera i Quilta možeš preuzeti jedan po jedan.
 
 TVOJ DNEVNIK OSTAJE NA MOBITELU
 Bez računa, bez našeg clouda. Izvezi cijeli dnevnik kao zip s čitljivim Markdownom, uvezi ga na drugi mobitel bez gubitka podataka i zaključaj ga otiskom prsta, licem ili zaključavanjem zaslona. Podijeli dan, mjesec ili zbirku kao točkastu stranicu. S Pro neobavezna sinkronizacija preko tvog vlastitog clouda, u datoteci koju odabereš, na primjer na Google Driveu: bez računa, bez našeg poslužitelja, a ako su se promijenile obje strane, prvo pita.
@@ -27,10 +27,10 @@ WIDGET I TABLET
 Widget Danas s otvorenim i gotovim zadacima i događajima, nikad s tvojim tekstom. Na tabletu se Kazalo i Future Log otvaraju kao dvostranica, kao digitalni planer otvoren na stolu.
 
 BESPLATNO ZAUVIJEK
-Cijela metoda i sve iz dijela „Još od metode“, pretraga, izvoz i uvoz, dijeljenje, podsjetnik, zaključavanje i widget Danas: besplatno, bez vremenskog ograničenja.
+Cijela metoda i sve iz dijela "Još od metode", pretraga, izvoz i uvoz, dijeljenje, podsjetnik, zaključavanje i widget Danas: besplatno, bez vremenskog ograničenja.
 
 BOBBIN PRO, JEDNO PLAĆANJE
 Sedam dodatnih korica, linijski, kockasti i prazan papir, više od jednog trackera, widget mjeseca, bilježnica kao PDF knjiga, bilježenje iz Brzih postavki, widgeta Piši ili druge aplikacije, sinkronizacija preko tvog vlastitog clouda i godišnji pregled u tekstu. Plaćeno jednom, nikad pretplata. Besplatna verzija nakon prvog tjedna prikazuje mali oglasni banner; Pro ga uklanja.
 
 ŠTO OVDJE NEĆEŠ NAĆI
-Nema AI-ja koji sažima tvoje dane, nema obećanja o mentalnom zdravlju, nema nizova. Aplikacija za pisanje i odlučivanje, a ne produktivni dnevnik koji te ocjenjuje. Ako želiš jedan redak dnevno koji ćeš svake godine ponovno čitati, probaj Purl.
+Nema AI-ja koji sažima tvoje dane, nema obećanja o mentalnom zdravlju, nema nizova. Aplikacija za pisanje i odlučivanje, a ne produktivni dnevnik koji te ocjenjuje.

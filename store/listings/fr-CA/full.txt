@@ -1,36 +1,48 @@
-Achat unique, sans compte. Bobbin est un bullet journal numérique qui respecte la méthode papier telle quelle : rapid logging, trois bullets, cinq états de tâche et migration à la main, une entrée à la fois.
+Bullet journal sur ton téléphone, fidèle à la méthode papier : note ta journée en lignes courtes, puis décide en fin de mois quelles tâches méritent encore ton temps.
 
-Il s'ouvre sur Aujourd'hui, clavier déjà affiché. Tu écris une ligne, tu appuies sur Entrée et tu écris la suivante. Sans réglages, gabarits ni autocollants : un bujo et un agenda quotidien qui ressemble à ton carnet.
+POUR QUI
+Pour qui aime son bujo papier mais ne l'a pas toujours sur soi. Pour qui a essayé un agenda numérique rempli de modèles et d'autocollants quand on voulait juste écrire. Et pour débuter : une légende dans l'appli explique chaque symbole.
 
-LE RAPID LOGGING, POUR DE VRAI
-Un point pour une tâche, un cercle pour un événement, un tiret pour une note. Tape o, - ou un signifier en début de ligne et le bullet change pendant que tu écris. Une tâche est ouverte, faite, migrée, planifiée ou écartée, et priorité, inspiration et explorer soulignent ce qui compte. La Légende explique chaque symbole.
+COMMENT ÇA MARCHE
+1. L'appli s'ouvre sur Aujourd'hui, clavier prêt. Écris une ligne, valide, écris la suivante. Rien à configurer avant.
+2. Un point est une tâche, un cercle un événement, un tiret une note. Tape o ou - en début de ligne et la puce change pendant que tu écris.
+3. Une tâche est à faire, faite, migrée, planifiée ou abandonnée. Des signes marquent la priorité, l'inspiration et les choses à explorer.
+4. Le mois se lit comme une liste de jours, le futur garde ce qui vient plus tard, l'index réunit chaque mois et chaque collection.
+5. À la fin du mois, la revue montre une tâche ouverte à la fois : la migrer, la planifier, la ranger dans une collection ou la laisser tomber.
 
-DAILY LOG, MONTHLY LOG, FUTURE LOG ET INDEX
-Aujourd'hui est le Daily Log. Mois est le Monthly Log : le calendrier en liste de jours et les tâches du mois. Futur est le Future Log, en blocs de mois. L'Index liste chaque mois écrit et chaque collection, par ordre de début.
+Rien ne bouge tout seul. Les tâches d'hier ne sautent pas à aujourd'hui et un nouveau mois ne recopie pas le précédent. Cette petite décision, c'est tout l'intérêt d'un bullet journal.
 
-LA MIGRATION À LA MAIN
-Rien ne se déplace tout seul. Les tâches ouvertes d'hier ne reviennent pas aujourd'hui, un nouveau mois ne copie pas le précédent, et le Future Log t'attend. À la fin du mois, Revoir présente une tâche ouverte à la fois : tu la migres, tu la planifies, tu la ranges dans une collection ou tu l'écartes. Une tâche migrée trois fois le signale. C'est la seule pression de Bobbin.
-
-RELIRE AVANT DE DÉCIDER
-Chaque revue commence par relire la période, avec place pour une courte réflexion. Un rappel quotidien facultatif, désactivé par défaut, au texte fixe qui ne cite jamais ton journal.
-
-COLLECTIONS ET SUIVIS
-Des collections pour livres, voyages ou tout ce qui porte un nom. Un suivi prend un toucher par jour et par ligne définie, une page par mois. Bobbin ne tient ni statistiques d'habitudes ni séries : pour ça, il y a l'app sœur Quilt.
-
-PLUS DE MÉTHODE
-Une collection peut se poursuivre dans une nouvelle, liée dans les deux sens. Un nouveau carnet repasse avec toi collections et tâches, une par une, et l'Index replie l'ancien sans rien effacer. Écris "demain" ou "14 mars" et une suggestion offre de planifier ; la date est lue sur ton téléphone, jamais appliquée seule. L'Index accepte une icône et un thème par collection ou par mois, et les mois migrés sont soulignés, comme sur papier. Reprends des entrées de Purl, MoodTraker et Quilt, une par une.
-
-TON JOURNAL RESTE SUR TON TÉLÉPHONE
-Pas de compte, pas de nuage à nous. Exporte tout le journal en zip avec du Markdown lisible, importe-le sur un autre téléphone sans rien perdre et verrouille-le avec ton empreinte, ton visage ou le verrouillage de l'écran. Partage un jour, un mois ou une collection en page pointillée. Avec Pro, synchronisation facultative par ton propre nuage, dans un fichier de ton choix, par exemple sur Google Drive ; si les deux côtés ont changé, l'app demande d'abord.
-
-WIDGETS ET TABLETTE
-Un widget Aujourd'hui avec les tâches ouvertes et faites et les événements, jamais ton texte. Sur tablette, l'Index et le Futur s'ouvrent en double page.
-
-GRATUIT, POUR DE BON
-Toute la méthode, "Plus de méthode" compris, la recherche, l'export et l'import, le partage, le rappel, le verrouillage et le widget Aujourd'hui : gratuits et sans limite de temps.
+GRATUIT
+- La méthode entière : rapid logging, pages du jour, du mois et du futur, index, collections et migration.
+- Un suivi, la recherche, l'export et l'import, le partage d'une page, un rappel du soir et le verrouillage.
+- Un widget du jour avec des chiffres, jamais ton texte.
+- Écris "demain" ou "14 mars" et l'appli propose de planifier l'entrée.
+La version gratuite affiche une petite bannière publicitaire après la première semaine ; Pro la supprime.
 
 BOBBIN PRO, UN SEUL PAIEMENT
-Sept couvertures de plus, papier ligné, quadrillé et uni, plus d'un suivi, le widget du mois, le carnet en livre PDF, la prise de notes depuis les réglages rapides, le widget Écrire ou une autre app, la synchronisation par ton propre nuage et le bilan de l'année en texte. Payé une fois, jamais d'abonnement. La version gratuite affiche une petite bannière publicitaire après la première semaine; Pro la retire.
+Aucune publicité, sept couvertures de plus, papier ligné, quadrillé ou uni, plusieurs suivis, widget du mois, ton carnet en livre PDF, saisie depuis les réglages rapides, un widget ou une autre appli, synchronisation facultative par ton propre cloud et bilan annuel en texte. Payé une fois, sans abonnement.
 
-CE QUE TU NE TROUVERAS PAS
-Aucune IA qui résume tes journées, aucune promesse de santé mentale, ni séries. Une app de journal pour écrire et décider, pas pour te noter. Si tu veux une ligne par jour à relire chaque année, essaie Purl.
+TON CARNET RESTE À TOI
+Sans compte. Le journal vit sur ton téléphone. Exporte tout dans un zip en Markdown lisible, importe-le sur un nouveau téléphone sans rien perdre et verrouille-le par empreinte, visage ou code.
+
+AGENDA, JOURNAL ET LISTE DE TÂCHES
+Sers-t'en comme agenda minimaliste pour le travail ou les études, comme journal tranquille pour tes notes, ou avec des collections pour livres, voyages et projets. Sur tablette, l'index et le futur s'ouvrent en double page.
+
+QUESTIONS FRÉQUENTES
+Faut-il connaître la méthode Bullet Journal ?
+Non. Écris ; la légende explique les symboles au besoin.
+
+Est-ce un abonnement ?
+Non. Pro se paie une seule fois.
+
+Y a-t-il des séries ou des notes ?
+Non. Seulement tes entrées et tes décisions.
+
+Puis-je changer de téléphone ?
+Oui, avec l'export et l'import. Avec Pro, aussi par synchronisation d'un fichier dans ton cloud.
+
+Ça marche hors ligne ?
+Oui. Tu écris où tu veux.
+
+CONTACT
+Une idée ou un bug ? Écris à l'adresse courriel du développeur indiquée sur cette page. Tous les messages sont lus.

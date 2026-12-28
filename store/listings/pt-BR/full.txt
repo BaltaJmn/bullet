@@ -1,36 +1,48 @@
-Compra única, sem conta. Bobbin é um bullet journal digital que respeita o método do papel: rapid logging, três bullets, cinco estados de tarefa e migração à mão, entrada por entrada.
+Bullet journal no celular, fiel ao método do papel: anote o dia em linhas curtas e, no fim do mês, decida quais tarefas ainda merecem o seu tempo.
 
-Abre em Hoje com o teclado aberto. Você escreve uma linha, aperta Enter e escreve a próxima. Nada para configurar antes, sem modelos nem adesivos: um bujo e uma agenda minimalista que parece o seu caderno.
+PARA QUEM É
+Para quem gosta do bujo de papel mas nem sempre está com ele. Para quem testou um planner digital cheio de modelos e adesivos e só queria escrever. E para quem está começando: uma legenda dentro do app explica cada símbolo.
 
-RAPID LOGGING DE VERDADE
-Um ponto para uma tarefa, um círculo para um evento, um traço para uma nota. Digite o, - ou um signifier no começo da linha e o bullet muda enquanto você escreve. Uma tarefa está aberta, feita, migrada, agendada ou descartada, e prioridade, inspiração e explorar marcam o que importa. A Legenda explica cada símbolo.
+COMO FUNCIONA
+1. O app abre em Hoje com o teclado pronto. Escreva uma linha, aperte Enter e escreva a próxima. Não há nada para configurar.
+2. Um ponto é uma tarefa, um círculo um evento e um traço uma nota. Digite o ou - no começo da linha e o marcador muda enquanto você escreve.
+3. Uma tarefa fica aberta, feita, migrada, agendada ou descartada. Sinais marcam prioridade, inspiração e coisas para explorar.
+4. O mês aparece como lista de dias, o futuro guarda o que vem depois e o índice reúne cada mês e cada coleção.
+5. No fim do mês, a revisão mostra uma tarefa aberta por vez: migrar, agendar, levar para uma coleção ou deixar para lá.
 
-DAILY LOG, MONTHLY LOG, FUTURE LOG E ÍNDICE
-Hoje é o Daily Log. Mês é o Monthly Log: o calendário como lista de dias e as tarefas do mês. Futuro é o Future Log, em blocos de meses. O Índice reúne cada mês em que você escreveu e cada coleção, na ordem em que você os começou.
+Nada se move sozinho. As tarefas de ontem não pulam para hoje e um mês novo não copia o anterior. Essa pequena decisão é a graça de um bullet journal.
 
-MIGRAÇÃO À MÃO
-Nada se move sozinho. As tarefas abertas de ontem não aparecem hoje, um mês novo não copia o anterior e o Future Log espera por você. No fim do mês, Revisar mostra uma tarefa aberta de cada vez: você migra, agenda, move para uma coleção ou descarta. Uma tarefa migrada três vezes avisa, e é a única pressão que o Bobbin faz.
+DE GRAÇA
+- O método inteiro: rapid logging, registros diário, mensal e futuro, índice, coleções e migração.
+- Um rastreador, busca, exportar e importar, compartilhar uma página, lembrete diário de reflexão e bloqueio.
+- Um widget de Hoje com os números, nunca o seu texto.
+- Escreva "amanhã" ou "14 de março" e o app sugere agendar a entrada.
+A versão grátis mostra um pequeno banner de anúncio depois da primeira semana; o Pro o remove.
 
-RELER ANTES DE DECIDIR
-Cada revisão começa relendo o período, com espaço para uma reflexão curta. Um lembrete diário opcional, desligado por padrão, com um texto fixo que nunca cita o seu diário.
+BOBBIN PRO, UM PAGAMENTO SÓ
+Sem anúncios, mais sete capas, papel pautado, quadriculado e liso, mais de um rastreador, widget do mês, seu caderno como livro em PDF, anotar pelas Configurações rápidas, por um widget ou outro app, sincronização opcional pela sua própria nuvem e resumo do ano em texto. Paga uma vez, sem assinatura.
 
-COLEÇÕES E TRACKERS
-Coleções para livros, viagens ou qualquer coisa com nome. Um tracker marca um toque por dia nas linhas que você define, uma página por mês. O Bobbin não tem estatísticas de hábitos nem sequências: para isso existe o Quilt, um app irmão, com lembretes e estatísticas.
+SEU CADERNO É SEU
+Sem conta. O diário fica no seu celular. Exporte tudo em um zip com Markdown legível, importe em outro aparelho sem perder nada e proteja com digital, rosto ou bloqueio de tela.
 
-MAIS DO MÉTODO
-Uma coleção pode continuar em uma nova, ligadas nos dois sentidos. Um caderno novo repassa com você coleções e tarefas, uma a uma, e o Índice dobra o antigo sem apagar nada. A nota de reflexão pode oferecer uma pergunta. Escreva "amanhã", "na sexta" ou "14 de março" e uma sugestão propõe agendar; a data é lida no seu celular e nunca é aplicada sozinha. O Índice aceita um ícone e um tema por coleção ou mês, com filtro por tema, e os meses passados totalmente migrados ficam sublinhados, como no papel. Você pode trazer entradas do Purl, do MoodTraker e do Quilt, uma a uma.
+AGENDA, DIÁRIO E LISTA DE TAREFAS
+Use como planner diário para trabalho e estudos, como um diário tranquilo para notas ou com coleções para livros, viagens e projetos. No tablet, o índice e o futuro abrem em página dupla.
 
-SEU DIÁRIO FICA NO SEU CELULAR
-Sem conta, sem nuvem nossa. Exporte o diário inteiro num zip com Markdown legível, importe em outro celular sem perder nada e bloqueie com a sua digital, o seu rosto ou o bloqueio de tela. Compartilhe um dia, um mês ou uma coleção como página pontilhada. Com o Pro, sincronização opcional pela sua própria nuvem, num arquivo que você escolhe, por exemplo no Google Drive: sem conta, sem servidor nosso e, se os dois lados mudaram, o app pergunta antes.
+PERGUNTAS FREQUENTES
+Preciso conhecer o método Bullet Journal?
+Não. É só escrever; a legenda explica os símbolos.
 
-WIDGET E TABLET
-Um widget de Hoje com as tarefas abertas, as feitas e os eventos, nunca o seu texto. No tablet, o Índice e o Futuro abrem em página dupla, como um caderno aberto.
+É assinatura?
+Não. O Pro é um pagamento único.
 
-GRÁTIS, PARA SEMPRE
-O método inteiro e tudo de "Mais do método", a busca, exportar e importar, compartilhar, o lembrete, o bloqueio e o widget de Hoje: grátis e sem limite de tempo.
+Tem sequências ou pontuação?
+Não. Só as suas entradas e as suas decisões.
 
-BOBBIN PRO, UM SÓ PAGAMENTO
-Mais sete capas, papel pautado, quadriculado e liso, mais de um tracker, o widget do mês, o caderno como livro em PDF, anotar pelas Configurações rápidas, pelo widget Escrever ou por outro app, sincronização pela sua própria nuvem e o resumo do ano em texto. Um pagamento, uma só vez, nunca uma assinatura. A versão grátis mostra um pequeno banner de anúncio depois da primeira semana; o Pro o remove.
+Posso trocar de celular?
+Sim, com exportar e importar. Com o Pro, também sincronizando um arquivo na sua nuvem.
 
-O QUE VOCÊ NÃO VAI ENCONTRAR
-Nenhuma IA resumindo os seus dias, nenhuma promessa de saúde mental, nem sequências. Se o que você quer é uma linha por dia para reler todo ano, experimente o Purl.
+Funciona sem internet?
+Sim. Dá para escrever em qualquer lugar.
+
+CONTATO
+Ideias ou algum erro? Escreva para o e-mail do desenvolvedor que aparece nesta página. Todas as mensagens são lidas.
