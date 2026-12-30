@@ -161,11 +161,15 @@ private fun Tag(text: String) = Text(
     modifier = Modifier.clip(RoundedCornerShape(10.dp)).background(MaterialTheme.colorScheme.surfaceVariant).padding(horizontal = 9.dp, vertical = 3.dp),
 )
 
-/** 0 to 1 over [ms], forever: every picture reads its moment from this one clock. */
+/**
+ * 0 to 1 over [ms], forever: every picture reads its moment from this one clock. A running loop never gives
+ * exactly 1; a phone with animations off jumps there and stays, and at 1 the pictures have already faded out.
+ * There they stand still at the moment when everything is on the page.
+ */
 @Composable
 private fun loop(ms: Int): Float {
     val t by rememberInfiniteTransition().animateFloat(0f, 1f, infiniteRepeatable(tween(ms, easing = LinearEasing)))
-    return t
+    return if (t == 1f) 0.8f else t
 }
 
 /** How far [t] is between [from] and [to], held at 0 before and 1 after. */

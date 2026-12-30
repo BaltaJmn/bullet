@@ -189,7 +189,7 @@ quita al instante.
 ### 1.6 Movimiento
 
 Dos animaciones propias: el aspa de 1.5 al marcar hecha, entera al instante con movimiento reducido
-del sistema, y los dibujos de la guía (13.1), que se repiten en bucle mientras se ven. Cambiar de pestaña, de día, de mes o de paso de
+del sistema, y los dibujos de la guía (13.1), que se repiten en bucle mientras se ven y, con las animaciones del sistema quitadas, se quedan quietos con todo a la vista. Cambiar de pestaña, de día, de mes o de paso de
 revisión es instantáneo. Lo demás es del sistema: el teclado, las hojas, los diálogos.
 
 ### 1.7 Tono de los textos

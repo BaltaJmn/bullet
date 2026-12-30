@@ -8,8 +8,12 @@ import android.os.Bundle
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.ui.platform.LocalLayoutDirection
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.fragment.app.FragmentActivity
 import java.lang.ref.WeakReference
+import java.util.Locale
 import com.baltajmn.bullet.data.AndroidContext
 import com.baltajmn.bullet.data.FilePicker
 import com.baltajmn.bullet.data.Lock
@@ -60,7 +64,9 @@ class MainActivity : FragmentActivity() {
         FilePicker.openSync = { openSyncFile.launch(arrayOf("application/json", "*/*")) }
         // A recreated Activity gets the same intent again: the link was already followed.
         if (savedInstanceState == null) linkOf(intent)?.let { Route.pending = it }
-        setContent { App() }
+        // A phone in Hebrew or Persian reads Bobbin in English, and English runs from the left there too.
+        val side = if (Locale.getDefault().language == "ar") LayoutDirection.Rtl else LayoutDirection.Ltr
+        setContent { CompositionLocalProvider(LocalLayoutDirection provides side) { App() } }
     }
 
     // launchMode is singleTask: the notification or a widget tapped while the app is up arrives here.
