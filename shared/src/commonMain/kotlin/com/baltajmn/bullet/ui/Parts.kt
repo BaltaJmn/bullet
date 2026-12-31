@@ -4,6 +4,8 @@ import androidx.compose.foundation.ScrollState
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.gestures.detectTapGestures
+import androidx.compose.foundation.interaction.DragInteraction
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -47,6 +49,8 @@ import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.PathEffect
 import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.heading
@@ -84,7 +88,8 @@ val HEAD_START = 22.dp
 /**
  * A page: its paper scrolls, the confirmation line floats over the bottom of it, and [bottom] (the
  * composer) sits under it. A [tab] page leaves the bottom inset to the tab bar, except while the
- * keyboard is up and the bar is gone; every other page takes all the insets itself.
+ * keyboard is up and the bar is gone; every other page takes all the insets itself. Dragging the paper, or
+ * touching a gap in it, lowers the keyboard: an iPhone has no back button to do it (docs/pantallas.md 3).
  */
 @Composable
 fun Page(
@@ -99,8 +104,10 @@ fun Page(
     } else {
         Modifier.safeDrawingPadding()
     }
+    val focus = LocalFocusManager.current
+    LaunchedEffect(scroll) { scroll.interactionSource.interactions.collect { if (it is DragInteraction.Start) focus.clearFocus() } }
     Column(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background).then(insets)) {
-        Box(Modifier.weight(1f).fillMaxWidth()) {
+        Box(Modifier.weight(1f).fillMaxWidth().pointerInput(focus) { detectTapGestures { focus.clearFocus() } }) {
             Column(Modifier.fillMaxSize().verticalScroll(scroll).paper().page(spread)) {
                 content()
                 Spacer(Modifier.height(72.dp))
@@ -376,6 +383,10 @@ fun ToastLine(modifier: Modifier = Modifier) {
     }
 }
 
-/** A bordered field's frame: surface, the outline, rounded, as in the composer and the sheet's editor. */
+/**
+ * A bordered field's frame: surface, the outline, rounded, as in the composer and the sheet's editor. It
+ * keeps the touches around the text to itself: on a [Page] they would count as a gap and lower the keyboard.
+ */
 fun Modifier.fieldFrame(fill: Color, line: Color, radius: Dp = 14.dp): Modifier =
     this.clip(RoundedCornerShape(radius)).background(fill).border(1.dp, line, RoundedCornerShape(radius))
+        .pointerInput(Unit) { detectTapGestures {} }

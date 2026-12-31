@@ -209,6 +209,9 @@ internal fun ContinueDialog(title: String, onDismiss: () -> Unit, onCreate: (Str
 private fun TitleField(initial: String, onSave: (String) -> Unit, modifier: Modifier = Modifier, style: TextStyle = Type.PageTitle) {
     var value by remember(initial) { mutableStateOf(TextFieldValue(initial, TextRange(initial.length))) }
     val focus = remember { FocusRequester() }
+    // A field that has just appeared is told once that it has no focus, before the request below: only
+    // losing the focus it had saves, or renaming would close itself on arrival.
+    var hadFocus by remember { mutableStateOf(false) }
     LaunchedEffect(Unit) { focus.requestFocus() }
 
     BasicTextField(
@@ -217,7 +220,10 @@ private fun TitleField(initial: String, onSave: (String) -> Unit, modifier: Modi
             val edit = limitEdit(value.text.oneLine(), new.text.oneLine(), new.selection.end, COLLECTION_TITLE_MAX)
             value = TextFieldValue(edit.text, TextRange(edit.cursor))
         },
-        modifier = modifier.focusRequester(focus).onFocusChanged { if (!it.isFocused) onSave(value.text) },
+        modifier = modifier.focusRequester(focus).onFocusChanged {
+            if (hadFocus && !it.isFocused) onSave(value.text)
+            hadFocus = it.isFocused
+        },
         textStyle = style,
         cursorBrush = SolidColor(MaterialTheme.colorScheme.onBackground),
         keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Sentences, imeAction = ImeAction.Done),
