@@ -99,6 +99,11 @@ import com.baltajmn.bullet.model.firstDayOfWeek
 import com.baltajmn.bullet.model.lastWeekAllowed
 import com.baltajmn.bullet.model.monthsWithContent
 import com.baltajmn.bullet.model.weekStart
+import androidx.compose.foundation.gestures.detectTapGestures
+import androidx.compose.ui.input.nestedscroll.NestedScrollConnection
+import androidx.compose.ui.input.nestedscroll.NestedScrollSource
+import androidx.compose.ui.input.nestedscroll.nestedScroll
+import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.input.key.KeyEventType
 import androidx.compose.ui.input.key.isCtrlPressed
 import androidx.compose.ui.input.key.isMetaPressed
@@ -347,6 +352,16 @@ fun App() {
     val imeUp = WindowInsets.ime.getBottom(LocalDensity.current) > 0
     val calm = !locked && overlay == null && receiving == null && receiveProblem == null && !imeUp &&
         EntrySheetState.id == null && !Paywall.open && Sync.conflict == null
+    // iPhone has no back button to lower the keyboard, and with it up the tabs are hidden: dragging the page,
+    // or touching a gap in it, lowers it (docs/pantallas.md 3).
+    val lowerOnDrag = remember(focusManager) {
+        object : NestedScrollConnection {
+            override fun onPreScroll(available: Offset, source: NestedScrollSource): Offset {
+                if (source == NestedScrollSource.UserInput && available.y != 0f) focusManager.clearFocus()
+                return Offset.Zero
+            }
+        }
+    }
     val ratingWanted = Offers.ratingWanted
     LaunchedEffect(ratingWanted, calm) {
         if (!ratingWanted || !calm) return@LaunchedEffect
@@ -408,7 +423,10 @@ fun App() {
             },
         ) {
             Column(Modifier.fillMaxSize()) {
-                Box(Modifier.weight(1f).fillMaxWidth()) {
+                Box(
+                    Modifier.weight(1f).fillMaxWidth().nestedScroll(lowerOnDrag)
+                        .pointerInput(focusManager) { detectTapGestures { focusManager.clearFocus() } },
+                ) {
                     when (tab) {
                         Screen.TODAY -> TodayScreen(
                             today = today,

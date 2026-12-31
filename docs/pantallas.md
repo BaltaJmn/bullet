@@ -255,6 +255,8 @@ pantalla que los lanza y se cierran con atrás, con su `CLOSE` o tocando fuera.
   siempre enfoca la barra de escribir (menos con la guía delante).
 - **Teclado.** Con el teclado arriba, la barra de pestañas se esconde y la barra de escribir queda
   justo encima del teclado. Al bajarlo vuelve la barra de pestañas.
+  Se baja arrastrando la página o tocando un hueco de ella, además de con Atrás: en el iPhone no hay
+  Atrás, y sin esto el teclado que sube solo al abrir Hoy tapaba las pestañas (1.1.2).
 - **Enlaces** (`docs/tecnico.md` 7): `bobbin://today` abre Hoy en hoy; con `?focus`, además la barra
   de escribir enfocada con el teclado; `bobbin://review` abre REVIEW con alcance `Day(today)`;
   `bobbin://pro` abre Hoy con el `ProDialog` encima. Con el bloqueo puesto, el enlace espera a
