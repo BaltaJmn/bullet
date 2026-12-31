@@ -90,6 +90,11 @@ de Bobbin. Las dos causas del rechazo (testers sin interaccion; comentarios sin 
 esto tal cual tiene muchas papeletas de un tercer "More testing required" (= 14 dias mas). Antes de enviar, como minimo:
 mirar en el panel "Estadisticas de la prueba" cuantos testers abrieron desde el 7-12 y, si son menos de 12, no pedirla.
 
+**Al dia el 31-12, para pedirla el 9-01.** No se envio el 22-12. Desde entonces si hay cambios en la prueba: 1.1.0 (28-12), 1.1.1 (30-12, por el
+aviso de un tester) y 1.1.2 (31-12), que es la que esta en alpha. La respuesta 4 pasa a ser esta:
+
+> After Google's 7 Dec review I kept the closed test running and shipped three updates. A tester with a Hebrew phone reported English text laid out right to left: fixed in 1.1.1. In 1.1.2 dragging the page lowers the keyboard, and renaming a list or a tracker works.
+
 Respuestas (en ingles, <= 300 caracteres; las cifras entre corchetes se miden el 22-12 y, si no existen, se quita la frase):
 
 1. Recruitment: **Difficult.**
@@ -106,5 +111,5 @@ Respuestas (en ingles, <= 300 caracteres; las cifras entre corchetes se miden el
 
 Audiencia, valor, descargas, cambios y "por que esta lista": los mismos de arriba (parte 2 y 3), sin tocar.
 
-Si se concede: `python3 ci/tienda/play.py promover com.baltajmn.bullet 5 ~/AndroidStudioProjects/bullet --dry` y despues sin
-`--dry` (la vc 5 es la que esta en alpha).
+Si se concede: `python3 ci/tienda/play.py promover com.baltajmn.bullet 9 ~/AndroidStudioProjects/bullet --dry` y despues sin
+`--dry` (la vc 9 es la que esta en alpha desde el 31-12).
