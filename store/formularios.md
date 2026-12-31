@@ -224,13 +224,13 @@ una instalación nueva no tiene días anteriores. `appstore.py notas` sube este 
 
 ```
 1. Screen recording
-A recording on a physical iPhone went with version 1.0.0 (guide, writing, sheet, Settings, sandbox purchase, main tabs). New in 1.1.0: Pro opens once after the first-run guide, and the ad banner in point 5.
+A recording on a physical iPhone went with version 1.0.0. New in 1.1.2: dragging a page or tapping an empty spot of it lowers the keyboard, and touching the title of a list or tracker renames it.
 
 2. Purpose and audience
 Bobbin is a digital bullet journal that follows Ryder Carroll's paper method: rapid logging with three bullets (task, event, note), five task states, and open tasks migrated by hand, one at a time. It is for anyone who keeps a bullet journal. There is no account and no server of ours: the journal is stored only on the device.
 
 3. How to use it
-- The app opens on Today with the keyboard up. Type a line and press Return. The Task, Event and Note chips above the field choose the bullet; a line can also start with "- " (note), "* " (priority), "! " (inspiration) or "? " (explore).
+- The app opens on Today with the keyboard up. Type a line and press Return. Drag the page to lower the keyboard. The Task, Event and Note chips above the field choose the bullet; a line can also start with "- " (note), "* " (priority), "! " (inspiration) or "? " (explore).
 - Tap a task's dot to mark it done. Long press any entry for its sheet: states, edit, delete.
 - The Day and Week switch on Today shows one day or seven. Month, Future and Index are the other tabs; the Index holds lists and trackers.
 - Review opens from the line "N tasks still open from earlier days" on Today, or "September still has N open tasks" on Month. It shows the period again, then one open task at a time: migrate, schedule, move to a list or discard.
@@ -244,7 +244,7 @@ Not needed: no accounts.
 5. External services
 - Apple In-App Purchase and RevenueCat (revenuecat.com), to validate the purchase. RevenueCat receives the purchase and an anonymous app user ID.
 - Optional sync (Pro) writes one file to the user's own iCloud Drive container; we have no access to it.
-- Google AdMob, new in 1.1.0: free users see one small banner above the tab bar, starting on the eighth day after installing, so a fresh install shows none. Consent form (Google UMP) where the law requires it. The app does not track and does not ask for App Tracking Transparency; no advertising identifier is used. TestFlight and App Review builds use Google test ads. Pro removes the banner, and people who already used Bobbin before 1.1.0 never see it.
+- Google AdMob, since 1.1.0: free users see one small banner above the tab bar, starting on the eighth day after installing, so a fresh install shows none. Consent form (Google UMP) where the law requires it. No tracking, no App Tracking Transparency prompt, no advertising identifier. TestFlight and App Review builds use Google test ads. Pro removes the banner, and people who already used Bobbin before 1.1.0 never see it.
 No AI services, no server of ours. The journal is never sent to RevenueCat or Google; it leaves the device only in that iCloud Drive file and in exports the user makes.
 
 6. Regions and other
