@@ -38,7 +38,7 @@ android {
         applicationId = "com.baltajmn.bullet"
         minSdk = libs.versions.android.minSdk.get().toInt()
         targetSdk = libs.versions.android.targetSdk.get().toInt()
-        versionCode = 9
+        versionCode = 10
         versionName = "1.1.2"
     }
     packaging {

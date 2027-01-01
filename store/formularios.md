@@ -223,6 +223,9 @@ cuenta lo que sale en él, ni más ni menos. El de la 1.0.0, del 30-10-2026, no 
 una instalación nueva no tiene días anteriores. `appstore.py notas` sube este bloque, que Apple corta en 4000 caracteres.
 
 ```
+0. Crash reported on January 1 (build 9)
+We could not reproduce it, and no crash log came with the message. We ran the release build on a physical iPhone 16 Pro with iOS 27.2.1 (four clean installs, three relaunches) and on iPhone 17 and iPad Pro simulators with iOS 27.0: no crash. Build 10 is a fresh build of the same code. If it happens again, please attach the crash log.
+
 1. Screen recording
 A recording on a physical iPhone went with version 1.0.0. New in 1.1.2: dragging a page or tapping an empty spot of it lowers the keyboard, and touching the title of a list or tracker renames it.
 
@@ -230,12 +233,12 @@ A recording on a physical iPhone went with version 1.0.0. New in 1.1.2: dragging
 Bobbin is a digital bullet journal that follows Ryder Carroll's paper method: rapid logging with three bullets (task, event, note), five task states, and open tasks migrated by hand, one at a time. It is for anyone who keeps a bullet journal. There is no account and no server of ours: the journal is stored only on the device.
 
 3. How to use it
-- The app opens on Today with the keyboard up. Type a line and press Return. Drag the page to lower the keyboard. The Task, Event and Note chips above the field choose the bullet; a line can also start with "- " (note), "* " (priority), "! " (inspiration) or "? " (explore).
+- The app opens on Today with the keyboard up. Type a line and press Return. Drag the page to lower the keyboard. The Task, Event and Note chips above the field choose the bullet.
 - Tap a task's dot to mark it done. Long press any entry for its sheet: states, edit, delete.
 - The Day and Week switch on Today shows one day or seven. Month, Future and Index are the other tabs; the Index holds lists and trackers.
-- Review opens from the line "N tasks still open from earlier days" on Today, or "September still has N open tasks" on Month. It shows the period again, then one open task at a time: migrate, schedule, move to a list or discard.
+- Review opens from "N tasks still open from earlier days" on Today or "September still has N open tasks" on Month: one open task at a time, to migrate, schedule, move to a list or discard.
 - Settings: an optional lock with Face ID or the passcode (LocalAuthentication, off by default), an optional daily reminder with a fixed text (local notification, off by default), export and import of the whole journal as a zip, and the Key with every symbol.
-- A list can be sent as a .bobbin file through the share sheet. Opening it in Bobbin shows a summary first and merges it, never deleting anything.
+- A list can be shared as a .bobbin file. Opening it shows a summary first and merges it, never deleting anything.
 - Widgets: Today (free), Month and lock screen (Pro). On iOS 18 the Control Center control "Write in Bobbin" opens Today with the keyboard.
 
 4. Demo account
@@ -251,7 +254,7 @@ No AI services, no server of ours. The journal is never sent to RevenueCat or Go
 Same everywhere; all countries but mainland China; 17 languages. No regulated industry, no third-party content, and nothing a user writes is shown to anyone else.
 
 7. In-App Purchase
-Bobbin Pro is a one-time non-consumable purchase (bullet_pro); there is no subscription. It unlocks seven more covers, three papers, trackers past the first, the month widget and the lock screen widget, the notebook as a PDF book, "Note in Bobbin" in Siri and Shortcuts, iCloud Drive sync and the year summary, and removes the ad banner. The whole method, export and import, sharing, the reminder, the lock and the Today widget are free. Pro opens once when the first-run guide ends (Not now closes it), from Settings > Bobbin Pro, from "Remove ads" above the banner, from choosing a Pro cover or paper, from creating a second tracker, from a Pro widget, from a "See Pro" card on Today, from receiving a list beyond the free limit and from the Pro rows in Settings. Restore purchase is in Settings and in the purchase dialog. The dialog shows the price on its buy button (Retry if the store does not answer) and links to the Terms of Use (Apple's standard EULA) and the privacy policy.
+Bobbin Pro is a one-time non-consumable purchase (bullet_pro); there is no subscription. It unlocks seven more covers, three papers, trackers past the first, the month widget and the lock screen widget, the notebook as a PDF book, "Note in Bobbin" in Siri and Shortcuts, iCloud Drive sync and the year summary, and removes the ad banner. The whole method, export and import, sharing, the reminder, the lock and the Today widget are free. Pro opens once when the first-run guide ends (Not now closes it), from Settings > Bobbin Pro, from "Remove ads" above the banner, from a "See Pro" card on Today, and when something Pro is used (a cover, a paper, a second tracker, a widget, a received list beyond the free limit). Restore purchase is in Settings and in the purchase dialog. The dialog shows the price on its buy button (Retry if the store does not answer) and links to the Terms of Use (Apple's standard EULA) and the privacy policy.
 ```
 
 Datos de contacto de la revisión: los mismos de las hermanas, copiados de su ficha en App Store
